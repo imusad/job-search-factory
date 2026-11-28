@@ -1,10 +1,6 @@
 {
-  "runAt": "2026-11-28T09:09:04.258Z",
+  "runAt": "2026-11-28T21:06:58.626Z",
   "failures": [
-    {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
@@ -13,96 +9,97 @@
   "sourceCounts": {
     "greenhouse": 240,
     "ashby": 63,
-    "lever": 103,
     "workable": 0,
+    "lever": 103,
     "smartrecruiters": 39,
     "rippling": 14,
     "workday": 58,
     "remotive": 0,
-    "arbeitnow": 22,
-    "jobicy": 8,
-    "jobspresso": 1,
     "workingnomads": 0,
+    "jobicy": 12,
     "remoteok": 0,
+    "jobspresso": 1,
+    "arbeitnow": 23,
     "mindtheproduct": 2,
+    "weworkremotely": 36,
     "ycjobs": 24,
-    "weworkremotely": 31,
-    "welcometothejungle": 0,
+    "himalayas": 0,
     "aijobs": 0,
-    "hirist": 0,
-    "wellfound": 28,
+    "welcometothejungle": 0,
     "shine": 8,
-    "builtin": 2,
-    "iimjobs": 0,
-    "himalayas": 2,
+    "wellfound": 27,
     "lennysjobs": 0,
-    "instahyre": 14,
-    "jsearch": 27
+    "iimjobs": 0,
+    "builtin": 2,
+    "hirist": 0,
+    "foundit": 0,
+    "jsearch": 26,
+    "instahyre": 10
   },
   "sponsorRows": 142604,
   "atsDetection": {
-    "companies": 95,
+    "companies": 89,
     "detected": 89,
-    "ms": 1008
+    "ms": 0
   },
-  "totalFetched": 686,
-  "corpus": 14786,
-  "sourcesOk": 27,
+  "totalFetched": 688,
+  "corpus": 14843,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 330,
-  "dedupRemoved": 71,
-  "newListings": 13,
+  "matched": 326,
+  "dedupRemoved": 67,
+  "newListings": 7,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "0a58510b8cb4",
-      "title": "Remote Sr. Product Manager (m/f/d)",
-      "employer": "Roompricegenie",
+      "id": "311ea8b98623",
+      "title": "Principal Product Manager, Document Domain",
+      "employer": "PandaDoc",
       "total_score": 0.23
     },
     {
-      "id": "76efd97dedb2",
-      "title": "Director, Product Management (Instore Selling)",
-      "employer": "Lightspeed Commerce",
+      "id": "a01c42d18921",
+      "title": "Principal Product Manager - Simple Trading, Growth & Retention",
+      "employer": "OKX",
       "total_score": 0.23
     },
     {
-      "id": "0e14f94f4c09",
-      "title": "Principal Product Manager, Agentic AI",
-      "employer": "Legion",
+      "id": "ecc1b2e0ca57",
+      "title": "Principal Product Manager - Professional Trading Tools & Experience",
+      "employer": "OKX",
       "total_score": 0.23
     },
     {
-      "id": "f77639c215dd",
-      "title": "Senior Product Manager, IBM i Modernization – Remote - FS469",
-      "employer": "Fresche Solutions Inc",
+      "id": "dc01709d7152",
+      "title": "Principal Product Manager, Sandboxes",
+      "employer": "Docker",
       "total_score": 0.23
     },
     {
-      "id": "c15dc0d15633",
-      "title": "Principal Product Manager, AI",
-      "employer": "RewardStyle Inc",
-      "total_score": 0.23
+      "id": "6a2da3597bb0",
+      "title": "Senior Product Manager - Social Networking",
+      "employer": "Kraken",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 13,
-    "updated": 246
+    "appended": 7,
+    "updated": 252
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 2,
-  "backlog": 77,
-  "assetsToReview": 4,
-  "pendingActions": 6,
+  "backlog": 76,
+  "assetsToReview": 0,
+  "pendingActions": 2,
   "stageMs": {
-    "visa": 1264,
-    "company_discovery": 1253,
-    "ats_fetch": 13371,
-    "boards": 18598,
-    "signals": 1147,
-    "google": 3344
+    "visa": 1776,
+    "company_discovery": 67,
+    "ats_fetch": 12154,
+    "boards": 25586,
+    "signals": 820,
+    "google": 2750
   },
-  "durationMs": 38981,
-  "requests": 651
+  "durationMs": 43158,
+  "requests": 294
 }
