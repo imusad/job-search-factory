@@ -1,6 +1,10 @@
 {
-  "runAt": "2026-11-28T21:06:58.626Z",
+  "runAt": "2026-11-29T09:03:58.707Z",
   "failures": [
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
@@ -15,91 +19,90 @@
     "rippling": 14,
     "workday": 58,
     "remotive": 0,
+    "jobicy": 6,
     "workingnomads": 0,
-    "jobicy": 12,
-    "remoteok": 0,
+    "arbeitnow": 16,
     "jobspresso": 1,
-    "arbeitnow": 23,
     "mindtheproduct": 2,
-    "weworkremotely": 36,
+    "remoteok": 3,
     "ycjobs": 24,
     "himalayas": 0,
     "aijobs": 0,
     "welcometothejungle": 0,
-    "shine": 8,
-    "wellfound": 27,
-    "lennysjobs": 0,
-    "iimjobs": 0,
-    "builtin": 2,
+    "weworkremotely": 41,
     "hirist": 0,
-    "foundit": 0,
-    "jsearch": 26,
-    "instahyre": 10
+    "wellfound": 27,
+    "builtin": 2,
+    "iimjobs": 0,
+    "shine": 8,
+    "lennysjobs": 0,
+    "instahyre": 12,
+    "jsearch": 23
   },
   "sponsorRows": 142604,
   "atsDetection": {
-    "companies": 89,
+    "companies": 91,
     "detected": 89,
-    "ms": 0
+    "ms": 6005
   },
-  "totalFetched": 688,
-  "corpus": 14843,
-  "sourcesOk": 28,
+  "totalFetched": 682,
+  "corpus": 14808,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 326,
-  "dedupRemoved": 67,
-  "newListings": 7,
+  "matched": 331,
+  "dedupRemoved": 69,
+  "newListings": 10,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "311ea8b98623",
-      "title": "Principal Product Manager, Document Domain",
-      "employer": "PandaDoc",
+      "id": "a2dd6298f286",
+      "title": "Senior Product Manager, Panel (Remote, EU/UK)",
+      "employer": "Maze",
       "total_score": 0.23
     },
     {
-      "id": "a01c42d18921",
-      "title": "Principal Product Manager - Simple Trading, Growth & Retention",
-      "employer": "OKX",
+      "id": "625ff1e9139c",
+      "title": "Group Product Manager &#8211; Core Products",
+      "employer": "Marqeta",
       "total_score": 0.23
     },
     {
-      "id": "ecc1b2e0ca57",
-      "title": "Principal Product Manager - Professional Trading Tools & Experience",
-      "employer": "OKX",
+      "id": "9db3266fd524",
+      "title": "Senior Product Manager, Custody",
+      "employer": "Paxos",
       "total_score": 0.23
     },
     {
-      "id": "dc01709d7152",
-      "title": "Principal Product Manager, Sandboxes",
-      "employer": "Docker",
+      "id": "14b3339f9876",
+      "title": "Lead Product Manager, Financial Institutions",
+      "employer": "TRM Labs",
       "total_score": 0.23
     },
     {
-      "id": "6a2da3597bb0",
-      "title": "Senior Product Manager - Social Networking",
-      "employer": "Kraken",
-      "total_score": 0.18
+      "id": "29c9a0f7edfb",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "employer": "Hopper",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 7,
+    "appended": 10,
     "updated": 252
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 2,
+  "pendingApprovals": 0,
   "backlog": 76,
   "assetsToReview": 0,
-  "pendingActions": 2,
+  "pendingActions": 0,
   "stageMs": {
-    "visa": 1776,
-    "company_discovery": 67,
-    "ats_fetch": 12154,
-    "boards": 25586,
-    "signals": 820,
-    "google": 2750
+    "visa": 2989,
+    "company_discovery": 1449,
+    "ats_fetch": 27091,
+    "boards": 12004,
+    "signals": 8188,
+    "google": 3644
   },
-  "durationMs": 43158,
-  "requests": 294
+  "durationMs": 55369,
+  "requests": 645
 }

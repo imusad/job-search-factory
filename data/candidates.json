@@ -7327,5 +7327,115 @@
     ],
     "nominated_at": "2026-11-28T09:09:06.727Z",
     "description": "Multiplayer for your coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Voice Cursor",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Speak to your computer. It handles the rest\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GLM-5.4",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Z.ai's first loop transformer, built for coding\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ContentIn for Agents",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Schedule LinkedIn posts from Claude or ChatGPT, free\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AdsGroom",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Launch Meta & Google Search Ads with AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Bobble.do",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Every Mac deserves its own bobblehead\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Scholar Search by Context.dev",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Find research papers from what you half remember\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Skillland",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Agent skills, scored before you install them\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Munito AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "EU inference API for open models, private by default\n Discussion \n |\n Link"
+  },
+  {
+    "name": "RankTheSearch",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.073Z",
+    "description": "Make the TikTok posts your buyers are already searching for\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wender Desktop",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-11-29T09:04:03.074Z",
+    "description": "A 100% free Paper alternative\n Discussion \n |\n Link"
   }
 ]
