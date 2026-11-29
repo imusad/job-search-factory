@@ -1,10 +1,6 @@
 {
-  "runAt": "2026-11-29T09:03:58.707Z",
+  "runAt": "2026-11-29T21:24:00.540Z",
   "failures": [
-    {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
@@ -12,97 +8,98 @@
   ],
   "sourceCounts": {
     "greenhouse": 240,
-    "ashby": 63,
+    "ashby": 64,
     "workable": 0,
     "lever": 103,
     "smartrecruiters": 39,
     "rippling": 14,
     "workday": 58,
     "remotive": 0,
-    "jobicy": 6,
     "workingnomads": 0,
-    "arbeitnow": 16,
-    "jobspresso": 1,
-    "mindtheproduct": 2,
+    "jobicy": 8,
+    "arbeitnow": 12,
     "remoteok": 3,
+    "jobspresso": 2,
+    "mindtheproduct": 3,
     "ycjobs": 24,
     "himalayas": 0,
     "aijobs": 0,
+    "weworkremotely": 43,
     "welcometothejungle": 0,
-    "weworkremotely": 41,
+    "foundit": 0,
     "hirist": 0,
-    "wellfound": 27,
-    "builtin": 2,
+    "wellfound": 25,
     "iimjobs": 0,
+    "builtin": 2,
     "shine": 8,
     "lennysjobs": 0,
-    "instahyre": 12,
-    "jsearch": 23
+    "instahyre": 14,
+    "jsearch": 25
   },
   "sponsorRows": 142604,
   "atsDetection": {
-    "companies": 91,
+    "companies": 89,
     "detected": 89,
-    "ms": 6005
+    "ms": 0
   },
-  "totalFetched": 682,
-  "corpus": 14808,
-  "sourcesOk": 27,
+  "totalFetched": 687,
+  "corpus": 14858,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 331,
-  "dedupRemoved": 69,
-  "newListings": 10,
+  "matched": 333,
+  "dedupRemoved": 71,
+  "newListings": 11,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "a2dd6298f286",
-      "title": "Senior Product Manager, Panel (Remote, EU/UK)",
-      "employer": "Maze",
+      "id": "8132b95615a4",
+      "title": "Director, Product Management (Security)",
+      "employer": "Cribl",
       "total_score": 0.23
     },
     {
-      "id": "625ff1e9139c",
-      "title": "Group Product Manager &#8211; Core Products",
-      "employer": "Marqeta",
+      "id": "ce9d5660582d",
+      "title": "Senior Product Manager",
+      "employer": "RapidAI",
       "total_score": 0.23
     },
     {
-      "id": "9db3266fd524",
-      "title": "Senior Product Manager, Custody",
-      "employer": "Paxos",
-      "total_score": 0.23
+      "id": "03f793dee7c3",
+      "title": "Senior Product Manager",
+      "employer": "Arintra",
+      "total_score": 0.18
     },
     {
-      "id": "14b3339f9876",
-      "title": "Lead Product Manager, Financial Institutions",
-      "employer": "TRM Labs",
-      "total_score": 0.23
+      "id": "c018fc96424f",
+      "title": "Senior Product Manager, Growth",
+      "employer": "Maven Clinic",
+      "total_score": 0.13
     },
     {
-      "id": "29c9a0f7edfb",
-      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
-      "employer": "Hopper",
-      "total_score": 0.23
+      "id": "d61729e422c0",
+      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "employer": "Ewor",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 10,
-    "updated": 252
+    "appended": 11,
+    "updated": 251
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 0,
-  "backlog": 76,
+  "backlog": 78,
   "assetsToReview": 0,
   "pendingActions": 0,
   "stageMs": {
-    "visa": 2989,
-    "company_discovery": 1449,
-    "ats_fetch": 27091,
-    "boards": 12004,
-    "signals": 8188,
-    "google": 3644
+    "visa": 3945,
+    "company_discovery": 43,
+    "ats_fetch": 13952,
+    "boards": 23230,
+    "signals": 3019,
+    "google": 2553
   },
-  "durationMs": 55369,
-  "requests": 645
+  "durationMs": 46745,
+  "requests": 294
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:03:58.707Z",
-  "corpus": 682,
+  "generated_at": "2026-11-29T21:24:00.540Z",
+  "corpus": 687,
   "matched": 262,
   "listings": [
     {
@@ -464,7 +464,7 @@
       "key": "coinbase|group product manager ai foundations",
       "title": "Group Product Manager, AI Foundations",
       "employer": "Coinbase",
-      "hiring_location": "Remote - USA, Anywhere in the World, Columbia, South Carolina, US",
+      "hiring_location": "Remote - USA, Anywhere in the World, Oregon, US, Juneau, Alaska, US",
       "work_model": "Remote-Geo-Restricted",
       "product_domain": "fintech",
       "phase1": 0.29,
