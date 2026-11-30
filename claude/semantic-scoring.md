@@ -22,6 +22,6 @@ You are the semantic-scoring tier of the Job Search Factory. Work only inside th
    ```json
    { "generated_at": "...", "scores": [ { "id": "<listing id>", "experience_raw": 2.8, "experience_evidence": [ { "line": 258, "quote": "Own two production AI products end-to-end", "ach": "ACH-001" } ], "domain_raw": 3.0, "domain_evidence": [ ... ], "rationale": "..." } ] }
    ```
-6. Run `npm run semantic:apply -- data/semantic/<file>.json --dry-run`. Fix every REJECTED entry (wrong line or quote) and rerun until it is clean, then run without `--dry-run` to update the Sheet.
+6. **Mandatory: the scores only reach the Sheet through this step. Never skip it, and never run the command with `--help` (it has no help text; it reads the file you give it).** Run exactly `npm run semantic:apply -- data/semantic/<the file you just wrote>.json --dry-run`. Fix every REJECTED entry (wrong line or quote) and rerun until the output shows `"rejected": 0`. Then run the same command **without** `--dry-run`; it updates the Sheet and prints `accepted`, `rejected` and `updated` counts. The cloud environment already has the Google credentials. If the real run errors, report the exact error line in your final message instead of stopping silently.
 7. Commit the scores file to a branch `claude/semantic-<date>` and push it (audit trail). Do not modify any other file.
-8. Finish with one line: accepted / rejected counts.
+8. Finish with one line: accepted / rejected / updated counts from the real (non-dry) run. If you did not run it, say so first.
