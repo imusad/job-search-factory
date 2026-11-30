@@ -1,6 +1,6 @@
 # Master Document for Experience: Iman Sadhu
 
-**Last updated:** 25 Nov 2026 (reconciled against Iman's finalised GPM resume: team reverted to 3 (2 PMs, 1 BA) from the briefly-recorded 5; suite reverted to 3 products from 4; first-product users corrected to 0 to 30+ from 0 to 200+; Client A markets corrected to 10 from 7; Client D resume wording changed to "a UK biopharmaceutical company"; Client F (BI) resume wording changed to "a major German biopharmaceutical company" — flagged for Iman to confirm, as it narrows the anonymising effect. Superseded prior 13 Nov 2026 update: ACH-078 to ACH-086 knowledge-graph and upstream-retrieval experience from Copilot dump; glossary, metrics, keywords and gap updates)
+**Last updated:** 28 Nov 2026 (resume rule set v2 added as Part 1.6 and wired into Part 1 workflow, R11 and R15; ACH-100 to ACH-105 added from Iman's confirmations; three global pharma accounts, 3 client tracks and 25 client teams confirmed from Iman's manual resume; style reference reduced to habits, reference resume text archived). **Previous update:** 25 Nov 2026 (reconciled against Iman's finalised GPM resume: team reverted to 3 (2 PMs, 1 BA) from the briefly-recorded 5; suite reverted to 3 products from 4; first-product users corrected to 0 to 30+ from 0 to 200+; Client A markets corrected to 10 from 7; Client D resume wording changed to "a UK biopharmaceutical company"; Client F (BI) resume wording changed to "a major German biopharmaceutical company" — flagged for Iman to confirm, as it narrows the anonymising effect. Superseded prior 13 Nov 2026 update: ACH-078 to ACH-086 knowledge-graph and upstream-retrieval experience from Copilot dump; glossary, metrics, keywords and gap updates)
 **Purpose:** Single source of truth for Iman Sadhu's work experience. Tailored resumes are generated from this file for specific job listings. New context is added over time (Part 11).
 **Built from:** (1) resume "Iman Sadhu Senior PM Resume.docx", (2) Copilot retrieval files 1 and 2 (emails, Teams chats and channels, meeting recaps and transcripts, 1 Aug to 12 Oct 2026), (3) the full transcript of the 17 Sep 2026 determinism-testing meeting, (4) the resume strategy file (Oct 2026), (5) a Copilot dump on vector-database and semantic-retrieval work (meeting notes from Jul to Oct 2025 and Sep 2026; SRC-5), (6) a second Copilot dump on RAG, explainability, agents and observability (SRC-6), (7) six transition-activity files (banner and email releases; SRC-7), (8) a Copilot dump of Iman's interactions with the Business Analyst (SRC-8), (9) Iman's value-summary card and confirmations of 13 to 14 Oct 2026 (SRC-9), (10) the client's cost-saved dashboards for Client D, 2022 to Aug 2026 (33 screenshots) and the 8-page business impact report built from them (SRC-10), (11) Iman's agentic email-authoring deck presented to the business team on 17 Sep 2026 (SRC-11), (12) Iman's stylization-pipeline I/O and testing deck, 29 Jul 2026 (SRC-12), (13) a Copilot dump on knowledge-graph, upstream-retrieval and content-relationship work (emails, Teams chats, meeting transcripts, files, Mar 2026 to Oct 2026; SRC-14).
 
@@ -47,27 +47,29 @@
 
 > If you are an AI assistant using this file to write or tailor a resume or cover letter, follow Part 1 exactly. Parts 2 to 11 are data. Part 12 is evidence for checking only.
 >
-> **Style reference (set 25 Nov 2026, Iman):** `experience/style-reference.md` holds Iman's finalised resume. It is the approved standard for story writing, depth, voice and layout, and overrides the "do not open earlier resumes" line below for those purposes only. Facts still come only from this file.
+> **Resume rule set v2 (set 28 Nov 2026, Iman):** resumes are built by Part 1.6. Where any older rule or step in Part 1 or Part 10 disagrees with Part 1.6, Part 1.6 wins.
+>
+> **Style reference (set 25 Nov 2026, revised 28 Nov 2026):** `experience/style-reference.md` holds the habits for voice, depth and layout, not sentences. Iman's finalised resume text is archived at `experience/archive/reference-resume-2026-11-25.md` and is **not** opened during generation (Part 1.6 §8): every bullet is written fresh from this file and the listing's weave map. Facts still come only from this file.
 >
 > **Sources (set 18 Oct 2026, Iman):** build every resume and cover letter only from `CLAUDE.md` and this file. Do not open, compare with, copy from or reuse any earlier resume, cover letter, template file or application folder, and do not build from an existing .docx. Layout is defined in Part 10.9. Generated lines (R14) in any earlier resume are not evidence and are never read or reused. The only other inputs are the job listing and the product research in step 1b.
 
 ### 1.1 Workflow
 
-1. **Read the job listing.** Extract must-haves, nice-to-haves, seniority signals, domain (pharma, AI, SaaS, consumer) and keywords.
+1. **Read the job listing (Part 1.6 §1).** Segment it into Identity, Responsibilities, Requirements and Signals; discover the role's arc in one sentence; name its weight centre (scope, impact, ownership or people leadership).
 1b. **Product research brief (gated; added 18 Oct 2026).** Before selecting any evidence, write `Job search/Applications/<Company>/Product brief.md` (one page; this is the one file the step writes, and it is not read for any other application). Cover: (a) what the product is, who uses it, its core capabilities and how it works (the listing first; if it says little, the company site, product pages and docs); (b) competitors and positioning; (c) company stage, PM type (growth, platform, 0-to-1, enterprise, AI) and whether it is regulated; (d) recent launches, funding and strategy shifts, each with source and date, never invented. End with a **capability map**: 4 to 6 product capabilities, each mapped to specific ACH IDs in Iman's evidence with a one-line reason, and a flag where the match is weak or missing (R12). Do not select evidence or write a summary until the brief exists. The brief decides which AI points lead, the row titles and order (R11), and the KPI tiles.
-1c. **Keyword extraction (R15; added 26 Nov 2026).** Before selecting evidence, extract every term from the listing in its own wording and keep the list for steps 4b and 4d. Save the listing text beside the bundle as `out/<id>/listing.json` (`full_description`), so the validator can confirm every term came from the listing.
-2. **Scan Part 4** (the quick-pick index). Match listing requirements to Tags, Theme and Role. List requirements with no match and say so. Do not stretch facts; you may add generated lines under R14, never as a replacement for a fact.
-3. **Pick achievements.** Prefer entries that match the most must-haves. Use `USE` entries first, then `USE-SOFT`. Skip `CONFIRM-FIRST` entries unless the user confirmed them in this conversation.
-3b. **Anchor plus variable (replaces "include everything"; 18 Oct 2026).** Two parts.
-   - **Anchor, on every resume:** suite revenue (ACH-064), cumulative cost savings (ACH-069), the team and leadership facts (ACH-060), and the AI credibility core: production LLM ownership (ACH-001), evaluation (ACH-002, ACH-074), deterministic testing (ACH-044), explainability (ACH-003, ACH-013). These are near-universal credibility signals (Part 10.1 Gate 5); step 2's "no match" filter must not drop them. AI evidence keeps priority over every other theme.
-   - **Variable, chosen per product:** all other evidence is ranked by the capability map from step 1b. Lead with the 3 to 5 AI points that best mirror the product's capabilities and say them in the product's terms where the evidence supports it. Evidence that does not serve this product may be cut; never pad. Fit the page by cutting the least relevant evidence first, then by tightening words (R8).
+1c. **Keyword phrase extraction (R15, Part 1.6 §2).** Before selecting evidence, extract 35 to 60 phrases from every section of the listing in its own wording, each tagged `must`, `nice` or `responsibility`. Save the listing text beside the bundle as `out/<id>/listing.json` (`full_description`), so the validator can confirm every term came from the listing.
+2. **Map every phrase to the master (Part 1.6 §3, weave first, gap last).** Search Part 4 tags, Part 5 narratives, Part 6 and Part 7.2 for each phrase; score adjacency 0 to 3; apply the honesty test; classify `used`, `bridge` or `gap`. The result is the weave map, written to `keywords`.
+3. **Pick achievements from the weave map.** Prefer entries that carry the most `must` and `responsibility` phrases. Use `USE` entries first, then `USE-SOFT`. Skip `CONFIRM-FIRST` entries unless the user confirmed them in this conversation.
+3b. **Anchor plus variable (revised 28 Nov 2026, Part 1.6 §5.4).** Two parts.
+   - **Anchor, on every resume:** suite revenue (ACH-064), cumulative cost savings (ACH-069), AI evaluation and explainability (ACH-002, ACH-003) and the two production LLM products (ACH-001). Reworded per listing, never removed.
+   - **Variable, chosen per listing:** everything else comes from the weave map. AI bullets scale with how AI-heavy the listing is (Part 1.6 §5.5); AI evidence no longer outranks the listing's own priorities. Evidence that does not serve this listing is cut; never pad.
    - **Highlight for review:** in the .docx, highlight yellow every generated line or phrase (R14 types G1 and G2). Do not highlight plain facts, including facts reworded for length or order. The hand-over note lists each highlighted line with the reason and the ACH ID. Highlights appear in the review .docx only; the clean PDF is made after Iman approves.
    - **Fresh-build rule (replaces the old sameness check; 18 Oct 2026):** never look at earlier resumes, so build each one from facts, not from phrasing. Write every bullet from the entry's facts in Part 5 and the product brief's capability map, and state which capability or listing requirement it answers (Selection log). If a bullet would read the same on a resume for any product, rewrite it around this product or cut it. Headline facts (revenue, savings, team) may repeat across resumes; their wording and the order they appear in must come from this product's brief. Do not copy the Part 2 summary variants verbatim; write the summary from the brief.
-4. **Write bullets** from each entry's facts, not its sentence structure. Long fields are records (most run 35 to 70 words) and are not resume copy; rewrite every bullet to R9. Adopt the listing's wording only where the entry's evidence supports it (for example, "evaluation framework" may become "model quality framework").
-4b. **Keyword pass.** Check the draft against the Part 7.2 keyword banks. Keep the AI core terms (LLM, deterministic testing, explainability, evaluation, guardrails, RAG where the evidence supports them) on every resume, and add other bank terms the evidence supports where the product or listing cares about them. Use the named concept, not a paraphrase (write "deterministic testing", not "proved it is deterministic"). Skills rows are reordered and renamed per product, not copied.
+4. **Write bullets** from each entry's facts and the weave map, not the entry's sentence structure (Part 1.6 §3d, §5, §6). Long fields are records and are not resume copy; rewrite every bullet to R9 in the listing's vocabulary where the honesty test passes.
+4b. **Keyword pass.** Place every `used` phrase by its tag (Part 1.6 §3e). Use Part 7.2 bank terms only where this listing cares about them; the AI core terms follow the listing's AI weight (§5.5), not a fixed list. Skills rows are reordered and renamed per listing, not copied.
 4c. **Generate pass (added 19 Oct 2026, R14).** After the fact bullets are written, use the brief's capability map to add generated lines that make the resume read as written for this product: G1 relevance lines and G2 implied-practice lines. Each cites the ACH ID it follows from, is highlighted yellow, and is listed in the hand-over with what Iman must confirm. Respect the R14 limits.
-4d. **Keyword coverage and ATS check (R15, R16; added 26 Nov 2026).** Classify every extracted term `used` or `gap`. For each `used` term the exact wording must be on the resume, in the Skills block or Summary and, for core requirements, in a bullet; for each `gap` term record the reason and make sure it is not on the resume. Write the result to `keywords` in assets.json (`{term, status, where | reason}`), run `assets:validate`, and report the totals. Then confirm the ATS twin builds from the same content (R16).
-5. **Check the draft** against the six gates in Part 10.1 and the length targets in R8.
+4d. **Keyword coverage and ATS check (R15, R16).** Write the weave map to `keywords` in assets.json (`{term, tag, status, ach, score, where | reason, searched}`, Part 1.6 §3f), run `assets:validate`, and report the totals (used, bridged, gaps). Then confirm the ATS twin builds from the same content (R16).
+5. **Check the draft** against the six gates in Part 10.1 and the one-page rules in Part 1.6 §9 (one estimate, one trim pass, no loops).
 6. **Output** the resume, then the Selection log and Open items (1.3).
 
 ### 1.2 Rules
@@ -84,11 +86,11 @@
 | R8 | **Length.** One page, always (restated 27 Nov 2026, Iman: a resume that runs to two pages is rejected). **One page means one page with room to spare:** the fit test reserves `page_safety_lines` (3) blank 10 pt lines, so the page still holds in Word, Pages and Google Docs, whose line breaks differ (on 26 Nov 2026 two resumes each had under 2 lines of room and one spilled to page 2). The publisher cuts the highest-rank bullets until the padded test is one page, can go below the 20-bullet authoring minimum down to `resume_bullets_floor` (16) because one page outranks bullet count, never cuts the only carrier of a `used` keyword (R15), and refuses to publish if it still cannot fit. Judge length by lines, not bullet counts: the current role carries about 26 to 31 one-line bullets across its story rows (R11) (reduced from 30-36 on 24 Nov 2026, when body type went to 10 pt and margins to 0.3 in), the prior role 2 to 3 lines, each older role 1 to 2 lines. Fit the page by shortening wording, never by dropping a must-have or supporting fact. (Updated 15 Oct 2026; the old 3-to-5-bullet cap forced many facts into a few long bullets.) |
 | R9 | **Style (result first, consultant-style).** Lead with the outcome or number, then how it was achieved ("Cut content turnaround 50% with a production GenAI pipeline."); if the entry states no result, lead with an action verb. **Bullet length (revised 25 Nov 2026, Iman — the earlier "every bullet fits on one line" rule made generated resumes read thinner than Iman's own):** most bullets are one line (about 15 to 18 words), and **up to about a quarter may run to two lines (about 25 to 32 words)** where the point is the product thinking rather than a fact — the strategy row above all, and architecture bullets that name real components. A two-line bullet must earn it: say the bet, the before-and-after, or who benefits and by how much ("merging three separate, effort-intensive product workflows into a single AI-native workflow"), never pad a fact with adjectives. When an entry holds two unrelated facts, write two one-line bullets rather than one long one. No stacked em-dashes, no chains of semicolons. When the evidence shows a design was built with engineering, say so ("with engineering", "co-designed with engineering"); credit Iman for the product decisions, not the engineering build. Bold one anchor per bullet (the number or key term), never several. No first person. No "responsible for" or "helped to". Name a tool only where the evidence shows it was used. (Updated 15 Oct 2026.) |
 | R10 | **No duplicates.** Do not use two entries that describe the same work (for example ACH-011 overlaps ACH-044 and ACH-045; pick one or merge). |
-| R11 | **Layout (Iman's preferred format, set 15 Oct 2026).** One page. Header (name, headline, contact), then Summary, an "Impact at a glance" strip of 4 headline figures from Part 6 (reduced from 6 on 24 Nov 2026): 2 fixed tiles (suite revenue, cumulative cost savings) and 2 chosen for relevance to the product, each with a one-line reason in the hand-over note (updated 18 Oct 2026; each tile is a figure plus a caption that says what moved and from where, e.g. "~87%: content-selection accuracy, up from ~67%"; prefer business figures such as revenue, revenue share, savings and satisfaction over process figures), Skills as labelled rows, Experience for the current role told as a story in labelled rows, using the default rows below as a menu, not a fixed list (updated 18 Oct 2026). **Default order and balance (set 25 Nov 2026 from Iman's finalised resume; this is the shape to keep):** Value generated via Products (5 bullets) · The strategy (5) · What I built (4) · How I made it trustworthy (3) · How I delivered (5) · Whom I led (2). Row titles and emphasis are still tailored from the capability map (step 1b) — rename rows in the product's own terms, and a product whose team cares most about one theme may move that row up one place and gain a bullet or two. **But keep the arc and the balance:** never collapse the strategy row to make space, and never let one row exceed about 5 bullets. A resume where testing or architecture swells to 7 bullets while strategy shrinks to 2 reads as a specialist's plan, not a product leader's story (seen 25 Nov 2026 on the first Cloudflare build). Keep the story logic: answer first, then mandate, build, quality, delivery, people. Default menu, answer first: The value (revenue, savings, satisfaction, scale), The strategy (business and product strategy only: roadmap ownership, budget and team, suite strategy, market assessment and benchmarking, product-market-fit validation, release phasing; architecture and platform choices such as the vector database belong in What I built), What I built, How I made it trustworthy (evaluation, deterministic testing, AI safety, explainability), How I delivered, Whom I led, How I work (AI-native across the product lifecycle: name the AI tool used for each task). A product leader should be able to read the rows top to bottom and follow mandate, build, quality, delivery and impact. The prior role as one labelled row, Earlier experience as compact one-liners, Education. Readability: body text 10 pt, nothing in the file below 9 pt, margins 0.3 in on all sides, visible spacing between rows, one bold anchor per bullet; fit the page by shortening wording or cutting a bullet, never by shrinking type, spacing or margins (updated 24 Nov 2026). Build the file from the layout specification in Part 10.9, not from an existing document. The plain single-column, no-table ATS twin is no longer optional: it is produced on every run (R16). |
+| R11 | **Layout (Iman's preferred format, set 15 Oct 2026).** One page. Header (name, headline, contact), then Summary, an "Impact at a glance" strip of 4 headline figures from Part 6 (reduced from 6 on 24 Nov 2026): 2 fixed tiles (suite revenue, cumulative cost savings) and 2 chosen for relevance to the product, each with a one-line reason in the hand-over note (updated 18 Oct 2026; each tile is a figure plus a caption that says what moved and from where, e.g. "~87%: content-selection accuracy, up from ~67%"; prefer business figures such as revenue, revenue share, savings and satisfaction over process figures), Skills as labelled rows, Experience for the current role told as a story in labelled rows, using the default rows below as a menu, not a fixed list (updated 18 Oct 2026). **Rows, order and balance (revised 28 Nov 2026, rule set v2 — supersedes the fixed 5/5/4/3/5/2 shape of 25 Nov 2026):** follow Part 1.6 §5 and §6. Rows are named from the listing's arc, ordered as a storyline (answer, then mandate, then proof, then execution, then people), 5 to 6 rows of 2 to 5 bullets, 20 to 26 bullets in all, the strategy row at least 3 bullets with one two-line bullet. Never collapse the strategy row to make space, and never let one row exceed 5 bullets. Default menu, answer first: The value (revenue, savings, satisfaction, scale), The strategy (business and product strategy only: roadmap ownership, budget and team, suite strategy, market assessment and benchmarking, product-market-fit validation, release phasing; architecture and platform choices such as the vector database belong in What I built), What I built, How I made it trustworthy (evaluation, deterministic testing, AI safety, explainability), How I delivered, Whom I led, How I work (AI-native across the product lifecycle: name the AI tool used for each task). A product leader should be able to read the rows top to bottom and follow mandate, build, quality, delivery and impact. The prior role as one labelled row, Earlier experience as compact one-liners, Education. Readability: body text 10 pt, nothing in the file below 9 pt, margins 0.3 in on all sides, visible spacing between rows, one bold anchor per bullet; fit the page by shortening wording or cutting a bullet, never by shrinking type, spacing or margins (updated 24 Nov 2026). Build the file from the layout specification in Part 10.9, not from an existing document. The plain single-column, no-table ATS twin is no longer optional: it is produced on every run (R16). |
 | R12 | **Gaps.** If the file has no evidence for a requirement (for example scale or revenue figures, Part 11), say so in Open items. Do not fill the gap: never claim the missing number, certification, tool, outcome or domain experience. A relevance bridge (R14, type G1) may say what transfers from Iman's recorded work; it may not say the missing thing exists. |
 | R13 | **Cover letters — REVISED 25 Nov 2026 (Iman): write a real letter in prose, not resume points.** The 15 Oct bullet-section format below is superseded. Format: date, recipient line, "Dear <Company> <team>," then 4 to 6 short prose paragraphs (250 to 380 words), "Kind regards," and the name. Order: (1) a specific observation about the company's product or a recent, dated, public development, and why that problem is the reason for applying; (2) one story told properly (situation, what Iman decided and did, result), chosen because it mirrors that problem; (3) a second, shorter proof point tied to what the role asks for; (4) scope in one or two sentences (revenue, team, leadership); (5) the honest gap and what transfers; (6) a two-sentence close inviting a conversation about the product. Never repeat resume bullets as sentences: tell the story behind them. No lists, no bold, no clichés ("I am writing to express", "passionate", "perfect fit"). R1 to R6, R10 and R14 still apply; list the ACH IDs behind each paragraph in the Selection log. The rest of this cell is the superseded 15 Oct format, kept for history. **Superseded — Cover letters (Iman's preferred format, set 15 Oct 2026).** Same standards as the resume: R1 to R6 and R10 apply (only facts in Parts 2 to 9, mandated client wording, targets never results), and so do steps 3b and 4b (headline value figures and named keywords even if the listing did not ask). One page, about 250 to 320 words, same header style as the resume. Write for a hiring manager or product leader as a short story, in this order: (1) a 2 to 3 sentence hook naming the role and the single strongest match between Iman's work and the company's problem; (2) "The value I have delivered": 2 to 3 one-line bullets with the headline figures (suite revenue, client cost savings, satisfaction); (3) "How I build AI that holds up": 4 to 5 one-line bullets (architecture, evaluation results, deterministic and AI-safety testing, explainability); (4) "How I work": 3 to 4 one-line bullets (prototyping, requirements discipline, stakeholder communication, staying close to the models); (5) one short, honest paragraph naming the main gap against the listing and what transfers; (6) a one-line close. Sentences follow R9: result first, one idea per sentence, one bold anchor per bullet. Never state a purpose, outcome or effect that the entry does not record (for example, do not add "so the team built the right thing first time"); this applies to generated lines too. The hook and the "what carries over" paragraph may use R14 lines (G1 and G2), highlighted yellow in the review copy. Same layout specification as the resume (Part 10.9); build from it, not from an existing document. |
 | R14 | **Generated content (added 19 Oct 2026, Iman).** The resume may carry content the file does not state, so it reads as written for the product, within these rules. **Types.** G1 relevance line: links a recorded fact to what the product needs, its users or its language; it describes the practice and why it fits, and does not claim an effect of Iman's work. G2 implied practice: something the cited entry's own verbs imply but the file does not record (for example, an entry that says Iman set QA sample standards implies working with QA on test data). A G2 line must follow from a named ACH entry and be something Iman could say in an interview. **Marking.** Every G1 and G2 line is highlighted yellow in the review .docx, flagged `GEN`, and listed in the hand-over with its type, source ACH IDs and what Iman must confirm (true, reword or delete). **Limits.** (a) Never generate the classes in R1. (b) Never in the header, KPI strip, dates, Education or Earlier experience. (c) At most about a quarter of the bullets in the current role. (d) No outcome words ("so that", "resulting in", "reducing", "improving") unless the entry records that outcome. (e) Vendor-neutral wording; name a tool only where R9 allows. (f) A generated line never fills a hard gap (R12). **After review.** Approved lines stay in that one resume. They are not added to Parts 4 or 5 and are never treated as facts by later resumes. |
-| R15 | **JD keyword coverage (added 26 Nov 2026, Iman): every keyword in the listing is accounted for, and an ATS matches by exact phrase.** **(1) Extract.** Right after reading the listing (step 1c) list every skill, method, tool, domain, responsibility, qualification and seniority term in it, from every section (overview, what you will own, required, preferred, nice to have), **in the listing's own words and spelling** (UK or US as the listing writes it): normally 30 to 60 terms, never fewer than 15, one per distinct concept. Do not skip a term because it looks soft, generic or hard to evidence. **(2) Classify each term.** `used`: the evidence in Parts 2 to 9 supports it, so the listing's exact wording appears on the resume (Skills block or Summary; core requirements also in a bullet or role line). Where the listing gives both an acronym and its expansion, show both. `gap`: no evidence. A gap term is never added to the resume in any form (not in Skills, not hidden, not as "familiar with"), and a reason is recorded (R1, R12). **(3) Adjacent evidence.** Use the listing's phrase only where it is true to the entry (for example "MVP experiments" for MVP-led validation, or "navigated ambiguity" for problem validation before solutioning); each such reword is listed in Open items, and a bullet that adds a characterisation the entry does not state is a G1 line (R14). Never turn a gap into `used` by generating content. **(4) No stuffing.** No invisible, white, tiny or off-page text, no keyword lists detached from evidence, no term repeated to game a count. **(5) Cutting.** When the page is fitted (R8), never cut the only bullet that carries a `used` term; cut another bullet or shorten wording. **(6) Deliver** the keyword coverage matrix (term | used or gap | where on the resume, or the gap reason) with the totals (for example "38 of 52 used; 14 gaps"), and carry every gap in the listing's required qualifications into Open items as a knockout risk and, where honest, into the cover letter. The deterministic check lives in `assets:validate` (`keywords` in assets.json); a bundle without a valid matrix cannot be published. |
+| R15 | **JD keyword coverage (added 26 Nov 2026, revised 28 Nov 2026 for rule set v2): every phrase in the listing is accounted for, and an ATS matches by exact phrase.** **(1) Extract** phrases, not lone words, per Part 1.6 §2: 35 to 60 (never fewer than 25), from every section, **in the listing's own words and spelling**, each tagged `must`, `nice` or `responsibility`. Do not skip a phrase because it looks soft or hard to evidence. **(2) Map and classify** per Part 1.6 §3 (weave first, gap last): `used` (adjacency 2 or 3) puts the listing's exact wording on the resume, placed by its tag; `bridge` (adjacency 1) may appear only inside a G1 line, never in the Summary or Skills; `gap` (adjacency 0) never appears in any form, and lists at least 3 places searched and a real reason (R1, R12). Where the listing gives both an acronym and its expansion, show both. **(3) Adjacent evidence** is the default route: a reworded fact that passes the honesty test (Part 1.6 §3c) stays a Fact; list each reword in Open items. Never turn a gap into `used` by generating content. **(4) No stuffing.** No invisible, white, tiny or off-page text, no keyword lists detached from evidence, no term repeated to game a count. **(5) Cutting.** When the page is fitted (R8), never cut the only bullet that carries a `used` term; cut another bullet or shorten wording. **(6) Deliver** the keyword coverage matrix, which is the weave map (term · tag · status · ACH · where on the resume, or the bridge or gap reason) with the totals (for example "38 of 52 used; 6 bridged; 8 gaps"), and carry every gap in the listing's required qualifications into Open items as a knockout risk and, where honest, into the cover letter. The deterministic check lives in `assets:validate` (`keywords` in assets.json); a bundle without a valid matrix cannot be published. |
 | R16 | **ATS-safe file (added 26 Nov 2026, Iman).** Every run produces two resume files from the same, already-fitted content: the designed resume (Part 10.9, for people) and an ATS twin for uploading to applicant-tracking systems and job portals (`resumeAtsDoc`). The ATS twin has one column and no tables, text boxes, columns, shading, images, icons, headers or footers; the contact line sits in the body; real Heading styles for Summary, Impact at a glance, Skills, Experience, Earlier experience and Education; real list bullets (a bullet glyph, then a space); the Part 3 job titles exactly; role lines as Title | Company | Dates with consistent month dates (R7); Calibri 10 pt; text-selectable PDF. Impact tiles become plain lines ("USD 4M+: Suite licence revenue"). It carries the same bullets as the designed resume, so no keyword appears in it that is absent from the designed resume (R15). Upload the ATS twin to portals and parsers; send the designed resume to people. The ATS twin is a resume too, so R8 applies to it in full: one page with the same safety margin, fitted on its own (its layout wraps differently), dropping lowest-priority bullets from the twin only if it needs to and never the sole carrier of a `used` keyword (R15); two pages is never acceptable. |
 
 ### 1.3 Required output
@@ -96,7 +98,7 @@
 1. The resume.
 2. **Selection log:** a table with columns Bullet, Type (Fact, G1 or G2), ACH ID, Requirement matched, Flag.
 3. **Open items:** (a) `USE-SOFT` entries used and why, (b) `CONFIRM-FIRST` entries skipped, (c) listing requirements with no evidence, (d) metrics worth fetching (Part 10.6), (e) every G1 and G2 line, with what Iman must confirm.
-3b. **Keyword coverage matrix (R15):** term | used or gap | where used or gap reason, with totals, plus the ATS twin (R16) and the page count with its safety margin (R8).
+3b. **Keyword coverage matrix, the weave map (R15, Part 1.6 §3f):** term | tag | used, bridge or gap | ACH | where used, or the bridge or gap reason, with totals, plus the ATS twin (R16) and the page count with its safety margin (R8).
 4. **Cover letter, when asked:** follow R13, and list the ACH ID behind each bullet in the Selection log so every claim can be traced.
 
 ### 1.4 Paste-ready prompt
@@ -113,6 +115,80 @@ JOB LISTING:
 ### 1.5 Note for the human reader
 
 Parts 2 to 9 are the data an assistant reads. Part 10 is your resume playbook. Part 11 lists known gaps and the template for adding entries. Part 12 holds the verbatim quotes behind the achievements and can be skipped unless you are checking a claim. After you edit the file, update "Last updated" at the top.
+
+### 1.6 Resume rule set v2 (approved by Iman, 28 Nov 2026)
+
+Why it exists: generated resumes all looked the same (sentences copied from the reference resume and the example bundle, a fixed row skeleton, a nine-item anchor), listing keywords did not reach the page, and keywords were not woven into a story. This set fixes all three. It overrides any older rule or step it contradicts. The deterministic checks live in `src/assets/validate.js`.
+
+**§1 Parse the listing**
+- **1a Segment** every line into four layers: Identity (company, team, product area, mission, title, level), Responsibilities (day-to-day work), Requirements (must-haves and nice-to-haves) and Signals (seniority language, domain hints, culture, compensation, location).
+- **1b Discover the role's arc.** Read Identity and Responsibilities together and ask what story this role lives inside. Write it as one sentence of 4 to 6 verbs from start to finish. It is reasoned from this listing, never picked from a menu; two listings get the same arc only if they describe the same work. Illustrations, not templates: a PharmaTech listing might be "hear customers, separate market needs from one-off requests, build a scalable portfolio, prove it in adoption and revenue"; a developer platform might be "find developer pain, design platform APIs, ship reliable infrastructure, scale adoption". The arc sets the headline domain word, the summary's framing, the row names and order, and the cover letter's opening problem.
+- **1c Weight centre.** Name which hiring-manager question the listing stresses most: scope, impact, ownership or people leadership. That evidence gets the most prominent places, and that row leads after the value row.
+
+**§2 Extract keyword phrases**
+- **2a Phrases, not words.** From every section, pull each distinct skill, method, tool, domain term, responsibility phrase and qualification in the listing's own wording and spelling, 2 to 5 words where the listing uses them together ("cross-functional delivery", "go-to-market", "regulatory compliance"). Lone generic words (software, market, data, strategy, roadmap, testing, leadership and similar) are not keywords; take the listing's phrase around them.
+- **2b Count:** 35 to 60 phrases; never fewer than 25. A short listing yields what it has; never pad.
+- **2c Tag** each phrase `must` (Requirements or stated as essential), `nice` (preferred or nice to have) or `responsibility` (a duty from the Responsibilities section).
+
+**§3 Map each phrase to the master: weave first, gap last**
+- **3a Search** Part 4 (tags, themes), Part 5 (Long, Short and Notes), Part 6 and Part 7.2 for the phrase and its component words. Record every entry that is even loosely related; search at least 3 places before calling anything a gap.
+- **3b Score adjacency** for each candidate entry:
+  - **3, Direct:** the entry uses the listing's phrase or a synonym any reader accepts ("cross-functional leadership" ↔ ACH-060 "cross-functional team").
+  - **2, Adjacent:** the entry records the **same underlying work** in different words; the gap is vocabulary, not substance. Read the entry's situation, what Iman did and the result, then ask what a listing-reader would call that work. ACH-067's "structured interviews with domain experts, analysts and end customers" to validate requirements is what this listing calls "discovery interviews"; ACH-087's bet (merge three effort-intensive workflows into one AI-native workflow so small-budget brand teams work at half the effort) is a positioning and value-proposition decision.
+  - **1, Transferable:** a related but different practice. The capability is real; the specific thing the listing asks for is not recorded ("A/B testing" ↔ ACH-002 SME-scored evaluation: both measure, only one experiments).
+  - **0, No match:** nothing relates ("pricing and packaging").
+- **3c Honesty test for a score-2 reword.** All three must be yes, or the phrase drops to 1 or 0:
+  1. **Same work?** The reworded phrase describes the activity the entry records, not a bigger or different one.
+  2. **Would Iman say it unprompted in an interview** to someone who uses the listing's vocabulary, without "well, actually, what we did was…"?
+  3. **Does the entry support the specific claim?** Read Long, Short, Metrics and Notes, including wording limits and VERIFY flags. A faintly related entry does not carry a precise claim: an entry about integration points supports "integration architecture" but not "security architecture" unless it or its Notes name security as the driver; "participated" never becomes "led"; a target never becomes a result (R2).
+- **3d Reword, don't copy.** For scores 2 and 3, write the bullet in the listing's words around the entry's facts: the listing's phrase appears naturally, the entry's number and outcome stay unchanged, and the bullet stays a `Fact` (list the reword in Open items). For score 1, the phrase may only appear inside a G1 line (R14) that says honestly what transfers; it is highlighted yellow and listed in Open items.
+- **3e Classify and place.**
+  - `used` (score 2 or 3): the listing's exact wording is on the resume. `must` phrases appear in at least two of Summary, Skills and the bullets; `nice` phrases in at least one place; `responsibility` phrases are carried by a bullet that shows the duty.
+  - `bridge` (score 1): never in the Summary or Skills, never in a fact bullet; only inside a G1 line, or left off. Record the ACH and what is not claimed.
+  - `gap` (score 0): never on the resume in any form. Record at least 3 places searched (ACH IDs or Parts) and a specific reason of at least 20 characters ("No pricing or packaging decisions in ACH-064, ACH-065 or ACH-087").
+- **3f The weave map** is the `keywords` list in assets.json: `{term, tag, status, ach, score, where | reason, searched}`. It is delivered in the Selection Log.
+
+**§4 Summary**
+- Three sentences, written for this listing. Never a Part 2 variant, and never the same opening across resumes unless the listing demands it. At most 4 lines on the page.
+- Sentence 1, scope and identity: years and breadth, the current work and the domain in the listing's language; the team of 3 only if the listing stresses people leadership.
+- Sentence 2, the headline result this listing values most: revenue (ACH-064), accuracy (ACH-002), adoption breadth (ACH-070) or delivery scale (ACH-060).
+- Sentence 3, the capability bridge: 3 to 4 capabilities in the listing's exact vocabulary that the master evidences.
+- Embed 5 to 6 `must` phrases naturally. Weaving is allowed: describe evidenced capabilities (score 2 or 3) in the listing's words. Never claim what the master does not support (R1); a summary that repeats the master's own wording does not read as written for the product.
+
+**§5 Experience section**
+- **5.1 Tiers:** current role (Senior PM, Indegene) 20 to 26 bullets in 5 to 6 rows; prior role (PM, Indegene) one row of 3 to 4 bullets; earlier roles as one-liners; education.
+- **5.2 Rows tell the listing's story the way a case-team leader writes a storyline:** (1) lead with the answer, the value created; (2) then the mandate, the strategy and thinking behind that value; (3) then the proof, what was built and why it can be trusted; (4) then the execution across teams, regions and stakeholders; (5) close with the people led. That is the logic; the labels and the number of rows come from the listing's arc. Rows may merge (people into delivery when leadership is light) or split (customer discovery as its own row when the listing centres on it). No two structurally different listings get the same row names. Labels are 1 to 3 words so the label column never sets a row's height.
+- **5.3 Balance:** 2 to 5 bullets per row (never more than 5); the strategy row at least 3 with one two-line bullet; at least one row carries the AI credibility evidence, which may sit inside "what I built" when quality is not a separate concern in the listing.
+- **5.4 Mandatory anchor** on every resume: suite revenue USD 4M+ (ACH-064), cumulative cost savings ~USD 598K (ACH-069), AI evaluation and explainability (ACH-002, ACH-003) and the two production LLM products (ACH-001). They may sit in a row, a KPI tile or the Summary. Everything else is variable, from the weave map.
+- **5.5 AI bullets scale with the listing:** AI or LLM in the requirements or core duties, 4 to 6; AI in passing or nice to have, 2 to 3; no AI, 1 to 2 (the production LLM fact plus the accuracy tile).
+
+**§6 Rows of the Senior PM, Indegene role (labels renamed per listing)**
+- **6.1 Value generated via products:** answers "what was the business impact?". 3 to 5 bullets: at least one revenue or savings figure and one scale figure. Pick what this listing cares about from ACH-064, ACH-069, ACH-007, ACH-070, ACH-066; reframe the same numbers in the listing's terms.
+- **6.2 The strategy:** answers "what strategy did this person define and implement to reach that value?". 3 to 5 bullets, at least one two-line bullet stating the bet, the before-and-after or who benefits and by how much (ACH-087 standard). Absorbs the most listing vocabulary (positioning, value proposition, go-to-market, market assessment, product-market fit, discovery and validation) from ACH-087, ACH-065, ACH-064, ACH-067, ACH-025. Business and product strategy only; architecture belongs in 6.3. This row should look the least alike between two different listings.
+- **6.3 What I built:** answers "what shipped?". 3 to 5 bullets. Must include the conversational-AI product (ACH-088 or ACH-014), the architecture (ACH-071 or ACH-077, one per R10) and the integration points (ACH-091 Veeva Vault and knowledge graph; ACH-077 or ACH-104 API middleware). Product decisions, credited "with engineering".
+- **6.4 How I made it trustworthy:** answers "can they handle quality, compliance and risk?" and "what did they do so end users and customers trust the product and its workflows?". 2 to 4 bullets, or merged into 6.3. When standalone: the evaluation framework with its accuracy result (ACH-002 or ACH-074) and at least one of deterministic testing (ACH-044), explainability for compliance reviewers and users (ACH-003, ACH-013, ACH-092) or red-team (ACH-072, CONFIRM-FIRST). Frame explainability as a trust feature when the listing cares about user confidence or adoption.
+- **6.5 How I delivered:** answers "can they ship across complexity?". 3 to 5 bullets. Must include the 28+ person cross-functional delivery across four regions (ACH-001, ACH-060), stakeholder management across 3 client tracks (ACH-095), and using Claude and LLMs to raise PDLC efficiency and sprint performance (ACH-076 PDLC workflow, ACH-094 sprint tracking and risk flagging, ACH-050 or ACH-101 story decomposition).
+- **6.6 Whom I led:** exactly 2 bullets: the team of 3, 2 PMs and 1 BA (ACH-060), and coaching on problem-first discovery, prioritisation and PRD sign-off (ACH-061). Merge into 6.5 when the listing is light on people leadership.
+
+**§7 Remaining experience**
+- **7.1 Product Manager, Indegene (Jul 2020 to Jan 2025):** one row ("Built and scaled" or the listing's words), 3 to 4 bullets chosen from: Indegene's first email and banner authoring B2B web applications (ACH-096); product NPS of 8.66 in 2022, written so a reader knows what it measures ("a product NPS of 8.66 in 2022, users' likelihood to recommend it"); scaled the cross-functional team from 3 to 26 (ACH-037); the USD 1M phased contract with a major German biopharmaceutical company, with the RFP response where the listing values presales (ACH-075, ACH-102); roadmap and releases for three global pharma accounts (ACH-038). Do not use "0 to 30+ users" (Iman, 28 Nov 2026). Lead with the fact the listing values (0-to-1 → ACH-096; revenue → ACH-075).
+- **7.2 Manager, EY India (2019 to 2020):** "Led an AI bot product for tax filing, from 0 to 1." Keep it when the listing values conversational AI or 0-to-1; compress otherwise.
+- **7.3 Strategy Consulting Manager, Sprintly Works, Finland (2019):** EUR 28K startup revenue (28% of annual) in 2.5 months; add the inventory-optimisation model when the listing values operations, supply chain or analytics.
+- **7.4 Consultant & Software Engineer, EY India (2014 to 2018):** one line, 2 of 3 facts chosen by the listing: Ease of Doing Business rank 100 to 77 via the Port Community System (public sector, digital transformation), the 99.15% digitised land platform, or the legacy-to-Guidewire migration for a US insurer (insurance, migration).
+- **7.5 Education:** "General Management, Indian School of Business · B.Tech, VIT University, Vellore". Fixed, no years (R7).
+- Earlier roles always year-only dates (R7).
+
+**§8 Anti-sameness**
+1. `experience/style-reference.md` gives voice and habits only. The reference resume text is archived (`experience/archive/reference-resume-2026-11-25.md`) and never opened during generation.
+2. `claude/assets.example.json` is for the JSON shape only; never reuse its sentences.
+3. The validator rejects a bundle with more than 6 bullets that closely match (normalised Levenshtein similarity above 0.7) the reference resume, the example bundle or any earlier bundle in `out/`.
+4. The weave map forces variety: the same ACH entry is worded around a different listing phrase each time.
+
+**§9 One-page fit (one pass, never a loop)**
+- **9.1 The routine** authors 20 to 26 bullets and sets `rank` on each by relevance to this listing: 1 to 2 for the anchors, the sole carriers of `must` phrases and the two-line strategy bullet; higher numbers for evidence the listing cares least about. It estimates the page once (about 54 lines at 10 pt with 0.3 in margins and 3 spare lines) and, only if clearly over, makes **one** trim pass, then delivers. Layout budget that keeps the estimate honest: Summary at most 4 lines, Skills at most about 6 lines, role context 1 line, row labels 1 to 3 words, prior role 3 bullets, each earlier role 1 to 2 lines.
+- **9.2 Trim order** (stop as soon as it fits): (1) shorten two-line bullets outside the strategy row to one line, keeping the metric and the listing phrase; (2) compress earlier experience; (3) prior role from 4 bullets to 3; (4) cut the highest-rank bullet from the largest current-role row; (5) drop the least relevant Skills terms, never a `used` keyword.
+- **9.3 Protected:** the sole carrier of a `used` keyword, the anchors (reword shorter, never remove), at least one two-line strategy bullet, and the header, Summary, KPI strip and Education.
+- **9.4 The publisher** (`npm run assets:publish`, no LLM cost) tests the designed resume and its ATS twin (R16) each against one page with the 3-line safety margin, cuts by `rank` while keeping everything in 9.3, down to 16 bullets, and **always publishes**: if a file is still over one page at the floor it publishes it as-is with a warning, and Iman trims by hand. Generation never fails and never regenerates for length.
 
 ---
 
@@ -156,7 +232,7 @@ Parts 2 to 9 are the data an assistant reads. Part 10 is your resume playbook. P
 
 ### 3.1 Senior Product Manager, Indegene (Feb 2025 to Present)
 
-- **Context:** AI-powered content platform for global pharma brands. Product-adoption KPIs tracked across EU, Americas, Middle East and Japan.
+- **Context:** AI-powered content platform for global pharma brands. Product-adoption KPIs tracked across EU, Americas, Middle East and Japan. **Adoption across 25 client teams** (Iman's manual resume, confirmed 28 Nov 2026; supersedes the "10 client teams" line of the 25 Nov reference resume).
 - **Scope:** Two production AI products (LLM-powered email platform and banner platform), each with two active client tracks plus a forward roadmap. 28+ person cross-functional team across four regions. Leads a three-product commercial-content suite: owns two products and the suite strategy; the other product is led by another PM (name and product to confirm); manages 2 PMs and 1 BA (ACH-060, ACH-064).
 - **Stakeholders:** VP, AVP and Director level, plus engineering leads, QA, UX, business owners and client-side reviewers.
 - **Status:** Still owning both products (confirmed by user, 12 Oct 2026). Recent activity includes structured handovers of requirements work to other product managers.
@@ -290,6 +366,12 @@ Scan this table first. Pick entries by Tags, Theme and Role, then read the full 
 | ACH-097 | Port Community System for Indian ports | Earlier career, 2014 to 2020 | Consultant, EY | #consulting #digital-transformation #metrics | Resume | `USE` |
 | ACH-098 | Inventory optimisation model for Finland's largest coffee manufacturer | Earlier career, 2014 to 2020 | Sprintly Works | #consulting #analytics #technical #metrics | Resume | `USE` |
 | ACH-099 | Brand teams seeing cost savings rose from 15 to 22 in 2026 | Ownership and business impact | PM and Sr PM, Indegene | #metrics #gtm #roadmap | Resume | `USE` (conflict with ACH-070 — read the entry) |
+| ACH-100 | Discovery interviews with HCPs and brand teams | Product development and release management | Sr PM, Indegene | #requirements #stakeholder #vision | Resume | `USE` |
+| ACH-101 | 297 user stories in 1.5 months | Product development and release management | Sr PM, Indegene | #backlog #requirements #prd | Resume | `USE` |
+| ACH-102 | RFP response behind the USD 1M phased contract | Ownership and business impact | PM, Indegene | #revenue #gtm #stakeholder | Resume | `USE` |
+| ACH-103 | Adoption goals set and tracked | Ownership and business impact | Sr PM, Indegene | #metrics #gtm #roadmap | Resume | `USE` |
+| ACH-104 | Middleware to Veeva Vault for the security architecture | Technical depth | Sr PM, Indegene | #technical #architecture #requirements | Resume | `USE` |
+| ACH-105 | Veeva CRM used as a working tool | Technical depth | Sr PM, Indegene | #technical #release-mgmt | Resume | `USE` |
 
 ---
 
@@ -1416,20 +1498,22 @@ Scan this table first. Pick entries by Tags, Theme and Role, then read the full 
 - **Flag:** `USE`
 - **Notes:**
   - **Note (user count corrected 25 Nov 2026, from "0 to 200+" to "0 to 30+"):** Team scaling 3 to 26 confirmed by Iman on 12 Oct 2026 (the earlier resume said 3 to 15). Write it as scaling the cross-functional team, not direct reports (Iman's 3 direct reports are separate, ACH-060).
+  - **Resume use (Iman, 28 Nov 2026):** do not put "0 to 30+ users" on resumes. Write the NPS so a reader knows what it measures: "product NPS of 8.66 in 2022, users' likelihood to recommend it". The scale and the survey group are not recorded; do not state them.
 
 #### ACH-038 | Roadmap and release execution across global accounts
 - **Role:** Product Manager, Indegene
 - **Period:** Jul 2020 to Jan 2025
 - **Theme:** Product Manager role, 2020 to 2025
 - **Tags:** #roadmap #release-mgmt #uat #stakeholder
-- **Long:** Owned roadmap and release execution across four global pharma accounts (including a top-5 brand), driving data-driven prioritisation, UAT/PROD sequencing and risk communication to leadership; delivered 20+ story features with cross-client rendering validation and WCAG-compliant components.
-- **Short:** Owned roadmap and releases across four global pharma accounts, including a top-5 brand.
-- **Metrics:** four global pharma accounts; 20+ story features.
+- **Long:** Owned roadmap and release execution across three global pharma accounts (including a top-5 brand), driving data-driven prioritisation, UAT/PROD sequencing and risk communication to leadership; delivered 20+ story features with cross-client rendering validation and WCAG-compliant components.
+- **Short:** Owned roadmap and releases across three global pharma accounts, including a top-5 brand.
+- **Metrics:** three global pharma accounts; 20+ story features.
 - **Confidence:** Resume
 - **Evidence:** None (resume only)
 - **Flag:** `USE`
 - **Notes:**
   - **Note:** The 20+ story features come from the strategy file's resume version. The "top-5 brand" is a pharma product brand, as on the original resume.
+  - **Corrected 28 Nov 2026 (Iman):** three accounts, not four (Iman's manual resume). Write "three global pharma accounts".
 
 ### 5.9 Earlier career, 2014 to 2020
 
@@ -1640,7 +1724,7 @@ Scan this table first. Pick entries by Tags, Theme and Role, then read the full 
 - **Evidence:** Sample resume, "How I delivered" row
 - **Flag:** `USE`
 - **Notes:**
-  - **Number check:** the same resume says "four regions and four client tracks" in the delivery line and "3 client tracks" here, and ACH-001 and ACH-053 say four accounts or tracks. Both appear on Iman's own approved resume, so treat 3 as the stakeholder-discipline scope and 4 as the delivery scope. **VERIFY** with Iman, and never write both numbers for the same thing on one resume.
+  - **Resolved 28 Nov 2026 (Iman):** 3 client tracks is the figure to use (Iman's manual resume). Write the delivery line as "28+ person cross-functional delivery across four regions" and do not write "four client tracks". The older four-track wording in ACH-001 and ACH-053 is superseded on resumes.
 
 #### ACH-096 | Indegene's first email and banner authoring web applications
 - **Role:** Product Manager, Indegene
@@ -1698,6 +1782,95 @@ Scan this table first. Pick entries by Tags, Theme and Role, then read the full 
 - **Flag:** `USE` — **but see the conflict below**
 - **Notes:**
   - **CONFLICT TO RESOLVE (flagged 25 Nov 2026):** ACH-070 records the same 15-to-22 figure as **countries** with non-zero savings (from the client dashboards, SRC-10: 15, 19, 20, 22). This entry, from Iman's own resume, calls them **brand teams**. One of the two labels is wrong. Until Iman confirms which, write the figure only once on a resume and prefer the dashboard-sourced wording (ACH-070, "countries with savings"), or omit the figure. Never write both claims on one resume.
+
+#### ACH-100 | Discovery interviews with HCPs and brand teams
+- **Role:** Senior Product Manager, Indegene
+- **Period:** Feb 2025 to Present
+- **Theme:** Product development and release management
+- **Tags:** #requirements #stakeholder #vision
+- **Long:** Conducted discovery interviews with HCPs and pharma brand teams to validate product direction.
+- **Short:** Ran discovery interviews with HCPs and brand teams to validate product direction.
+- **Metrics:** None
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Related:** ACH-067 records the structured interviews with domain experts, analysts and end customers and the ~50% engineering-effort cut against planning estimates; use the two together, one bullet.
+  - **Wording limit:** no interview count or period is recorded; do not state one.
+
+#### ACH-101 | 297 user stories in 1.5 months
+- **Role:** Senior Product Manager, Indegene
+- **Period:** Not dated
+- **Theme:** Product development and release management
+- **Tags:** #backlog #requirements #prd
+- **Long:** Turned validated decisions into 297 user stories in 1.5 months.
+- **Short:** 297 user stories in 1.5 months.
+- **Metrics:** 297 user stories; 1.5 months.
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Wording limit:** the split of authorship (Iman, the BA, Claude-assisted) is not recorded. Pair with ACH-063 (directing the BA) or ACH-050 (decomposition with Claude) rather than claiming Iman wrote every story.
+  - **VERIFY:** which product and which 1.5 months.
+
+#### ACH-102 | RFP response behind the USD 1M phased contract
+- **Role:** Product Manager, Indegene
+- **Period:** 2022
+- **Theme:** Ownership and business impact
+- **Tags:** #revenue #gtm #stakeholder
+- **Long:** Responded to the RFP that led to the USD 1M phased contract with a major German biopharmaceutical company.
+- **Short:** RFP response behind the USD 1M phased contract.
+- **Metrics:** USD 1M (see ACH-075).
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Overlap (R10):** same deal as ACH-075; write one bullet that carries both ("Won a USD 1M phased contract …, including the RFP response").
+  - **Wording limit:** do not claim Iman led the RFP or the sale; no presales role is recorded.
+
+#### ACH-103 | Adoption goals set and tracked
+- **Role:** Senior Product Manager, Indegene
+- **Period:** Feb 2025 to Present
+- **Theme:** Ownership and business impact
+- **Tags:** #metrics #gtm #roadmap
+- **Long:** Set adoption goals for the products and tracked adoption against them.
+- **Short:** Set and tracked adoption goals.
+- **Metrics:** None (results are in ACH-070, ACH-099)
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Wording limit:** the goal values are not recorded. Pair with a recorded result (ACH-070 lead-market share or countries with savings), never with the PRD targets in ACH-003 (R2).
+
+#### ACH-104 | Middleware to Veeva Vault for the security architecture
+- **Role:** Senior Product Manager, Indegene
+- **Period:** Not dated
+- **Theme:** Technical depth
+- **Tags:** #technical #architecture #requirements
+- **Long:** Specified a middleware layer between the product and Veeva Vault so the integration met the security architecture.
+- **Short:** Specified middleware to Veeva Vault for the security architecture.
+- **Metrics:** None
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Related:** ACH-091 (integration points with Veeva Vault and the knowledge graph, defined with Veeva) and ACH-077 (API middleware in the production architecture). One bullet may carry ACH-091 and this entry.
+  - **Wording limit:** this entry is the only source for security as the driver; say "for security" or "to meet the security architecture", not a named standard or certification.
+
+#### ACH-105 | Veeva CRM used as a working tool
+- **Role:** Senior Product Manager, Indegene
+- **Period:** Not dated
+- **Theme:** Technical depth
+- **Tags:** #technical #release-mgmt
+- **Long:** Worked hands-on with Veeva CRM, including in release testing.
+- **Short:** Hands-on with Veeva CRM.
+- **Metrics:** None
+- **Confidence:** Resume (Iman's manual resume for the Senior PM PharmaTech listing; confirmed by Iman, 28 Nov 2026)
+- **Evidence:** Iman's confirmation in the resume rule set v2 session, 28 Nov 2026
+- **Flag:** `USE`
+- **Notes:**
+  - **Related:** ACH-026 (recommended a single CRM for remaining release testing; glossary: Vault CRM test environment).
+  - **Wording limit:** supports "Veeva CRM" in Skills and as a tool; it does not support CRM product ownership or CRM/CLM domain experience.
 
 ---
 
@@ -1952,7 +2125,7 @@ Every resume passes six gates in order. Failing any gate ends the application, s
 | Summary style | "Option C": shortest, most confident (see Part 2) | Leads with the hardest metric (0 to 30+), shows breadth without listing every geography, closes with a capability line. |
 | Earlier EY roles | Kept as separate entries | Shows clear title progression (Software Engineer, Consultant, Manager). Consultant and Software Engineer may share one line when the one-page limit requires it. |
 | Layout | KPI strip and labelled theme rows (R11) | Iman's preferred format (15 Oct 2026); fits more evidence on one page and is easier to scan than prose bullets. |
-| Content breadth | Anchor plus variable (18 Oct 2026, replaces "cover every theme"): fixed anchor of revenue, cost savings, leadership and the AI core; everything else chosen from the product brief's capability map, AI points first | Both first drafts (Deriv, Tether) matched only the listing's explicit asks and left out the strongest AI and cost-saving evidence; see Part 1.1 steps 3b and 4b. |
+| Content breadth | Anchor plus variable (18 Oct 2026; anchor narrowed 28 Nov 2026 by rule set v2, Part 1.6 §5.4): fixed anchor of revenue, cost savings, AI evaluation and explainability, and the two production LLM products; everything else chosen from the listing's weave map, with AI bullets scaled to how AI-heavy the listing is | Both first drafts (Deriv, Tether) matched only the listing's explicit asks and left out the strongest AI and cost-saving evidence; see Part 1.1 steps 3b and 4b. |
 | Audience | A senior PM, lead PM or product leader | Write every row so that reader sees the value and the progression, not a list of tasks matched to a listing (15 Oct 2026). |
 
 ### 10.3 Targeting strategy

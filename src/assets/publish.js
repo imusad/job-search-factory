@@ -1,6 +1,6 @@
 // FR-4: publish a validated assets bundle → Drive sub-folder with 5 assets (+ resume PDF, selection log, answer pack),
 // write folder link + timestamp to the Sheet (idempotency), send confirmation email.
-import { validateAssets, resumeBullets, loadJdText, resumeText, hasTerm } from './validate.js';
+import { validateAssets, resumeBullets, loadJdText, resumeText, hasTerm, ANCHORS, hasStrategyTwoLiner } from './validate.js';
 import { resumeDoc, resumeAtsDoc, coverLetterDoc, linkedInDoc, simpleDoc, toBuffer } from './docx.js';
 import { answerPackBlocks } from './answerPack.js';
 import { ensureFolder, folderName, uploadDocxAsGoogleDoc, exportPdf, uploadPdf, pdfPageCount, trash, createDeck } from '../google/drive.js';
@@ -11,18 +11,21 @@ import { settings } from '../lib/config.js';
 import { log } from '../lib/log.js';
 
 /**
- * Content is cut before type or margins shrink: drop the lowest-priority bullet (highest rank). R15: never drop a bullet
- * that carries the only mention of a keyword marked used, because that would silently lose ATS coverage.
+ * Content is cut before type or margins shrink: drop the lowest-priority bullet (highest rank). Never drop a bullet that
+ * carries the only mention of a used keyword (R15), the only carrier of a mandatory anchor, or the last two-line strategy
+ * bullet (rule set v2 §9.3).
  */
 export function cutLowestBullet(resume, keywords = []) {
   const used = keywords.filter((k) => k.status === 'used').map((k) => k.term);
+  const before = resumeText(resume);
+  const anchors = ANCHORS.filter((a) => a.re.test(before));
+  const twoLiner = hasStrategyTwoLiner(resume);
   const all = resume.story_rows.flatMap((row, ri) => row.bullets.map((b, bi) => ({ b, ri, bi })));
   const safe = (x) => {
-    if (!used.length) return true;
     const copy = structuredClone(resume);
     copy.story_rows[x.ri].bullets.splice(x.bi, 1);
     const hay = resumeText(copy);
-    return used.every((t) => hasTerm(hay, t));
+    return used.every((t) => hasTerm(hay, t)) && anchors.every((a) => a.re.test(hay)) && (!twoLiner || hasStrategyTwoLiner(copy));
   };
   const pool = all.filter(safe);
   const from = pool.length ? pool : all;
@@ -83,7 +86,7 @@ export function selectionLogBlocks(a, cut, atsCut = []) {
   return [
     { heading: `Selection Log — ${a.company}, ${a.title}`, lines: ['Columns: Bullet | Type | ACH ID | Requirement matched | Flag'] },
     { heading: 'Bullets used', lines: resumeBullets(a.resume).map((b, i) => `${i + 1}. ${b.text.replace(/\*\*/g, '')} | ${b.type} | ${(b.ach || []).join(', ')} | ${b.requirement || '—'} | ${b.flag || 'USE'}`) },
-    ...(a.keywords?.length ? [{ heading: `Keyword coverage (R15): ${a.keywords.filter((k) => k.status === 'used').length} of ${a.keywords.length} listing terms used, ${a.keywords.filter((k) => k.status === 'gap').length} gaps`, lines: ['Term | Status | Where used / gap reason', ...a.keywords.map((k) => `${k.term} | ${k.status} | ${k.status === 'used' ? k.where : k.reason}`)] }] : []),
+    ...(a.keywords?.length ? [{ heading: `Keyword coverage (R15): ${a.keywords.filter((k) => k.status === 'used').length} of ${a.keywords.length} listing terms used, ${a.keywords.filter((k) => k.status === 'bridge').length} bridged, ${a.keywords.filter((k) => k.status === 'gap').length} gaps`, lines: ['Term | Status (tag, ACH) | Where used / bridge or gap reason', ...a.keywords.map((k) => `${k.term} | ${k.status}${k.tag ? ` (${k.tag}${k.ach ? `, ${[].concat(k.ach).join(', ')}` : ''})` : ''} | ${k.status === 'used' ? k.where : k.reason}`)] }] : []),
     ...(atsCut.length ? [{ heading: 'Cut from the ATS twin only, for its one-page fit (lowest priority first)', lines: atsCut.map((b) => `${b.text.replace(/\*\*/g, '')} | ${(b.ach || []).join(', ')}`) }] : []),
     ...(cut.length ? [{ heading: 'Cut for one-page fit (lowest priority first)', lines: cut.map((b) => `${b.text.replace(/\*\*/g, '')} | ${(b.ach || []).join(', ')}`) }] : []),
     ...(a.cover_letter?.sources?.length ? [{ heading: 'Cover letter — claim sources', lines: a.cover_letter.sources.map(String) }] : []),
@@ -92,7 +95,7 @@ export function selectionLogBlocks(a, cut, atsCut = []) {
 }
 
 export async function publishAssets(a, { email = true } = {}) {
-  const errors = validateAssets(a, { jd: loadJdText(a) });
+  const errors = validateAssets(a, { jd: loadJdText(a), freshness: {} });
   if (errors.length) throw new Error(`Assets failed validation:\n- ${errors.join('\n- ')}`);
 
   const sheetId = await ensureSheet();

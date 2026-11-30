@@ -30,7 +30,7 @@ test('TC-409b keywords: every way the rule can be broken is caught', () => {
   const clone = () => structuredClone(a);
   assert.match(validateKeywords({ ...a, keywords: undefined }).join(), /keywords missing/);
   const few = clone(); few.keywords = few.keywords.slice(0, 5);
-  assert.match(validateKeywords(few).join(), /min 15/);
+  assert.match(validateKeywords(few).join(), /min 25/);
   const absent = clone(); absent.keywords.push({ term: 'telemetry', status: 'used', where: 'Skills' });
   assert.match(validateKeywords(absent, jd).join(), /"telemetry" is marked used but its exact wording is not on the resume/);
   const claimed = clone(); claimed.resume.skills[0].text += ' · WAF';
@@ -44,7 +44,7 @@ test('TC-409b keywords: every way the rule can be broken is caught', () => {
   const dup = clone(); dup.keywords.push({ ...dup.keywords[0] });
   assert.match(validateKeywords(dup).join(), /listed twice/);
   const badStatus = clone(); badStatus.keywords[0].status = 'maybe';
-  assert.match(validateKeywords(badStatus).join(), /status must be used or gap/);
+  assert.match(validateKeywords(badStatus).join(), /status must be used, bridge or gap/);
 });
 
 test('TC-409c keywords: matching is by whole phrase, case-insensitive, never inside another word', () => {
@@ -121,8 +121,8 @@ test('TC-413 Selection Log carries the keyword coverage matrix with totals', () 
   const blocks = selectionLogBlocks(a, []);
   const kw = blocks.find((b) => /Keyword coverage \(R15\)/.test(b.heading));
   assert.ok(kw, 'keyword block present');
-  const used = a.keywords.filter((k) => k.status === 'used').length;
-  assert.match(kw.heading, new RegExp(`${used} of ${a.keywords.length} listing terms used, ${a.keywords.length - used} gaps`));
+  const n = (s) => a.keywords.filter((k) => k.status === s).length;
+  assert.match(kw.heading, new RegExp(`${n('used')} of ${a.keywords.length} listing terms used, ${n('bridge')} bridged, ${n('gap')} gaps`));
   assert.equal(kw.lines.length, a.keywords.length + 1);
   assert.ok(kw.lines.slice(1).every((l) => l.split(' | ').length === 3 && !/undefined/.test(l)), 'term | status | where or reason');
 });
@@ -143,7 +143,7 @@ test('TC-415 the written rules: master R15, R16, the page buffer, steps 1c and 4
   assert.match(m, /page_safety_lines/);
   assert.match(m, /resume_bullets_floor/);
   assert.match(m, /two pages is never acceptable/);
-  assert.match(m, /1c\. \*\*Keyword extraction/);
+  assert.match(m, /1c\. \*\*Keyword phrase extraction/);
   assert.match(m, /4d\. \*\*Keyword coverage and ATS check/);
   assert.match(m, /never cuts the only bullet that carries a `used` keyword|never cut the only bullet that carries a `used` term/);
   assert.ok(!/Produce a plain single-column, no-table version only when the user asks/.test(m), 'ATS twin is no longer optional');

@@ -59,6 +59,20 @@ export function validateDeck(deck, cfg = settings().assets) {
   return e;
 }
 
+// Rule set v2 §5.4: on every resume regardless of the listing (reworded per listing, never removed).
+export const ANCHORS = [
+  { name: 'suite licence revenue USD 4M+ (ACH-064)', re: /usd\s*4m\+/i },
+  { name: 'cumulative client cost savings ~USD 598K (ACH-069)', re: /598k/i },
+  { name: 'production LLM products (ACH-001)', re: /\bllm\b/i },
+  { name: 'AI evaluation (ACH-002)', re: /evaluation|accuracy/i },
+  { name: 'explainability (ACH-003)', re: /explainab/i },
+];
+// v2 §5.2: rows are named from the listing, so the strategy (mandate) row is found by meaning, not by a fixed label.
+export const STRATEGY_ROW = /strateg|positioning|go-to-market|roadmap|vision|mandate/i;
+export const strategyRow = (r) => (r.story_rows || []).filter((row) => STRATEGY_ROW.test(row.label || ''))
+  .reduce((best, row) => (!best || (row.bullets || []).length > best.bullets.length ? row : best), null);
+export const hasStrategyTwoLiner = (r, cfg = settings().assets) => !!strategyRow(r)?.bullets.some((b) => plain(b.text).length > cfg.resume_bullet_max_chars);
+
 export function validateResume(r, cfg = settings().assets) {
   const e = [];
   const bullets = resumeBullets(r);
@@ -74,21 +88,26 @@ export function validateResume(r, cfg = settings().assets) {
   // R9 (revised 25 Nov 2026): most bullets one line; up to a quarter may run to two lines where they carry product thinking
   const long = bullets.filter((b) => plain(b.text).length > cfg.resume_bullet_max_chars);
   if (long.length > Math.ceil(bullets.length / 4)) e.push(`${long.length} bullets run to two lines (max ${Math.ceil(bullets.length / 4)}, about a quarter — R9)`);
-  // R11: keep the story arc and the balance of Iman's finalised resume
+  // R11 / rule set v2 §5.3: rows follow the listing's story, each 2–5 bullets; the strategy row keeps the product thinking
   const rows = r.story_rows || [];
-  const fat = rows.filter((row) => (row.bullets || []).length > cfg.story_row_bullets_max);
-  for (const row of fat) e.push(`row "${row.label}" has ${row.bullets.length} bullets (max ${cfg.story_row_bullets_max}, R11) — tailor by rewording, not by piling bullets into one row`);
-  const strategy = rows.find((row) => /strateg/i.test(row.label));
-  if (!strategy) e.push('story spine is missing the strategy row (R11) — it carries the product thinking');
+  for (const row of rows) {
+    const n = (row.bullets || []).length;
+    if (n > cfg.story_row_bullets_max) e.push(`row "${row.label}" has ${n} bullets (max ${cfg.story_row_bullets_max}, R11) — tailor by rewording, not by piling bullets into one row`);
+    if (n < cfg.story_row_bullets_min) e.push(`row "${row.label}" has ${n} bullet(s) (min ${cfg.story_row_bullets_min}, R11) — merge it into a neighbouring row`);
+  }
+  const strategy = strategyRow(r);
+  if (!strategy) e.push('story spine is missing the strategy row (R11) — name it from the listing (strategy, positioning, roadmap, go-to-market); it carries the product thinking');
   else if (strategy.bullets.length < cfg.strategy_row_bullets_min) e.push(`strategy row has ${strategy.bullets.length} bullets (min ${cfg.strategy_row_bullets_min}, R11) — never collapse it to make space`);
-  else if (!strategy.bullets.some((b) => plain(b.text).length > cfg.resume_bullet_max_chars)) e.push('strategy row needs at least one two-line bullet that states the bet, the before-and-after or who benefits (R9)');
+  else if (!hasStrategyTwoLiner(r, cfg)) e.push('strategy row needs at least one two-line bullet that states the bet, the before-and-after or who benefits (R9)');
+  const text = resumeText(r);
+  for (const a of ANCHORS) if (!a.re.test(text)) e.push(`resume is missing the mandatory anchor: ${a.name} (rule set v2 §5.4)`);
   // 10.9: no bullet-opening verb more than twice
   const openers = {}; for (const b of bullets) { const v = plain(b.text).split(/\s+/)[0].toLowerCase(); openers[v] = (openers[v] || 0) + 1; }
   for (const [v, c] of Object.entries(openers)) if (c > 2) e.push(`"${v}" opens ${c} bullets (max 2, Part 10.9)`);
   const gen = bullets.filter((b) => b.type !== 'Fact').length;
   if (gen > Math.ceil(bullets.length / 4)) e.push(`${gen} generated bullets exceeds R14 limit (≤ a quarter)`);
   if ((r.kpis || []).length !== 4) e.push('impact strip must have exactly 4 KPI tiles (R11)');
-  if ((r.story_rows || []).length < 4) e.push('story spine needs ≥4 labelled rows (R11)');
+  if (rows.length < 4 || rows.length > cfg.story_rows_max) e.push(`story spine has ${rows.length} labelled rows (need 4–${cfg.story_rows_max}, R11)`);
   for (const x of r.earlier || []) if (typeof x === 'object' && !/\|\s*\d{4}/.test(x.lead || '')) e.push(`earlier role "${x.lead}" must read "Title | Company | Years" (R7)`);
   if (/\b(19|20)\d{2}\b/.test(r.education || '')) e.push('education carries no years (R7)');
   return e;
@@ -135,17 +154,38 @@ export function resumeText(r = {}) {
 /** Whole-phrase, case-insensitive match; never inside another word (an ATS matches phrases, not fragments). */
 export const hasTerm = (hay, term) => new RegExp(`(?<![a-z0-9])${String(term).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z0-9])`).test(hay);
 
+// Rule set v2 §2a: extract the listing's phrases, not lone generic words.
+export const GENERIC_TERMS = ['strategy', 'roadmap', 'testing', 'leadership', 'workflow', 'workflows', 'software', 'market', 'data', 'product', 'products', 'technology', 'team', 'business', 'experience', 'management', 'tools', 'platform', 'solutions', 'communication', 'delivery', 'execution', 'innovation', 'growth'];
+const TAGS = ['must', 'nice', 'responsibility'];
+const STATUSES = ['used', 'bridge', 'gap'];
+
+/** Resume text split into the placement zones of rule set v2 §3e: Summary (with headline), Skills, and the body. */
+function zonesOf(r = {}, { dropGenerated = false } = {}) {
+  const bodyRows = (r.story_rows || []).map((row) => ({ ...row, bullets: (row.bullets || []).filter((b) => !(dropGenerated && (b.type === 'G1' || b.type === 'G2'))) }));
+  return {
+    summary: plain([r.headline, r.summary].filter(Boolean).join(' \n ')).toLowerCase(),
+    skills: plain((r.skills || []).map((s) => `${s.label} ${s.text}`).join(' \n ')).toLowerCase(),
+    body: resumeText({ ...r, headline: undefined, summary: undefined, skills: [], story_rows: bodyRows }),
+  };
+}
+const listOf = (x) => (Array.isArray(x) ? x : String(x || '').split(/[,;]\s*/)).map((s) => String(s).trim()).filter(Boolean);
+
 /**
- * R15 (added 26 Nov 2026): every keyword in the listing is accounted for. `keywords` = [{term, status:'used'|'gap', where|reason}].
- * used → the listing's exact wording is on the resume (ATS matching is by phrase). gap → no evidence, so the term must NOT
- * appear on the resume (never claim it) and a reason is recorded. When the listing text is supplied, every term must come from it.
+ * R15 + rule set v2 §2–3 (28 Nov 2026): every phrase in the listing is accounted for, and the list doubles as the weave map.
+ * keywords = [{term, tag:'must'|'nice'|'responsibility', status:'used'|'bridge'|'gap', ach, where | reason, searched}].
+ *  used   (adjacency 2–3) → the listing's exact wording is on the resume; must = in ≥2 of Summary/Skills/body.
+ *  bridge (adjacency 1)   → only a G1 line may carry it, never Summary or Skills; record the ACH and why it is not claimed.
+ *  gap    (adjacency 0)   → never on the resume; record ≥3 places searched and a real reason.
  */
 export function validateKeywords(a, jdText, cfg = settings().assets) {
   const e = [];
   const kws = a?.keywords;
-  if (!Array.isArray(kws) || !kws.length) return ['keywords missing: list every term from the listing as used or gap (R15)'];
-  if (kws.length < cfg.keywords_min) e.push(`keywords has ${kws.length} terms (min ${cfg.keywords_min}, R15) — extract every skill, method, domain and qualification from the listing`);
-  const hay = resumeText(a.resume);
+  if (!Array.isArray(kws) || !kws.length) return ['keywords missing: list every phrase from the listing as used, bridge or gap (R15)'];
+  if (kws.length < cfg.keywords_min) e.push(`keywords has ${kws.length} terms (min ${cfg.keywords_min}, R15) — extract every skill, method, domain, responsibility and qualification phrase from the listing`);
+  const r = a.resume || {};
+  const hay = resumeText(r);
+  const z = zonesOf(r);
+  const zFacts = zonesOf(r, { dropGenerated: true });
   const jd = jdText ? plain(jdText).toLowerCase() : null;
   const seen = new Set();
   for (const k of kws) {
@@ -153,15 +193,73 @@ export function validateKeywords(a, jdText, cfg = settings().assets) {
     if (!term) { e.push('keyword entry without a term'); continue; }
     if (seen.has(term.toLowerCase())) e.push(`keyword "${term}" is listed twice`);
     seen.add(term.toLowerCase());
-    if (!['used', 'gap'].includes(k.status)) { e.push(`keyword "${term}" status must be used or gap`); continue; }
+    if (!STATUSES.includes(k.status)) { e.push(`keyword "${term}" status must be used, bridge or gap`); continue; }
+    if (!TAGS.includes(k.tag)) e.push(`keyword "${term}" needs a tag: must, nice or responsibility (rule set v2 §2c)`);
+    if (GENERIC_TERMS.includes(term.toLowerCase())) e.push(`keyword "${term}" is a lone generic word — extract the listing's phrase instead (e.g. "roadmap ownership", not "roadmap")`);
     if (jd && !hasTerm(jd, term)) e.push(`keyword "${term}" is not in the listing — list the listing's own words only`);
     const onPage = hasTerm(hay, term);
-    if (k.status === 'used' && !onPage) e.push(`keyword "${term}" is marked used but its exact wording is not on the resume (ATS matches phrases)`);
-    if (k.status === 'used' && !String(k.where || '').trim()) e.push(`keyword "${term}" is used but has no "where" (Summary, Skills, bullet)`);
+    if (k.status === 'used') {
+      if (!onPage) e.push(`keyword "${term}" is marked used but its exact wording is not on the resume (ATS matches phrases)`);
+      if (!String(k.where || '').trim()) e.push(`keyword "${term}" is used but has no "where" (Summary, Skills, bullet)`);
+      if (!listOf(k.ach).length) e.push(`keyword "${term}" is used but cites no ACH (weave map, rule set v2 §3f)`);
+      const zones = ['summary', 'skills', 'body'].filter((n) => hasTerm(z[n], term)).length;
+      if (onPage && k.tag === 'must' && zones < 2) e.push(`must-have "${term}" appears in only ${zones} of Summary, Skills and the bullets (need 2, rule set v2 §3e)`);
+    }
+    if (k.status === 'bridge') {
+      if (hasTerm(z.summary, term) || hasTerm(z.skills, term)) e.push(`keyword "${term}" is a bridge (adjacent evidence only) so it may not appear in the Summary or Skills (rule set v2 §3e)`);
+      if (hasTerm(zFacts.body, term)) e.push(`keyword "${term}" is a bridge — only a G1 line may carry it, not a fact bullet (R14)`);
+      if (!listOf(k.ach).length) e.push(`keyword "${term}" is a bridge but cites no ACH`);
+      if (String(k.reason || '').trim().length < cfg.keyword_gap_reason_min) e.push(`keyword "${term}" is a bridge but has no reason saying what transfers and what is not claimed`);
+    }
     if (k.status === 'gap') {
-      if (String(k.reason || '').trim().length < 15) e.push(`keyword "${term}" is a gap but has no reason (R12)`);
+      if (String(k.reason || '').trim().length < cfg.keyword_gap_reason_min) e.push(`keyword "${term}" is a gap but has no reason (R12)`);
+      if (listOf(k.searched).length < cfg.keyword_gap_searched_min) e.push(`keyword "${term}" is a gap but lists ${listOf(k.searched).length} places searched (min ${cfg.keyword_gap_searched_min}) — weave first, gap last (rule set v2 §3e)`);
+      for (const id of listOf(k.searched).filter((s) => /^ACH-\d{3}$/.test(s))) if (!knownAch().has(id)) e.push(`keyword "${term}" lists unknown ${id} as searched`);
       if (onPage) e.push(`keyword "${term}" is marked gap but appears on the resume — if the evidence supports it mark it used, otherwise remove it (R1, R15)`);
     }
+  }
+  return e;
+}
+
+// --- Anti-sameness (rule set v2 §8): a new resume must not reuse the wording of the reference resume or earlier bundles ---
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+}
+const norm = (s) => plain(s).toLowerCase().replace(/[^a-z0-9%$+~ ]+/g, ' ').replace(/\s+/g, ' ').trim();
+export const similarity = (a, b) => { const x = norm(a); const y = norm(b); const m = Math.max(x.length, y.length); return m ? 1 - levenshtein(x, y) / m : 1; };
+
+/** Comparison sets: the archived reference resume, the example bundle and every other bundle under out/. */
+export function freshnessSources({ outDir = p('out'), listingId } = {}) {
+  const sources = [];
+  try {
+    const ref = fs.readFileSync(p('experience/archive/reference-resume-2026-11-25.md'), 'utf8');
+    sources.push({ name: 'the reference resume', bullets: ref.split('\n').filter((l) => /^- /.test(l)).map((l) => l.slice(2)) });
+  } catch { /* no archive, nothing to compare */ }
+  const bundles = [p('claude/assets.example.json')];
+  try { for (const d of fs.readdirSync(outDir)) bundles.push(path.join(outDir, d, 'assets.json')); } catch { /* no out/ yet */ }
+  for (const f of bundles) {
+    try {
+      const b = JSON.parse(fs.readFileSync(f, 'utf8'));
+      if (!b?.resume || String(b.listing_id) === String(listingId)) continue;
+      sources.push({ name: f.endsWith('assets.example.json') ? 'the example bundle' : `the ${b.company || b.listing_id} bundle`, bullets: resumeBullets(b.resume).map((x) => x.text) });
+    } catch { /* unreadable bundle: skip */ }
+  }
+  return sources;
+}
+
+export function validateFreshness(r, sources, cfg = settings().assets) {
+  const mine = resumeBullets(r).map((b) => b.text);
+  const e = [];
+  for (const s of sources) {
+    const close = mine.filter((b) => s.bullets.some((x) => jaccard(b, x) >= 0.3 && similarity(b, x) > cfg.freshness_similarity));
+    if (close.length > cfg.freshness_max_matches) e.push(`${close.length} bullets closely match ${s.name} (max ${cfg.freshness_max_matches}) — write fresh bullets from this listing's weave map instead of reusing earlier wording (rule set v2 §8)`);
   }
   return e;
 }
@@ -178,9 +276,11 @@ export function loadJdText(a, bundlePath) {
   return null;
 }
 
-export function validateAssets(a, { jd } = {}) {
+/** @param freshness when given ({outDir?}), also run the anti-sameness check against the reference, the example and out/ bundles. */
+export function validateAssets(a, { jd, freshness } = {}) {
   const errors = [
     ...validateResume(a.resume || {}),
+    ...(freshness ? validateFreshness(a.resume || {}, freshnessSources({ ...freshness, listingId: a.listing_id })) : []),
     ...validateKeywords(a, jd),
     ...validateCoverLetter(a.cover_letter, a.resume),
     ...validateLinkedIn(a.linkedin_message, { company: a.company, products: a.company_info?.products }),

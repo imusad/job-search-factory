@@ -6,7 +6,7 @@
     "name": "Iman Sadhu",
     "headline": "Group Product Manager · AI Product Portfolio · Regulated Enterprise SaaS",
     "contact": "Bangalore, India · imansadhu2010@gmail.com · +91 9686567059 · linkedin.com/in/imansadhu",
-    "summary": "Product leader with 12 years across six industries and five global regions, starting as a software engineer. Lead a 3-product commercial-content suite for global pharma, owning the suite strategy and two production LLM products. The suite earned **USD 4M+** in licence revenue. Focussed on shipping AI that compliance teams can trust: deterministic testing, false-positive measurement and explainability.",
+    "summary": "Product leader with 12 years across six industries, starting as a software engineer, with the technical fluency to direct multi-agent AI. Lead a 3-product commercial-content suite for global pharma with full strategy and roadmap ownership of two production LLM products; the suite earned **USD 4M+** in licence revenue. Bring discovery, prioritization, cross-functional delivery and cross-functional leadership to AI that compliance teams can trust: deterministic testing, false-positive management and explainability.",
     "kpis": [
       {
         "figure": "USD 4M+",
@@ -28,11 +28,11 @@
     "skills": [
       {
         "label": "Product leadership",
-        "text": "Product and portfolio strategy · Suite roadmap · Discovery and prioritization · Customer experience · Decisions in ambiguous environments · Go-to-market · KPIs / OKRs · Release governance · Stakeholder management (VP / Director) · Agile / Scrum"
+        "text": "Roadmap ownership · Portfolio strategy · Discovery and prioritization · Customer experience · Cross-functional leadership · Technical fluency · Go-to-market · KPIs / OKRs · Release governance · Stakeholder management (VP / Director)"
       },
       {
         "label": "Trust and safety",
-        "text": "Deterministic testing · AI safety, red-team and prompt-injection testing · False-positive / false-negative metrics · Explainability (XAI) · Auditability · LLM observability (Langfuse)"
+        "text": "Deterministic testing · AI safety, red-team and prompt-injection testing · False-positive management and false-negative metrics · Explainability (XAI) · Auditability · LLM observability (Langfuse)"
       },
       {
         "label": "AI / GenAI",
@@ -245,7 +245,7 @@
         "label": "How I delivered",
         "bullets": [
           {
-            "text": "Direct a **28+ person** cross-functional delivery across four regions and four client tracks.",
+            "text": "Direct a **28+ person** cross-functional delivery across four regions, with stakeholder management across 3 client tracks.",
             "ach": [
               "ACH-001"
             ],
@@ -325,7 +325,7 @@
           ]
         },
         {
-          "text": "Took a product **0 to 30+ users** in 18 months; scaled the cross-functional team from 3 to 26; NPS 8.66.",
+          "text": "Reached a product NPS of **8.66** in 2022, users’ likelihood to recommend it; scaled the cross-functional team from 3 to 26.",
           "ach": [
             "ACH-037"
           ]
@@ -337,7 +337,7 @@
           ]
         },
         {
-          "text": "Owned roadmap and releases for **four global pharma accounts**.",
+          "text": "Owned roadmap and releases for **three global pharma accounts**.",
           "ach": [
             "ACH-038"
           ]
@@ -523,144 +523,397 @@
   ],
   "keywords": [
     {
-      "term": "strategy",
+      "term": "roadmap ownership",
+      "tag": "must",
       "status": "used",
-      "where": "Summary; Skills; strategy row"
-    },
-    {
-      "term": "roadmap",
-      "status": "used",
-      "where": "Skills; strategy row"
+      "score": 3,
+      "ach": [
+        "ACH-064",
+        "ACH-065"
+      ],
+      "where": "Summary; Skills"
     },
     {
       "term": "discovery",
+      "tag": "must",
       "status": "used",
-      "where": "Skills"
+      "score": 3,
+      "ach": [
+        "ACH-061",
+        "ACH-067"
+      ],
+      "where": "Summary; Skills; Whom I led bullet"
     },
     {
       "term": "prioritization",
+      "tag": "must",
       "status": "used",
-      "where": "Skills"
+      "score": 3,
+      "ach": [
+        "ACH-061",
+        "ACH-020"
+      ],
+      "where": "Summary; Skills"
     },
     {
       "term": "cross-functional delivery",
+      "tag": "must",
       "status": "used",
-      "where": "How I delivered bullet"
+      "score": 3,
+      "ach": [
+        "ACH-001",
+        "ACH-060"
+      ],
+      "where": "Summary; How I delivered bullet"
+    },
+    {
+      "term": "cross-functional leadership",
+      "tag": "must",
+      "status": "used",
+      "score": 3,
+      "ach": [
+        "ACH-060",
+        "ACH-001"
+      ],
+      "where": "Summary; Skills"
+    },
+    {
+      "term": "technical fluency",
+      "tag": "must",
+      "status": "used",
+      "score": 2,
+      "ach": [
+        "ACH-005",
+        "ACH-043"
+      ],
+      "where": "Summary; Skills"
     },
     {
       "term": "customer experience",
+      "tag": "responsibility",
       "status": "used",
-      "where": "Skills"
+      "score": 2,
+      "ach": [
+        "ACH-003",
+        "ACH-014"
+      ],
+      "where": "Skills; carried by the explainability and conversational-AI bullets"
     },
     {
-      "term": "ambiguous",
+      "term": "false-positive management",
+      "tag": "nice",
       "status": "used",
-      "where": "Skills"
-    },
-    {
-      "term": "AI-native",
-      "status": "used",
-      "where": "Strategy bullet"
-    },
-    {
-      "term": "false-positive",
-      "status": "used",
-      "where": "Skills; trust bullet"
+      "score": 2,
+      "ach": [
+        "ACH-074"
+      ],
+      "where": "Summary; Skills; trust bullet on false-positive rates"
     },
     {
       "term": "auditability",
+      "tag": "nice",
       "status": "used",
+      "score": 3,
+      "ach": [
+        "ACH-011",
+        "ACH-013"
+      ],
       "where": "Skills"
-    },
-    {
-      "term": "testing",
-      "status": "used",
-      "where": "Skills; trust bullets"
     },
     {
       "term": "APIs",
+      "tag": "nice",
       "status": "used",
+      "score": 3,
+      "ach": [
+        "ACH-005",
+        "ACH-048"
+      ],
       "where": "Skills"
     },
     {
-      "term": "workflows",
-      "status": "used",
-      "where": "Strategy bullet"
+      "term": "customer empathy",
+      "tag": "must",
+      "status": "bridge",
+      "score": 1,
+      "ach": [
+        "ACH-067"
+      ],
+      "reason": "Structured interviews with end customers show the practice, but the master never states customer empathy as a strength; not claimed"
     },
     {
-      "term": "leadership",
-      "status": "used",
-      "where": "Skills label"
+      "term": "written and verbal communication",
+      "tag": "must",
+      "status": "bridge",
+      "score": 1,
+      "ach": [
+        "ACH-051",
+        "ACH-013",
+        "ACH-004"
+      ],
+      "reason": "Trade-off framing for business and end-to-end demos transfer; no writing or speaking record for external audiences, so not claimed"
+    },
+    {
+      "term": "testing before enforcement",
+      "tag": "responsibility",
+      "status": "bridge",
+      "score": 1,
+      "ach": [
+        "ACH-044",
+        "ACH-026"
+      ],
+      "reason": "Deterministic testing and release gating are the same instinct in a different domain; security-rule enforcement is not recorded"
+    },
+    {
+      "term": "feedback loops",
+      "tag": "responsibility",
+      "status": "bridge",
+      "score": 1,
+      "ach": [
+        "ACH-019",
+        "ACH-020"
+      ],
+      "reason": "Client-feedback triage into product priorities transfers; no standing loops with Support or Customer Success recorded"
     },
     {
       "term": "WAF",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No WAF evidence in the master file (R12); stated in the cover letter"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No WAF or web-application-firewall work in any entry searched (R12); stated in the cover letter"
     },
     {
       "term": "managed rules",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No managed-rules or detection-rule evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No managed-rules or detection-rule product evidence in the entries searched"
     },
     {
-      "term": "security research",
+      "term": "security-rule rollout",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No security-research or exploit evidence; AI-safety testing is adjacent, not the same"
-    },
-    {
-      "term": "threat intelligence",
-      "status": "gap",
-      "reason": "No threat-intelligence evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No security-rule rollout; release gating covers content releases, not security rules"
     },
     {
       "term": "application security",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No application-security product evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No application-security product evidence in the entries searched"
     },
     {
-      "term": "SIEM",
+      "term": "threat intelligence",
+      "tag": "responsibility",
       "status": "gap",
-      "reason": "No SIEM or security-operations integration evidence"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No threat-intelligence work recorded in the entries searched"
+    },
+    {
+      "term": "security operations",
+      "tag": "nice",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No security-operations or SOC tooling recorded in the entries searched"
+    },
+    {
+      "term": "vulnerability management",
+      "tag": "nice",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No vulnerability-management work recorded in the entries searched"
+    },
+    {
+      "term": "SIEM integrations",
+      "tag": "nice",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No SIEM or security-operations integration evidence; integrations are content and Veeva Vault only"
     },
     {
       "term": "code scanning",
+      "tag": "responsibility",
       "status": "gap",
-      "reason": "No code-scanning or supply-chain security evidence"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No code-scanning or static-analysis product evidence in the entries searched"
+    },
+    {
+      "term": "software supply-chain security",
+      "tag": "nice",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No supply-chain security evidence in the entries searched"
     },
     {
       "term": "exposure discovery",
+      "tag": "responsibility",
       "status": "gap",
-      "reason": "No exposure-discovery evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No exposure-discovery evidence; content discovery is unrelated"
     },
     {
-      "term": "detection-engineering",
+      "term": "Security research",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No detection-engineering evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No security-research evidence; AI-safety testing is adjacent, not the same practice"
     },
     {
       "term": "exploit-development",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No exploit-development evidence in the master file"
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No exploit-development evidence in the entries searched"
+    },
+    {
+      "term": "detection-engineering",
+      "tag": "nice",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No detection-engineering evidence in the entries searched"
+    },
+    {
+      "term": "HTTP applications",
+      "tag": "must",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-011",
+        "ACH-044",
+        "ACH-072"
+      ],
+      "reason": "No HTTP-application security experience recorded; technical work is GenAI content systems"
     },
     {
       "term": "conference speaking",
+      "tag": "nice",
       "status": "gap",
+      "score": 0,
+      "searched": [
+        "Part 9",
+        "Part 11",
+        "ACH-013"
+      ],
       "reason": "Not captured in the master file (Part 11 gap 6)"
     },
     {
       "term": "technical writing",
+      "tag": "nice",
       "status": "gap",
+      "score": 0,
+      "searched": [
+        "Part 9",
+        "Part 11",
+        "ACH-013"
+      ],
       "reason": "No published technical writing recorded in the master file"
     },
     {
-      "term": "Solutions Engineering",
+      "term": "press engagement",
+      "tag": "nice",
       "status": "gap",
-      "reason": "No partnership with a Solutions Engineering team is recorded"
+      "score": 0,
+      "searched": [
+        "Part 9",
+        "Part 11",
+        "ACH-013"
+      ],
+      "reason": "No press or media engagement recorded in the master file"
+    },
+    {
+      "term": "Solutions Engineering",
+      "tag": "responsibility",
+      "status": "gap",
+      "score": 0,
+      "searched": [
+        "ACH-007",
+        "ACH-095",
+        "ACH-004"
+      ],
+      "reason": "No partnership with a Solutions Engineering team recorded"
     },
     {
       "term": "Customer Success",
+      "tag": "responsibility",
       "status": "gap",
-      "reason": "No partnership with a Customer Success team is recorded"
+      "score": 0,
+      "searched": [
+        "ACH-007",
+        "ACH-095",
+        "ACH-004"
+      ],
+      "reason": "No partnership with a Customer Success team recorded; PSAT is a client score only"
     }
   ]
 }
