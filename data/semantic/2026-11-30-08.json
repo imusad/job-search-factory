@@ -1,0 +1,1515 @@
+{
+ "generated_at": "2026-11-30T08:23:22.028242Z",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "36d064e6a413",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Agentic software delivery vision; Iman's multi-agent architecture and safety scoping transfer, DevSecOps domain and director level are not recorded."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Control plane for managed infrastructure; Iman lacks infrastructure operations evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Zero-day security protection; Iman has enterprise SaaS PM skills but no network or security evidence."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "74fa4d5d724c",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "bf5fbf5b5317",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Spotify consumer product role; Iman's strategy and suite ownership transfer, but no consumer-scale or media evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Generic Veeva PM role: strong pharma SaaS suite background, but specific product requirements unknown from excerpt."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Vault CRM Campaign Manager targets marketing automation for pharma; Iman owns pharma email/banner products, but no CRM-platform ownership recorded."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Digital asset management for promotional content overlaps Iman's approved-content pipeline and pharma asset creation; no DAM-specific evidence."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Veeva AI authoring for regulated life-sciences content matches Iman's production GenAI evaluation and compliant pharma content work; no Veeva-specific tenure."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Lab information management is far from recorded commercial pharma content work; only general SaaS PM skills overlap."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Patient CRM vision fits pharma product ownership; patient-data and CRM specifics lack recorded evidence."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "PromoMats manages promotional content lifecycle; Iman built approved-content GenAI and email authoring for pharma brands, lacking Vault platform experience."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "MedTech CRM vision; pharma product ownership transfers, but MedTech specifics have no recorded evidence."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Service-centre CRM vision; pharma suite ownership transfers, contact-centre experience is not recorded."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Vault CRM suite leadership aligns with Iman's suite ownership and pharma domain; CRM platform depth is not evidenced."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Vault platform access control is security-platform work; Iman has pharma SaaS context but no identity or access evidence."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1020,
+     "quote": "Cut engineering effort by about 50%",
+     "ach": "ACH-067"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Quality management SaaS for life sciences; Iman's regulated pharma product work transfers, QMS domain evidence absent."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Clinical operations is outside Iman's recorded commercial-content domain; product strategy skills transfer only."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Veeva Labs builds innovative applications; Iman's GenAI product building and 0-to-1 work transfer, domain mostly adjacent."
+  },
+  {
+   "id": "206df0a4e51d",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Security-vendor partnership strategy at director level; Iman has suite strategy but no ecosystem-partnership evidence."
+  },
+  {
+   "id": "b536544b41f9",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Director role on testing and deploying agent-originated changes; Iman's deterministic-testing scope applies, developer-tooling and director scope are not evidenced."
+  },
+  {
+   "id": "30beddd903e6",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Adobe customer engagement platform strategy overlaps Iman's martech suite ownership; customer-journey and post-sales scope are not evidenced."
+  },
+  {
+   "id": "15294031317a",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI-RAN telecom product; only generic PRD and lifecycle skills transfer, no telco evidence."
+  },
+  {
+   "id": "0850886d836d",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Physical AI data-curation framework for robotics; only generic AI product skills overlap, no video or sensor evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Stripe support experience strategy; Iman has product ownership and leadership but no support or payments evidence."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Technology partnerships with data ISVs; Iman has no recorded ecosystem or marketplace experience."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 1020,
+     "quote": "Cut engineering effort by about 50%",
+     "ach": "ACH-067"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Notion growth-marketing AI PM: Iman's GenAI products and marketing content generation fit, though growth experimentation (A/B testing) is unevidenced."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM; hosting and compute ownership are unevidenced."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Harvey enterprise agentic AI for regulated professional services resembles Iman's compliance-oriented GenAI products; embedded-experience specifics are not recorded."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "API product leadership for enterprise legal AI; Iman has LLM product and integration evidence, but no public API product ownership."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Excerpt contains no usable role content and payments is unevidenced; scored minimally."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Biopharma data-platform product with account ownership; Iman has pharma SaaS ownership but no patient-data or genetics evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Coinbase LLM gateway, evaluations and knowledge primitives match Iman's GenAI evaluation work; fintech domain and infrastructure scale are not evidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI/ML compliance automation with PM team leadership; Iman's team and AI-safety work transfer, financial compliance domain absent."
+  },
+  {
+   "id": "f62023c48bbc",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Core infrastructure and reliability product strategy; no infrastructure or fintech evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "conversational-AI driven product that converts pharma campaign goals into compliant emails",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI-powered customer support automation at scale; Iman's GenAI quality work transfers, with no support-automation or consumer evidence."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Money-movement GPM role; people leadership transfers, payments and ledger domain evidence absent."
+  },
+  {
+   "id": "1c9e46cce384",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Payments PM role; Iman's general product strategy applies, with no payments evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Payments and trust-network product; no payments or fintech evidence recorded."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Risk product role; AI evaluation partially relates but fraud or financial risk evidence is absent."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Trading product role with no recorded evidence of consumer or crypto trading work."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Workforce management product; Iman's team leadership applies, domain evidence is absent."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Workspace and multi-user product; generic enterprise SaaS PM skills only."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 813,
+     "quote": "multi-agent RAG architecture hosted on AWS",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 1957,
+     "quote": "Cross-system integration trade-offs; API payload analysis",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1956,
+     "quote": "guardrails and responsible AI",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Twilio AI platform principal role; Iman's LLM product ownership transfers, communications-API platform scale is not evidenced."
+  }
+ ]
+}
