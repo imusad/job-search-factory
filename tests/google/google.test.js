@@ -65,7 +65,7 @@ test('TC-402..407 live: publish example assets → folder with 5 assets, 1-page 
   const { publishAssets } = await import('../../src/assets/publish.js');
   const a = JSON.parse(fs.readFileSync(new URL('../../claude/assets.example.json', import.meta.url)));
   a.listing_id = 'a1';
-  const r = await publishAssets(a, { email: true });
+  const r = await publishAssets(a, { email: true, freshness: false }); // the example is the sameness reference, so skip that check here
   console.log(`  folder: ${r.folder} · resume pages: ${r.resume_pages} · ATS pages: ${r.ats_pages} · bullets cut: ${r.bullets_cut}`);
   assert.equal(r.resume_pages, 1);
   assert.equal(r.ats_pages, 1, 'R8 + R16: the ATS twin is one page too');
@@ -84,7 +84,7 @@ test('TC-402..407 live: publish example assets → folder with 5 assets, 1-page 
   assert.equal(row.obj.approval, 'Approved');
   // The publisher trims the bundle in place to fit one page, so a re-run must start from the stored bundle, as production does.
   const fresh = JSON.parse(fs.readFileSync(new URL('../../claude/assets.example.json', import.meta.url))); fresh.listing_id = 'a1';
-  const again = await publishAssets(fresh, { email: false });
+  const again = await publishAssets(fresh, { email: false, freshness: false });
   assert.equal(again.skipped, true, 'idempotent — no regeneration');
 });
 

@@ -6,7 +6,7 @@
     "name": "Iman Sadhu",
     "headline": "Group Product Manager · AI Product Portfolio · Regulated Enterprise SaaS",
     "contact": "Bangalore, India · imansadhu2010@gmail.com · +91 9686567059 · linkedin.com/in/imansadhu",
-    "summary": "Product leader with 12 years across six industries, starting as a software engineer, with the technical fluency to direct multi-agent AI. Lead a 3-product commercial-content suite for global pharma with full strategy and roadmap ownership of two production LLM products; the suite earned **USD 4M+** in licence revenue. Bring discovery, prioritization, cross-functional delivery and cross-functional leadership to AI that compliance teams can trust: deterministic testing, false-positive management and explainability.",
+    "summary": "Product leader, 12 years across six industries, starting as a software engineer. Roadmap ownership of two production LLM products in a 3-product pharma suite that earned **USD 4M+** in licence revenue. Brings technical fluency, discovery, prioritization and cross-functional leadership to AI that compliance teams can trust.",
     "kpis": [
       {
         "figure": "USD 4M+",
@@ -28,11 +28,11 @@
     "skills": [
       {
         "label": "Product leadership",
-        "text": "Roadmap ownership · Portfolio strategy · Discovery and prioritization · Customer experience · Cross-functional leadership · Technical fluency · Go-to-market · KPIs / OKRs · Release governance · Stakeholder management (VP / Director)"
+        "text": "Roadmap ownership · Discovery and prioritization · Cross-functional leadership · Cross-functional delivery · Technical fluency · Customer experience · Stakeholder management (VP / Director)"
       },
       {
         "label": "Trust and safety",
-        "text": "Deterministic testing · AI safety, red-team and prompt-injection testing · False-positive management and false-negative metrics · Explainability (XAI) · Auditability · LLM observability (Langfuse)"
+        "text": "Deterministic testing · AI safety, red-team and prompt-injection testing · False-positive management · Explainability (XAI) · Auditability · LLM observability (Langfuse)"
       },
       {
         "label": "AI / GenAI",
@@ -245,7 +245,7 @@
         "label": "How I delivered",
         "bullets": [
           {
-            "text": "Direct a **28+ person** cross-functional delivery across four regions, with stakeholder management across 3 client tracks.",
+            "text": "Direct a **28+ person** cross-functional delivery across four regions.",
             "ach": [
               "ACH-001"
             ],
@@ -325,7 +325,7 @@
           ]
         },
         {
-          "text": "Reached a product NPS of **8.66** in 2022, users’ likelihood to recommend it; scaled the cross-functional team from 3 to 26.",
+          "text": "Product **NPS of 8.66** in 2022, users’ likelihood to recommend it; scaled the cross-functional team 3 to 26.",
           "ach": [
             "ACH-037"
           ]
@@ -564,7 +564,7 @@
         "ACH-001",
         "ACH-060"
       ],
-      "where": "Summary; How I delivered bullet"
+      "where": "Skills; How I delivered bullet"
     },
     {
       "term": "cross-functional leadership",
@@ -607,7 +607,7 @@
       "ach": [
         "ACH-074"
       ],
-      "where": "Summary; Skills; trust bullet on false-positive rates"
+      "where": "Skills"
     },
     {
       "term": "auditability",

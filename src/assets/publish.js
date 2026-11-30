@@ -98,8 +98,9 @@ export function selectionLogBlocks(a, cut, atsCut = []) {
   ];
 }
 
-export async function publishAssets(a, { email = true } = {}) {
-  const errors = validateAssets(a, { jd: loadJdText(a), freshness: {} });
+/** @param freshness false only for the live test that republishes the approved example (itself the source of the sameness check). */
+export async function publishAssets(a, { email = true, freshness = {} } = {}) {
+  const errors = validateAssets(a, { jd: loadJdText(a), freshness });
   if (errors.length) throw new Error(`Assets failed validation:\n- ${errors.join('\n- ')}`);
 
   const sheetId = await ensureSheet();

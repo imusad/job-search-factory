@@ -24,7 +24,7 @@ test('v2 §2: lone generic words are rejected and every phrase needs a tag', () 
 test('v2 §3e: a must-have phrase sits in at least two of Summary, Skills and the bullets', () => {
   const a = example();
   const k = a.keywords.find((x) => x.term === 'technical fluency');
-  a.resume.summary = a.resume.summary.replace(', with the technical fluency to direct multi-agent AI', '');
+  a.resume.summary = a.resume.summary.replace('technical fluency, ', '');
   assert.match(validateKeywords(a, jd()).join(), /must-have "technical fluency" appears in only 1/);
   k.tag = 'nice';
   assert.ok(!/technical fluency/.test(validateKeywords(a, jd()).join()), 'a nice-to-have needs one place only');
@@ -103,7 +103,7 @@ test('v2 §9.3: the one-page cut never removes an anchor carrier or the last two
   const a = example();
   const r = a.resume;
   // make the revenue bullet the lowest priority and the only USD 4M+ carrier
-  r.summary = r.summary.replace('the suite earned **USD 4M+** in licence revenue', 'the suite earned licence revenue');
+  r.summary = r.summary.replace('**USD 4M+** in licence revenue', 'licence revenue');
   r.kpis[0] = { figure: '3', caption: 'Products in the suite' };
   for (const b of resumeBullets(r)) b.rank = 1;
   r.story_rows[0].bullets[0].rank = 99;
