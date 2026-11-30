@@ -131,3 +131,21 @@ test('v2 written rules: master Part 1.6, ACH-100..105, style reference and routi
   const p = read('claude/asset-generation.md');
   for (const needle of ['Part 1.6', 'weave map', 'Do not open `experience/archive/`', 'bridge', 'one pass', 'never reuse its sentences']) assert.ok(p.includes(needle), `routine prompt mentions ${needle}`);
 });
+
+test('v2 §5.3: the one-page cut never empties a row and keeps 2 bullets per row while a larger row can give one up', () => {
+  const r = example().resume;
+  for (const b of resumeBullets(r)) b.rank = 1;
+  const led = r.story_rows[r.story_rows.length - 1];
+  led.bullets.forEach((b) => { b.rank = 90; });
+  const work = structuredClone(r);
+  for (let i = 0; i < 30; i++) {
+    if (resumeBullets(work).length <= 16) break; // the publisher's bullet floor
+    cutLowestBullet(work, []);
+    for (const row of work.story_rows) assert.ok(row.bullets.length >= 1, `row "${row.label}" was emptied`);
+  }
+  const small = structuredClone(r);
+  const lastRow = small.story_rows[small.story_rows.length - 1];
+  const sizeBefore = lastRow.bullets.length;
+  cutLowestBullet(small, []);
+  assert.equal(lastRow.bullets.length, sizeBefore, 'a 2-bullet row is not cut while a bigger row has room');
+});

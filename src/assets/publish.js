@@ -21,14 +21,18 @@ export function cutLowestBullet(resume, keywords = []) {
   const anchors = ANCHORS.filter((a) => a.re.test(before));
   const twoLiner = hasStrategyTwoLiner(resume);
   const all = resume.story_rows.flatMap((row, ri) => row.bullets.map((b, bi) => ({ b, ri, bi })));
+  const rowSize = (x) => resume.story_rows[x.ri].bullets.length;
   const safe = (x) => {
+    if (rowSize(x) < 2) return false; // never empty a row: an empty table cell breaks the document
     const copy = structuredClone(resume);
     copy.story_rows[x.ri].bullets.splice(x.bi, 1);
     const hay = resumeText(copy);
     return used.every((t) => hasTerm(hay, t)) && anchors.every((a) => a.re.test(hay)) && (!twoLiner || hasStrategyTwoLiner(copy));
   };
   const pool = all.filter(safe);
-  const from = pool.length ? pool : all;
+  // rule set v2 §5.3: rows keep at least 2 bullets while any larger row can give one up
+  const roomy = pool.filter((x) => rowSize(x) > 2);
+  const from = roomy.length ? roomy : pool.length ? pool : all.filter((x) => rowSize(x) > 1).length ? all.filter((x) => rowSize(x) > 1) : all;
   const worst = from.reduce((w, x) => ((x.b.rank ?? 0) > (w.b.rank ?? 0) ? x : w), from[0]);
   resume.story_rows[worst.ri].bullets.splice(worst.bi, 1);
   return worst.b;
