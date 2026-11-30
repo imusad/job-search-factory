@@ -1,0 +1,2325 @@
+{
+ "generated_at": "2026-11-30T08:31:42Z",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "74fa4d5d724c",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "bf5fbf5b5317",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman has enterprise AI and martech product experience but no consumer-scale evidence."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Campaign marketing automation for life sciences closely matches Iman's pharma email and banner suite."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Promotional content, claims and MLR review align with Iman's pharma content products and Vault integration work."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Regulated AI authoring maps to Iman's production GenAI, evaluation, explainability and auditability work."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Digital asset management for life sciences overlaps pharma content tooling; no DAM-specific evidence."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "domain_raw": 3.1,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Vault CRM and patient engagement overlap via Veeva CRM and pharma; no patient-support programme evidence."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Vault CRM Med Tech fits Iman's Veeva CRM and pharma suite experience; sub-domain specifics lack evidence."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Vault CRM Service Center fits Iman's Veeva CRM and pharma suite experience; sub-domain specifics lack evidence."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Vault CRM Suite fits Iman's Veeva CRM and pharma suite experience; sub-domain specifics lack evidence."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Platform access control is technical Vault work; Iman has integration and security-architecture evidence but not access control."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Generic Veeva PM role; roadmap and Vault evidence transfer, specific product area unclear."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva QMS is a different life-sciences vertical; roadmap and Vault evidence transfer, domain evidence is adjacent only."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Clinical Operations is a different life-sciences vertical; roadmap and Vault evidence transfer, domain evidence is adjacent only."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Labs is a different life-sciences vertical; roadmap and Vault evidence transfer, domain evidence is adjacent only."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva LIMS is a different life-sciences vertical; roadmap and Vault evidence transfer, domain evidence is adjacent only."
+  },
+  {
+   "id": "36d064e6a413",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "rationale": "Director of agentic delivery for developer tools; agentic and leadership evidence exist, no DevSecOps domain evidence."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Developer-platform PM role; technical product evidence transfers, no DevSecOps experience recorded."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Network security product; AI-safety evidence is adjacent but no security or networking product work."
+  },
+  {
+   "id": "206df0a4e51d",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 361,
+     "quote": "Championed the explainability (XAI) practice across the commercial-content space",
+     "ach": "ACH-092"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Director for AI risk partnerships; responsible-AI evidence fits, partnership and security domain experience missing."
+  },
+  {
+   "id": "b536544b41f9",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Director-level ServiceNow AI platform role; leadership and AI evidence partial, enterprise platform scope unproven."
+  },
+  {
+   "id": "30beddd903e6",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Customer engagement platform roadmap aligns with enterprise SaaS leadership; sales and post-sales journey is outside recorded domain."
+  },
+  {
+   "id": "15294031317a",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "rationale": "Telecom accelerated-computing platform; no telco or hardware evidence beyond technical PM skills."
+  },
+  {
+   "id": "0850886d836d",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    }
+   ],
+   "rationale": "Physical AI data curation; GenAI evaluation transfers, no video, robotics or data-curation evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Fintech support experience; AI product leadership transfers, payments and support domain experience missing."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Partnership director for ISVs; suite leadership partially relevant, no partner-ecosystem evidence recorded."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 334,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "AI growth-marketing systems; agentic and marketing-content evidence apply, but no paid-growth or experimentation evidence."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 290,
+     "quote": "Vector database strategy for the GenAI email platform",
+     "ach": "ACH-055"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM; technical architecture evidence partially transfers, no infrastructure product experience."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Enterprise legal-AI embedded product; strong GenAI product evidence, no legal-domain or add-in evidence."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "API product for legal AI; GenAI architecture evidence fits, no public API product evidence recorded."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Listing text is only form boilerplate; no payments evidence, so scores stay at the floor."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 369,
+     "quote": "Discovery interviews with HCPs and brand teams",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Regulated health-data AI product lead; 0-to-1 and GenAI evidence fit, no genetics or patient-data experience."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI platform with LLM gateway and evaluations matches Iman's GenAI work; fintech domain is absent."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 361,
+     "quote": "Championed the explainability (XAI) practice across the commercial-content space",
+     "ach": "ACH-092"
+    }
+   ],
+   "rationale": "Compliance automation overlaps regulated, auditable AI work; no fintech or compliance-product evidence."
+  },
+  {
+   "id": "f62023c48bbc",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 359,
+     "quote": "Model selection framework, runtime model switching, generative UI",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Core infrastructure and reliability; limited platform-reliability evidence, only technical product adjacency."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "AI-driven support experiences with team leadership fit; scale and support-automation domain are unproven."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Money movement is a fintech product area with no matching experience recorded beyond general product leadership."
+  },
+  {
+   "id": "1c9e46cce384",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Payments is a fintech product area with no matching experience recorded beyond general product leadership."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Payments and TRUST network is a fintech product area with no matching experience recorded beyond general product leadership."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Risk product; auditability and safety evidence is adjacent but no fintech risk experience is recorded."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer trading product; no retail fintech evidence, only generic product leadership."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 334,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Workforce management tooling; leadership and AI-tool evidence partially transfer, no workforce domain evidence."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Workspace and multi-user features; enterprise SaaS platform evidence partially applies, no fintech experience."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Principal PM for email infrastructure matches Iman's email platform ownership; carrier and data-plane integration evidence is missing."
+  }
+ ]
+}
