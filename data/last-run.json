@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-11-29T21:24:00.540Z",
+  "runAt": "2026-11-30T10:14:04.222Z",
   "failures": [
     {
       "source": "adzuna",
@@ -13,93 +13,93 @@
     "lever": 103,
     "smartrecruiters": 39,
     "rippling": 14,
-    "workday": 58,
+    "workday": 60,
     "remotive": 0,
-    "workingnomads": 0,
-    "jobicy": 8,
-    "arbeitnow": 12,
-    "remoteok": 3,
-    "jobspresso": 2,
-    "mindtheproduct": 3,
-    "ycjobs": 24,
     "himalayas": 0,
+    "arbeitnow": 13,
+    "jobicy": 9,
+    "jobspresso": 1,
+    "workingnomads": 0,
+    "mindtheproduct": 4,
+    "remoteok": 3,
+    "ycjobs": 24,
+    "weworkremotely": 44,
     "aijobs": 0,
-    "weworkremotely": 43,
     "welcometothejungle": 0,
     "foundit": 0,
-    "hirist": 0,
     "wellfound": 25,
+    "hirist": 0,
     "iimjobs": 0,
+    "shine": 9,
     "builtin": 2,
-    "shine": 8,
     "lennysjobs": 0,
-    "instahyre": 14,
-    "jsearch": 25
+    "instahyre": 11,
+    "jsearch": 19
   },
-  "sponsorRows": 142604,
+  "sponsorRows": 142548,
   "atsDetection": {
-    "companies": 89,
+    "companies": 95,
     "detected": 89,
-    "ms": 0
+    "ms": 798
   },
-  "totalFetched": 687,
-  "corpus": 14858,
+  "totalFetched": 684,
+  "corpus": 14833,
   "sourcesOk": 28,
   "invalid": 0,
-  "matched": 333,
-  "dedupRemoved": 71,
+  "matched": 331,
+  "dedupRemoved": 68,
   "newListings": 11,
-  "aboveThreshold": 0,
+  "aboveThreshold": 2,
   "top": [
     {
-      "id": "8132b95615a4",
-      "title": "Director, Product Management (Security)",
-      "employer": "Cribl",
+      "id": "e951702c2a9f",
+      "title": "Senior Product Manager, Distributed Process Simulation",
+      "employer": "NVIDIA",
+      "total_score": 0.3
+    },
+    {
+      "id": "2156d8557910",
+      "title": "Product Lead",
+      "employer": "Rippling",
+      "total_score": 0.279
+    },
+    {
+      "id": "e332d7718c00",
+      "title": "Principal Product Manager, Crown and Bridge",
+      "employer": "Dandy",
       "total_score": 0.23
     },
     {
-      "id": "ce9d5660582d",
-      "title": "Senior Product Manager",
-      "employer": "RapidAI",
+      "id": "dbc98d44af83",
+      "title": "Lead Product Manager, Technical",
+      "employer": "Juniper Square",
       "total_score": 0.23
     },
     {
-      "id": "03f793dee7c3",
-      "title": "Senior Product Manager",
-      "employer": "Arintra",
-      "total_score": 0.18
-    },
-    {
-      "id": "c018fc96424f",
-      "title": "Senior Product Manager, Growth",
-      "employer": "Maven Clinic",
-      "total_score": 0.13
-    },
-    {
-      "id": "d61729e422c0",
-      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "employer": "Ewor",
-      "total_score": 0.08
+      "id": "bea6a3e33730",
+      "title": "Director, Product Management (Consumer)",
+      "employer": "Affirm",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 11,
-    "updated": 251
+    "updated": 252
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 0,
-  "backlog": 78,
-  "assetsToReview": 0,
-  "pendingActions": 0,
+  "pendingApprovals": 2,
+  "backlog": 105,
+  "assetsToReview": 1,
+  "pendingActions": 3,
   "stageMs": {
-    "visa": 3945,
-    "company_discovery": 43,
-    "ats_fetch": 13952,
-    "boards": 23230,
-    "signals": 3019,
-    "google": 2553
+    "visa": 2777,
+    "company_discovery": 1212,
+    "ats_fetch": 24468,
+    "boards": 63039,
+    "signals": 1472,
+    "google": 2995
   },
-  "durationMs": 46745,
-  "requests": 294
+  "durationMs": 95966,
+  "requests": 665
 }
