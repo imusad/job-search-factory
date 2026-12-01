@@ -1,105 +1,108 @@
 {
-  "runAt": "2026-11-30T10:14:04.222Z",
+  "runAt": "2026-12-01T04:00:14.298Z",
   "failures": [
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
+    },
+    {
+      "source": "weworkremotely",
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "sourceCounts": {
     "greenhouse": 240,
     "ashby": 64,
     "workable": 0,
-    "lever": 103,
+    "lever": 105,
     "smartrecruiters": 39,
     "rippling": 14,
-    "workday": 60,
+    "workday": 61,
     "remotive": 0,
-    "himalayas": 0,
-    "arbeitnow": 13,
-    "jobicy": 9,
-    "jobspresso": 1,
     "workingnomads": 0,
-    "mindtheproduct": 4,
+    "himalayas": 1,
+    "jobspresso": 0,
+    "jobicy": 6,
+    "arbeitnow": 16,
     "remoteok": 3,
-    "ycjobs": 24,
-    "weworkremotely": 44,
+    "mindtheproduct": 2,
+    "ycjobs": 23,
     "aijobs": 0,
     "welcometothejungle": 0,
-    "foundit": 0,
-    "wellfound": 25,
-    "hirist": 0,
     "iimjobs": 0,
-    "shine": 9,
-    "builtin": 2,
+    "foundit": 0,
+    "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 11,
-    "jsearch": 19
+    "wellfound": 24,
+    "builtin": 2,
+    "shine": 9,
+    "instahyre": 15,
+    "jsearch": 25
   },
   "sponsorRows": 142548,
   "atsDetection": {
-    "companies": 95,
+    "companies": 89,
     "detected": 89,
-    "ms": 798
+    "ms": 1
   },
-  "totalFetched": 684,
-  "corpus": 14833,
-  "sourcesOk": 28,
+  "totalFetched": 649,
+  "corpus": 14676,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 331,
-  "dedupRemoved": 68,
+  "matched": 295,
+  "dedupRemoved": 64,
   "newListings": 11,
-  "aboveThreshold": 2,
+  "aboveThreshold": 5,
   "top": [
     {
-      "id": "e951702c2a9f",
-      "title": "Senior Product Manager, Distributed Process Simulation",
+      "id": "a6daeeab76d6",
+      "title": "Senior Product Manager, AgentExchange Buyer Experience",
+      "employer": "Salesforce",
+      "total_score": 0.45
+    },
+    {
+      "id": "a4937f6c14f8",
+      "title": "Senior Product Manager - Core Experience, Playback",
+      "employer": "Spotify",
+      "total_score": 0.425
+    },
+    {
+      "id": "d8d1f73012e4",
+      "title": "Senior Product Manager - Entity Resolution (OpenData)",
+      "employer": "Veeva",
+      "total_score": 0.425
+    },
+    {
+      "id": "90ad11b36214",
+      "title": "Lead AI Product Manager — Strategy & LLM Apps (Remote)",
+      "employer": "LTK",
+      "total_score": 0.28
+    },
+    {
+      "id": "92dbe1194ff5",
+      "title": "Senior Product Manager, Internal AI and Employee Productivity",
       "employer": "NVIDIA",
-      "total_score": 0.3
-    },
-    {
-      "id": "2156d8557910",
-      "title": "Product Lead",
-      "employer": "Rippling",
-      "total_score": 0.279
-    },
-    {
-      "id": "e332d7718c00",
-      "title": "Principal Product Manager, Crown and Bridge",
-      "employer": "Dandy",
-      "total_score": 0.23
-    },
-    {
-      "id": "dbc98d44af83",
-      "title": "Lead Product Manager, Technical",
-      "employer": "Juniper Square",
-      "total_score": 0.23
-    },
-    {
-      "id": "bea6a3e33730",
-      "title": "Director, Product Management (Consumer)",
-      "employer": "Affirm",
-      "total_score": 0.23
+      "total_score": 0.275
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 11,
-    "updated": 252
+    "updated": 220
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 2,
-  "backlog": 105,
+  "pendingApprovals": 9,
+  "backlog": 147,
   "assetsToReview": 1,
-  "pendingActions": 3,
+  "pendingActions": 10,
   "stageMs": {
-    "visa": 2777,
-    "company_discovery": 1212,
-    "ats_fetch": 24468,
-    "boards": 63039,
-    "signals": 1472,
-    "google": 2995
+    "visa": 2120,
+    "company_discovery": 42,
+    "ats_fetch": 31089,
+    "boards": 40764,
+    "signals": 1033,
+    "google": 3006
   },
-  "durationMs": 95966,
-  "requests": 665
+  "durationMs": 78056,
+  "requests": 299
 }
