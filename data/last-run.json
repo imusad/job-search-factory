@@ -1,108 +1,105 @@
 {
-  "runAt": "2026-12-01T04:00:14.298Z",
+  "runAt": "2026-12-01T17:48:31.438Z",
   "failures": [
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
-    },
-    {
-      "source": "weworkremotely",
-      "error": "The operation was aborted due to timeout"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 240,
-    "ashby": 64,
+    "greenhouse": 238,
+    "ashby": 63,
+    "lever": 107,
     "workable": 0,
-    "lever": 105,
     "smartrecruiters": 39,
     "rippling": 14,
     "workday": 61,
     "remotive": 0,
+    "himalayas": 4,
     "workingnomads": 0,
-    "himalayas": 1,
+    "jobicy": 10,
     "jobspresso": 0,
-    "jobicy": 6,
-    "arbeitnow": 16,
+    "arbeitnow": 28,
     "remoteok": 3,
-    "mindtheproduct": 2,
+    "mindtheproduct": 1,
     "ycjobs": 23,
+    "weworkremotely": 44,
     "aijobs": 0,
     "welcometothejungle": 0,
-    "iimjobs": 0,
     "foundit": 0,
-    "hirist": 0,
-    "lennysjobs": 0,
-    "wellfound": 24,
+    "wellfound": 28,
     "builtin": 2,
-    "shine": 9,
-    "instahyre": 15,
+    "iimjobs": 0,
+    "lennysjobs": 0,
+    "shine": 8,
+    "hirist": 0,
+    "instahyre": 12,
     "jsearch": 25
   },
-  "sponsorRows": 142548,
+  "sponsorRows": 142555,
   "atsDetection": {
-    "companies": 89,
+    "companies": 102,
     "detected": 89,
-    "ms": 1
+    "ms": 1237
   },
-  "totalFetched": 649,
-  "corpus": 14676,
-  "sourcesOk": 27,
+  "totalFetched": 710,
+  "corpus": 14820,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 295,
-  "dedupRemoved": 64,
-  "newListings": 11,
-  "aboveThreshold": 5,
+  "matched": 341,
+  "dedupRemoved": 77,
+  "newListings": 16,
+  "aboveThreshold": 6,
   "top": [
     {
-      "id": "a6daeeab76d6",
-      "title": "Senior Product Manager, AgentExchange Buyer Experience",
-      "employer": "Salesforce",
-      "total_score": 0.45
+      "id": "74bca8d52d89",
+      "title": "Sr. Product Manager II",
+      "employer": "Clari",
+      "total_score": 0.3133
     },
     {
-      "id": "a4937f6c14f8",
-      "title": "Senior Product Manager - Core Experience, Playback",
-      "employer": "Spotify",
-      "total_score": 0.425
+      "id": "301e59f91961",
+      "title": "Senior Product Manager, AI Platform & Ecosystem",
+      "employer": "Zillow",
+      "total_score": 0.2633
     },
     {
-      "id": "d8d1f73012e4",
-      "title": "Senior Product Manager - Entity Resolution (OpenData)",
-      "employer": "Veeva",
-      "total_score": 0.425
+      "id": "ba8e55603424",
+      "title": "Principal Product Manager - Enterprise Admin Experience",
+      "employer": "AlphaSense",
+      "total_score": 0.2633
     },
     {
-      "id": "90ad11b36214",
-      "title": "Lead AI Product Manager — Strategy & LLM Apps (Remote)",
-      "employer": "LTK",
-      "total_score": 0.28
+      "id": "6bf85f5579cf",
+      "title": "Senior Product Manager, Shopping",
+      "employer": "Babylist",
+      "total_score": 0.2633
     },
     {
-      "id": "92dbe1194ff5",
-      "title": "Senior Product Manager, Internal AI and Employee Productivity",
-      "employer": "NVIDIA",
-      "total_score": 0.275
+      "id": "ff21acf6ef69",
+      "title": "Senior Product Manager, Education",
+      "employer": "CrossFit",
+      "total_score": 0.2633
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 220
+    "appended": 16,
+    "updated": 248
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 9,
-  "backlog": 147,
-  "assetsToReview": 1,
-  "pendingActions": 10,
+  "pendingApprovals": 14,
+  "backlog": 143,
+  "assetsToReview": 0,
+  "pendingActions": 14,
   "stageMs": {
-    "visa": 2120,
-    "company_discovery": 42,
-    "ats_fetch": 31089,
-    "boards": 40764,
-    "signals": 1033,
-    "google": 3006
+    "visa": 7385,
+    "company_discovery": 3012,
+    "ats_fetch": 17458,
+    "boards": 11390,
+    "signals": 1703,
+    "google": 4283
   },
-  "durationMs": 78056,
-  "requests": 299
+  "durationMs": 45235,
+  "requests": 474
 }
