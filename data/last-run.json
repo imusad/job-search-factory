@@ -1,25 +1,13 @@
 {
-  "runAt": "2026-12-02T11:54:33.358Z",
+  "runAt": "2026-12-02T23:02:57.255Z",
   "failures": [
     {
       "source": "workday:Salesforce",
       "error": "HTTP 429 for https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -27,97 +15,99 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 238,
+    "greenhouse": 242,
     "ashby": 66,
     "workable": 0,
-    "smartrecruiters": 39,
-    "lever": 105,
+    "lever": 109,
+    "smartrecruiters": 38,
     "rippling": 14,
+    "workday": 38,
     "remotive": 0,
     "workingnomads": 0,
-    "himalayas": 1,
-    "jobspresso": 2,
+    "himalayas": 0,
+    "jobicy": 8,
+    "arbeitnow": 31,
     "remoteok": 3,
-    "mindtheproduct": 5,
-    "arbeitnow": 38,
-    "jobicy": 7,
-    "weworkremotely": 48,
+    "jobspresso": 1,
+    "mindtheproduct": 9,
     "ycjobs": 23,
-    "welcometothejungle": 0,
     "aijobs": 0,
+    "weworkremotely": 50,
+    "welcometothejungle": 0,
     "shine": 7,
-    "wellfound": 28,
+    "wellfound": 27,
     "builtin": 2,
+    "foundit": 0,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
-    "instahyre": 8,
+    "lennysjobs": 0,
+    "instahyre": 9,
     "jsearch": 27
   },
   "sponsorRows": 142569,
   "atsDetection": {
-    "companies": 89,
-    "detected": 89,
-    "ms": 1
+    "companies": 100,
+    "detected": 90,
+    "ms": 4306
   },
-  "totalFetched": 661,
-  "corpus": 14156,
-  "sourcesOk": 26,
+  "totalFetched": 704,
+  "corpus": 14542,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 309,
-  "dedupRemoved": 72,
-  "newListings": 28,
+  "matched": 334,
+  "dedupRemoved": 75,
+  "newListings": 16,
   "aboveThreshold": 7,
   "top": [
     {
-      "id": "604f74c43a42",
-      "title": "Senior Product Manager",
-      "employer": "Verse Medical",
-      "total_score": 0.339
+      "id": "b36d554dbae4",
+      "title": "Senior Product Manager - Medical Grants Management",
+      "employer": "Veeva",
+      "total_score": 0.4
     },
     {
-      "id": "fca7be0f4914",
-      "title": "Senior Product Manager, Atlas Agent Engine",
-      "employer": "MongoDB",
-      "total_score": 0.3
+      "id": "58c3ef1fcc01",
+      "title": "Senior Product Manager, Web Experience",
+      "employer": "Dropbox",
+      "total_score": 0.36
     },
     {
-      "id": "8fcb2b22f7b4",
-      "title": "Senior Product Manager, Offers &#038; Loyalty Partnerships",
-      "employer": "Hopper",
-      "total_score": 0.2967
+      "id": "ac3cf3869e37",
+      "title": "Principal/Senior Product Manager - Threat Intel",
+      "employer": "Cloudflare",
+      "total_score": 0.26
     },
     {
-      "id": "fe2990d823cd",
-      "title": "Group Product Manager, Lucie Platform",
-      "employer": "Oscar Health",
-      "total_score": 0.2967
+      "id": "3a7944ebf14e",
+      "title": "Group Product Manager, Investor Experience",
+      "employer": "YipitData",
+      "total_score": 0.25
     },
     {
-      "id": "601ee136eac2",
-      "title": "Lead Product Manager, Veriff Network",
-      "employer": "Veriff",
-      "total_score": 0.2967
+      "id": "981c9c81ab81",
+      "title": "Lead Product Manager-Fleet Vertical (Europe)",
+      "employer": "ChargePoint",
+      "total_score": 0.25
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 28,
-    "updated": 209
+    "appended": 16,
+    "updated": 243
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 17,
-  "backlog": 179,
+  "pendingApprovals": 22,
+  "backlog": 149,
   "assetsToReview": 0,
-  "pendingActions": 17,
+  "pendingActions": 22,
   "stageMs": {
-    "visa": 1101,
-    "company_discovery": 83,
-    "ats_fetch": 11987,
-    "boards": 15409,
-    "signals": 801,
-    "google": 2648
+    "visa": 1612,
+    "company_discovery": 2004,
+    "ats_fetch": 36648,
+    "boards": 34328,
+    "signals": 3156,
+    "google": 2909
   },
-  "durationMs": 32034,
-  "requests": 216
+  "durationMs": 80663,
+  "requests": 553
 }

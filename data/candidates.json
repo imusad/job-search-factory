@@ -8097,5 +8097,393 @@
     ],
     "nominated_at": "2026-12-01T17:48:41.757Z",
     "description": "Pensa | Full Time | Founding AI&#x2F;ML Lead | San Francisco (U.S. Person Required) | Making hardware easier to build. Pensa is building AI that turns hardware designs into clear instructions anyone c"
+  },
+  {
+    "name": "Mednet",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "website": "https://www.themednet.org",
+    "description": "Mednet helps doctors answer their toughest clinical questions —…",
+    "funding_stage": "late",
+    "ats_slug": "mednet"
+  },
+  {
+    "name": "Wellows 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Get cited in ChatGPT and Google AI, and stay cited\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Amazon Ergo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Amazon's open-weight coding AI at 400+ tokens/sec\n Discussion \n |\n Link"
+  },
+  {
+    "name": "HobCrew",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Ready-made AI crews for everyday routines\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Phanera",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Open-source AI personas that usability test your website\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Atelier by Drippy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "AI-Powered 3D Creative Studio for Modern Streetwear Brands\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Thrivea",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Free hiring for startups, HR for every day after\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Software Factory Security",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Access control for fleets of AI coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "REA Cloud",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Reverse engineer software in your browser\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Friday",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Claude Code writes it. Codex reviews it. You ship it.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Localhero.ai",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Make your app multilingual\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GWork",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "A safe way to bring AI to employees where they already work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Landbase",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Go beyond web search with business data built for AI agents.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Atelier Social MCP",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Let your AI agent run your social media\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Next Gen Zaps by Zapier",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Your agent builds the workflow. Zapier keeps it running.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AssemblyAI now on SageMaker",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Real-time Speech-to-Text for voice agents, inside your VPC\n Discussion \n |\n Link"
+  },
+  {
+    "name": "HRun",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Launch AI coding sessions across Mac & SSH hosts in 1 click\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SoKal: Shared Calendar",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Plan with friends & family through Claude, ChatGPT or Gemini\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Referat",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Private meeting recorder: transcript, speakers, summary\n Discussion \n |\n Link"
+  },
+  {
+    "name": "withvibe",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Self-hosted AI dev environments your whole team can join\n Discussion \n |\n Link"
+  },
+  {
+    "name": "opencommerce for Muse",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Muse finds the best price and buys it for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wafflenote",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Meeting notes for any call, on your PC or in the cloud\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Squire",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Run a 24/7 company of AI agents in the cloud\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Singularity",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Paid Marketing Agentified\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Willow for Android",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Turn your voice into ready-to-send text in any app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Bantor",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Bantor | Full Time | Founding Engineer → CTO | Boston &#x2F; New York (U.S. Work Authorization Required) | Turning IRL interactions into revenue AI floods digital channels, B2B sales is moving back to"
+  },
+  {
+    "name": "Hightouch",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Hightouch | Multiple Roles | Remote (US or Canada) | Full-time | $180,000 - $400,000 USD + equity"
+  },
+  {
+    "name": "Scorecard",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Scorecard | Founding Software Engineer, Research Engineer | San Francisco | ONSITE | Full-time | https:&#x2F;&#x2F;scorecard.io Scorecard builds simulation environments and reward models that AI labs "
+  },
+  {
+    "name": "Sluicebox",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Sluicebox | Senior AI Product Engineer | REMOTE (US) | Full-time | https:&#x2F;&#x2F;sluicebox.ai Sluicebox builds AI systems that help manufacturers measure and cut the carbon footprint of complex pr"
+  },
+  {
+    "name": "SpruceID",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "SpruceID (YC W21) | REMOTE (US-Based Preferred) | Full-Time | spruceid.com Spruce lets users control their data across the web. Instead of users logging into platforms, we believe platforms should req"
+  },
+  {
+    "name": "yeet",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "yeet | Chicago, IL &#x2F; Remote | Full-Time"
+  },
+  {
+    "name": "Microcom",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Microcom | Generative AI Engineer – LLM, RAG, Python | REMOTE (India) | Full-time | ₹12–22 LPA MICROCOM Group (Montreal, founded 1992; IT infrastructure, cybersecurity, business applications) is build"
+  },
+  {
+    "name": "VENNE",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "VENNE | Multiple senior roles across product, marketing and commercial | London (UK) | Onsite 3+ days&#x2F;week We're the fraud bureau. AI has made fraud cheap and easy. We pool fraud reports and do a"
+  },
+  {
+    "name": "Sustaind",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Sustaind | LegalTech | Bielefeld | Remote AI agents with performance guarantee backed by Great Lakes Insurance SE Senior Product Engineer: https:&#x2F;&#x2F;join.com&#x2F;companies&#x2F;sustaindde&#x2"
+  },
+  {
+    "name": "Full Stack Engineer",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-02T23:03:00.814Z",
+    "description": "Full Stack Engineer | Ajax | NYC Onsite | $210K–$270K + Equity I'm recruiting for Ajax, a startup building AI-powered software that automates time tracking and billing workflows for law firms. Looking"
   }
 ]
