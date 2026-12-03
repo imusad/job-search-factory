@@ -1,0 +1,1690 @@
+{
+ "generated_at": "2026-12-03T08:12:44Z",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 814,
+     "quote": "multi-agent RAG email platform on AWS",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Strong LLM/GenAI product match in pharma; Python coding and LangChain hands-on requirement not evidenced."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Campaign tooling for pharma marketing; email platform ownership fits, campaign-specific features only partly evidenced."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI-enabled digital asset management for life sciences; strategy and AI evidence fit, asset-management specifics not recorded."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 795,
+     "quote": "per-agent plus end-to-end evaluation in Langfuse",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Entity-resolution ML and direct engineering leadership required; Iman has LLM evaluation but not data-quality or engineering-lead evidence."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 677,
+     "quote": "Defined the RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma AI writing product close to Iman's GenAI content authoring work; no recorded Veeva-specific experience."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Lab information system product; little recorded overlap beyond generic PM delivery."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma CRM roadmap ownership partly transfers; patient recruitment and CRM specifics not recorded."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 456,
+     "quote": "Email platform delivered about USD 598K in client cost savings",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "PromoMats pharma content product with AI roadmap; direct match to Iman's pharma marketing GenAI pipeline."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "CRM roadmap for MedTech sales; product leadership transfers, MedTech and CRM domain not evidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "CRM service-center roadmap; general product leadership transfers, contact-center domain not evidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 456,
+     "quote": "Email platform delivered about USD 598K in client cost savings",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "AI features in pharma commercial software; strong GenAI and suite-ownership match."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Platform access-control and API product; little recorded overlap beyond generic PM delivery."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 624,
+     "quote": "Defined where a GenAI email workflow must be deterministic",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Quality-management product in life sciences; compliance-minded AI testing partly transfers, QMS domain not recorded."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Clinical-operations product; generic PM strengths transfer, clinical domain not recorded."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Lab-software product; limited recorded overlap beyond generic product delivery."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Grants management for life sciences; roadmap ownership transfers, grants workflows not recorded."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Medical-information software; pharma context and compliance-oriented AI transparency partly transfer."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "ERP integration product; no recorded SAP or ERP integration evidence."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 408,
+     "quote": "Client PSAT improved from 3.63/4 to 3.93/4",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 456,
+     "quote": "Email platform delivered about USD 598K in client cost savings",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Enterprise SaaS web marketing PM; roadmap and metrics partly transfer, web growth and experimentation not evidenced."
+  },
+  {
+   "id": "36d064e6a413",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Director of agentic dev-tools PMs; AI product and small-team leadership partly fit, no DevSecOps or director-scale evidence."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Internal operations tooling for SRE; little recorded infrastructure or operations product evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Security WAF product; no recorded security or networking product experience."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "74fa4d5d724c",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "a4937f6c14f8",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "bf5fbf5b5317",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Consumer streaming product; Iman's strategy and leadership transfer, but no consumer or media experience is recorded."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 814,
+     "quote": "multi-agent RAG email platform on AWS",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Conversational AI support roadmap; GenAI product and evaluation fit well, support domain and fintech not recorded."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Technology partnerships director; no recorded partner or ISV alliance work."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI growth marketing PM; GenAI product experience fits, paid-acquisition and experimentation evidence missing."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Cloud infrastructure and CDN product; no recorded infrastructure product experience."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Agentic AI drafting tools for professionals; GenAI authoring product match, legal domain and Word integrations not recorded."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 814,
+     "quote": "multi-agent RAG email platform on AWS",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "AI platform API product; architecture requirement direction transfers, API metering and access-control specifics not recorded."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Regulated patient-data ML product lead; GenAI and pharma strengths transfer, genetics and at-home testing not recorded."
+  },
+  {
+   "id": "15294031317a",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Telecom accelerated-computing platform; no telecom or hardware platform evidence."
+  },
+  {
+   "id": "0850886d836d",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Physical-AI data tooling; AI product experience transfers, no robotics, video or GPU evidence."
+  },
+  {
+   "id": "206df0a4e51d",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Security partnerships director; no recorded security, partnerships or director-scale evidence."
+  },
+  {
+   "id": "b536544b41f9",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 441,
+     "quote": "Won leadership buy-in, budget and teams",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer-platform product director with PM team; strategy and small-team leadership partly fit, no developer tooling."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 814,
+     "quote": "multi-agent RAG email platform on AWS",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "AI platform GPM; GenAI architecture and evaluation fit, model-infrastructure and fintech not recorded."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 624,
+     "quote": "Defined where a GenAI email workflow must be deterministic",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 727,
+     "quote": "Led a production GenAI pipeline for pharma marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Compliance automation with AI; regulated AI transparency fits, financial regulation not recorded."
+  },
+  {
+   "id": "f62023c48bbc",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Infrastructure and reliability product; no recorded infrastructure or cloud-cost evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 408,
+     "quote": "Client PSAT improved from 3.63/4 to 3.93/4",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI-powered customer support automation; GenAI product and satisfaction metrics fit, retail fintech support not recorded."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Money-movement controls product; no recorded payments or financial-controls evidence."
+  },
+  {
+   "id": "1c9e46cce384",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Payments onboarding product; no recorded payments or routing evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1334,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Payments network and compliance; no recorded payments evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 506,
+     "quote": "AI-reasoning transparency feature for compliance reviewers",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 423,
+     "quote": "USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 394,
+     "quote": "Own two production GenAI products",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 491,
+     "quote": "Built a GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Risk and fraud product; AI evaluation methods transfer, no fraud or risk domain evidence."
+  }
+ ]
+}
