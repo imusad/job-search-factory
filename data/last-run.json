@@ -1,13 +1,21 @@
 {
-  "runAt": "2026-12-02T23:02:57.255Z",
+  "runAt": "2026-12-03T15:58:49.116Z",
   "failures": [
     {
-      "source": "workday:Salesforce",
-      "error": "HTTP 429 for https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "workday:Salesforce",
+      "error": "HTTP 429 for https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
     },
     {
       "source": "adzuna",
@@ -15,99 +23,98 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 242,
+    "greenhouse": 241,
     "ashby": 66,
     "workable": 0,
-    "lever": 109,
-    "smartrecruiters": 38,
+    "smartrecruiters": 3,
+    "lever": 107,
     "rippling": 14,
-    "workday": 38,
     "remotive": 0,
     "workingnomads": 0,
-    "himalayas": 0,
-    "jobicy": 8,
-    "arbeitnow": 31,
+    "himalayas": 1,
+    "jobicy": 9,
     "remoteok": 3,
-    "jobspresso": 1,
-    "mindtheproduct": 9,
+    "jobspresso": 0,
+    "arbeitnow": 26,
+    "mindtheproduct": 3,
     "ycjobs": 23,
-    "aijobs": 0,
-    "weworkremotely": 50,
     "welcometothejungle": 0,
-    "shine": 7,
-    "wellfound": 27,
-    "builtin": 2,
+    "aijobs": 0,
+    "weworkremotely": 58,
     "foundit": 0,
+    "shine": 7,
+    "wellfound": 29,
+    "builtin": 2,
     "iimjobs": 0,
-    "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 9,
-    "jsearch": 27
+    "hirist": 0,
+    "instahyre": 14,
+    "jsearch": 24
   },
-  "sponsorRows": 142569,
+  "sponsorRows": 142589,
   "atsDetection": {
-    "companies": 100,
+    "companies": 90,
     "detected": 90,
-    "ms": 4306
+    "ms": 1
   },
-  "totalFetched": 704,
-  "corpus": 14542,
-  "sourcesOk": 28,
+  "totalFetched": 630,
+  "corpus": 13520,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 334,
-  "dedupRemoved": 75,
-  "newListings": 16,
-  "aboveThreshold": 7,
+  "matched": 311,
+  "dedupRemoved": 79,
+  "newListings": 22,
+  "aboveThreshold": 12,
   "top": [
     {
-      "id": "b36d554dbae4",
-      "title": "Senior Product Manager - Medical Grants Management",
-      "employer": "Veeva",
-      "total_score": 0.4
+      "id": "8ca49effa6af",
+      "title": "Senior Product Manager",
+      "employer": "Method, a GlobalLogic company",
+      "total_score": 0.33
     },
     {
-      "id": "58c3ef1fcc01",
-      "title": "Senior Product Manager, Web Experience",
-      "employer": "Dropbox",
-      "total_score": 0.36
+      "id": "5319542e280a",
+      "title": "Group Product Manager, Finance Technology",
+      "employer": "Reddit",
+      "total_score": 0.33
     },
     {
-      "id": "ac3cf3869e37",
-      "title": "Principal/Senior Product Manager - Threat Intel",
-      "employer": "Cloudflare",
-      "total_score": 0.26
+      "id": "394fe16fa6a3",
+      "title": "Senior Product Manager, Authorization Optimization",
+      "employer": "Signifyd",
+      "total_score": 0.33
     },
     {
-      "id": "3a7944ebf14e",
-      "title": "Group Product Manager, Investor Experience",
+      "id": "13db33a26323",
+      "title": "Principal Product Manager, Payments",
+      "employer": "Zuora",
+      "total_score": 0.33
+    },
+    {
+      "id": "79158c0e1537",
+      "title": "AI Product Manager",
       "employer": "YipitData",
-      "total_score": 0.25
-    },
-    {
-      "id": "981c9c81ab81",
-      "title": "Lead Product Manager-Fleet Vertical (Europe)",
-      "employer": "ChargePoint",
-      "total_score": 0.25
+      "total_score": 0.33
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 16,
-    "updated": 243
+    "appended": 22,
+    "updated": 210
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 22,
-  "backlog": 149,
+  "pendingApprovals": 25,
+  "backlog": 226,
   "assetsToReview": 0,
-  "pendingActions": 22,
+  "pendingActions": 25,
   "stageMs": {
-    "visa": 1612,
-    "company_discovery": 2004,
-    "ats_fetch": 36648,
-    "boards": 34328,
-    "signals": 3156,
-    "google": 2909
+    "visa": 2940,
+    "company_discovery": 55,
+    "ats_fetch": 9519,
+    "boards": 8473,
+    "signals": 813,
+    "google": 2577
   },
-  "durationMs": 80663,
-  "requests": 553
+  "durationMs": 24382,
+  "requests": 171
 }
