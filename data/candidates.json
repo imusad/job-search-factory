@@ -8485,5 +8485,346 @@
     ],
     "nominated_at": "2026-12-02T23:03:00.814Z",
     "description": "Full Stack Engineer | Ajax | NYC Onsite | $210K–$270K + Equity I'm recruiting for Ajax, a startup building AI-powered software that automates time tracking and billing workflows for law firms. Looking"
+  },
+  {
+    "name": "VoxFusion Command Mode",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Voice commands in any app using your local AI CLIs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Muse Charm",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Your Muse has a new home\n Discussion \n |\n Link"
+  },
+  {
+    "name": "athletedata MCP",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT\n Discussion \n |\n Link"
+  },
+  {
+    "name": "hiCreator",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Turn a product link into a signed influencer campaign\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Waku Agent",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Say it once on your phone, and every AI agent remembers\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wiro AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "AI agents with their own computer do the work you outsource\n Discussion \n |\n Link"
+  },
+  {
+    "name": "BiteBye",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Catch nail biting in real time with your webcam\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AltaSec",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Quality and security testing for AI chat and voice agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Rook for Agent Assurance",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Test your AI agents across workflows, tools and actions\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Dark Studio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Turns AI agents into skilled video editors\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Aera",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "A team of agents, built for you, that get real work done\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Reverbot",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Voice assistant that answers in your earbuds, hands-free\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MAI Realtime 1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Microsoft's first speech-to-speech model, from $0.01/min\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Faraday for iPhone",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "The quickest, most organised inbox for you. Web, Mac, iOS\n Discussion \n |\n Link"
+  },
+  {
+    "name": "siliXon",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Design and order circuit boards from ChatGPT or Claude\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Eevi",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "An AI language tutor you talk with, now with Apple CarPlay\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Backdrop",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Create AI coworkers for any workflow\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Dockito",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Every document your product needs.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "CLIPZO",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Animate anything with one sentence\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Grok Build",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Cursor is now Grok Build, rewritten from scratch\n Discussion \n |\n Link"
+  },
+  {
+    "name": "pagent",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "A/B tests without the work. Your AI Experiment Engineer\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Orbit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "A cloud drive that streams files, for you and your AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SocialTap",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Social media data API for developers and AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Kai",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "AI sticky notes: never make a mistake again\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Somana",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Somana | EE, Robotics, FE, FDE, & Security Eng's | Sr-Staff | ONSITE (NYC+SF) Full-time Somana is a generative robotics company that builds custom HW and robotics systems deployed in F500 manufacturin"
+  },
+  {
+    "name": "Artificial Analysis",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Artificial Analysis | Full Stack, AI&#x2F;ML, Member of Technical Staff, Forward Deployed Engineer, Robotics | San Francisco or Melbourne, Australia | ONSITE | Full-time | Competitive salary + equity "
+  },
+  {
+    "name": "XENOPS",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "XENOPS | Senior & Junior Developer (AI + Physical Manufacturing) | Seattle, WA, USA | ONSITE | Full-time Do you want to build Factorio IRL? XENOPS Manufacturing Technologies, Inc. is helping raise man"
+  },
+  {
+    "name": "StaysUp",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "StaysUp | AI Engineer &#x2F; Founding Engineer | REMOTE (2h CET overlap) | Full-time&#x2F;Contract We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the"
+  },
+  {
+    "name": "Pump Up",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Pump Up | https:&#x2F;&#x2F;pumpup.com | AI evangelists &#x2F; creators | San Francisco, CA, USA | REMOTE | Part-time &#x2F; Fractional Pump Up lets you agentic workflows that grow your company. If yo"
+  },
+  {
+    "name": "Topcalls",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Topcalls ( https:&#x2F;&#x2F;www.topcalls.ai ) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099) Commission only. You are an independent contractor (1099 "
+  },
+  {
+    "name": "Taskade",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-04T02:18:59.728Z",
+    "description": "Taskade ( https:&#x2F;&#x2F;www.taskade.com ) | AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community &#x2F; Social Media, Copywriter, Cont"
   }
 ]

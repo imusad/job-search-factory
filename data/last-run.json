@@ -1,17 +1,17 @@
 {
-  "runAt": "2026-12-03T15:58:49.116Z",
+  "runAt": "2026-12-04T02:18:56.459Z",
   "failures": [
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:Salesforce",
@@ -23,98 +23,98 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 241,
+    "greenhouse": 236,
     "ashby": 66,
     "workable": 0,
     "smartrecruiters": 3,
-    "lever": 107,
+    "lever": 108,
     "rippling": 14,
     "remotive": 0,
     "workingnomads": 0,
-    "himalayas": 1,
+    "himalayas": 0,
+    "jobspresso": 1,
     "jobicy": 9,
-    "remoteok": 3,
-    "jobspresso": 0,
-    "arbeitnow": 26,
+    "remoteok": 0,
     "mindtheproduct": 3,
-    "ycjobs": 23,
-    "welcometothejungle": 0,
-    "aijobs": 0,
+    "arbeitnow": 24,
+    "ycjobs": 24,
     "weworkremotely": 58,
-    "foundit": 0,
-    "shine": 7,
+    "aijobs": 0,
+    "lennysjobs": 0,
+    "welcometothejungle": 0,
     "wellfound": 29,
     "builtin": 2,
+    "foundit": 0,
+    "shine": 7,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
     "instahyre": 14,
-    "jsearch": 24
+    "jsearch": 26
   },
   "sponsorRows": 142589,
   "atsDetection": {
-    "companies": 90,
-    "detected": 90,
-    "ms": 1
+    "companies": 100,
+    "detected": 91,
+    "ms": 1155
   },
-  "totalFetched": 630,
-  "corpus": 13520,
+  "totalFetched": 624,
+  "corpus": 13519,
   "sourcesOk": 27,
   "invalid": 0,
-  "matched": 311,
-  "dedupRemoved": 79,
-  "newListings": 22,
-  "aboveThreshold": 12,
+  "matched": 298,
+  "dedupRemoved": 77,
+  "newListings": 8,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "8ca49effa6af",
-      "title": "Senior Product Manager",
-      "employer": "Method, a GlobalLogic company",
-      "total_score": 0.33
+      "id": "b055106248ea",
+      "title": "Senior/Principal Product Manager - Security",
+      "employer": "Radiant",
+      "total_score": 0.2967
     },
     {
-      "id": "5319542e280a",
-      "title": "Group Product Manager, Finance Technology",
-      "employer": "Reddit",
-      "total_score": 0.33
+      "id": "57ce66e54ecf",
+      "title": "Senior/Principal Product Manager - Observability",
+      "employer": "Radiant",
+      "total_score": 0.2967
     },
     {
-      "id": "394fe16fa6a3",
-      "title": "Senior Product Manager, Authorization Optimization",
-      "employer": "Signifyd",
-      "total_score": 0.33
+      "id": "9adcf9164d26",
+      "title": "Senior/Principal Product Manager - Cluster Platform",
+      "employer": "Radiant",
+      "total_score": 0.2967
     },
     {
-      "id": "13db33a26323",
-      "title": "Principal Product Manager, Payments",
-      "employer": "Zuora",
-      "total_score": 0.33
+      "id": "fcf4659825c8",
+      "title": "Head of Product",
+      "employer": "Mednet",
+      "total_score": 0.289
     },
     {
-      "id": "79158c0e1537",
-      "title": "AI Product Manager",
-      "employer": "YipitData",
-      "total_score": 0.33
+      "id": "cc9d4c0b5c5d",
+      "title": "AI Product Manager (d/f/m) - People Intelligence Apps",
+      "employer": "Taxfix",
+      "total_score": 0.1467
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 22,
-    "updated": 210
+    "appended": 8,
+    "updated": 213
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 25,
-  "backlog": 226,
+  "pendingApprovals": 16,
+  "backlog": 186,
   "assetsToReview": 0,
-  "pendingActions": 25,
+  "pendingActions": 16,
   "stageMs": {
-    "visa": 2940,
-    "company_discovery": 55,
-    "ats_fetch": 9519,
-    "boards": 8473,
-    "signals": 813,
-    "google": 2577
+    "visa": 1617,
+    "company_discovery": 1737,
+    "ats_fetch": 10254,
+    "boards": 9712,
+    "signals": 961,
+    "google": 4393
   },
-  "durationMs": 24382,
-  "requests": 171
+  "durationMs": 28678,
+  "requests": 476
 }
