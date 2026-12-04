@@ -1,0 +1,1755 @@
+{
+ "generated_at": "2026-12-04T08:12:40Z",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Strategy and roadmap ownership transfer, but no consumer-format or content-discovery experience; Iman's products are B2B pharma."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs and pharma brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Product strategy and discovery transfer; no consumer, audiobook or multimodal product evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering determinism",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI agents automating regulated pharma content closely match Iman's agentic email authoring, validation and explainability work; no MLR-review evidence."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Marketing-automation roadmap for pharma matches Iman's email and banner suite; no direct Veeva CRM ownership recorded."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Promotional content lifecycle is adjacent to Iman's content products; no digital-asset-management evidence."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture with engineering",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Roadmap and LLM features partly transfer; no entity-resolution, matching or ML data pipeline ownership recorded."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.3,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering determinism",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI authoring for regulated life-sciences content mirrors Iman's compliant GenAI generation, evaluation and explainability work; no medical-writing evidence."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Enterprise software PM transfers; no lab, quality-systems or LIMS evidence."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs and pharma brand teams",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Roadmap and AI-agent platform work transfer; no patient-support or CRM product evidence."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma promotional content and claims workflows overlap strongly with Iman's products; no MLR review system ownership."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "CRM-adjacent pharma roadmap work transfers; no medical-device or offline mobile evidence."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Roadmap work transfers; no contact-centre, telephony or CCaaS product evidence."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "the suite generated USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Suite ownership and AI-powered pharma engagement are strong matches; no Vault CRM-specific experience recorded."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Platform product skills partly transfer; no access-control or security framework ownership."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Release and stakeholder discipline transfer; no quality-event or QMS domain evidence."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs and pharma brand teams",
+     "ach": "ACH-100"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Pharma roadmap and delivery experience transfer; no clinical-operations or trial-systems evidence."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1415,
+     "quote": "Built an interactive HTML prototype of a futuristic email editor",
+     "ach": "ACH-054"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Zero-to-one building and agentic prototyping fit; no internal-apps or Veeva context."
+  },
+  {
+   "id": "36d064e6a413",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1349,
+     "quote": "Coached two Product Managers through release scoping",
+     "ach": "ACH-061"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Leads three people and roadmaps, but no director-scale senior-PM leadership or developer-tools experience."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Generic roadmap work transfers; no infrastructure, SRE or customer-console product evidence."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Cross-functional product leadership transfers; no audio, media playback or consumer evidence."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Roadmap ownership transfers; no TV, desktop or consumer-device product evidence."
+  },
+  {
+   "id": "a4937f6c14f8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Product ownership transfers; no mobile consumer playback or UX-flow evidence."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K in cumulative cost savings",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Adoption and savings metrics partly transfer; no consumer subscription or conversion funnel experience."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K in cumulative cost savings",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Roadmap and metrics skills transfer; no consumer acquisition or subscription product evidence."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Zero-to-one product build in pharma matches the grants-from-scratch mandate; no grants-management domain evidence."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs and pharma brand teams",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.9,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Pharma roadmap, discovery and AI workflows transfer; no medical-inquiry domain evidence."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "defining integration points with Veeva Vault",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Integration trade-off experience helps; no SAP, ERP or quality-application evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Applied-AI product and evaluation experience transfers; no fintech or customer-support product evidence."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Partnership strategy is not recorded; only roadmap ownership and enterprise SaaS context transfer."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI-tooling and experimentation partly transfer; no paid-growth, channel mechanics or marketing-measurement evidence."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Technical product decisions transfer; no cloud infrastructure or hosting platform evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1415,
+     "quote": "Built an interactive HTML prototype of a futuristic email editor",
+     "ach": "ACH-054"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Agentic drafting products and adoption focus fit; no legal-domain or Word add-in evidence."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture with engineering",
+     "ach": "ACH-089"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "AI product ownership transfers; no API or developer-platform product evidence."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs and pharma brand teams",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "converts pharma campaign goals into compliant emails, banners and e-details",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Zero-to-one and biopharma discovery transfer; no genetics, clinical-trial or post-sale account ownership evidence."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Excerpt contains no usable job description, so no fit can be shown from the evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Little overlap with internet security or edge networking products; technical collaboration only."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global pharma accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Campaign and release delivery experience fits; no website platform, SEO or web-experience evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1646,
+     "quote": "Defined the model selection framework, runtime model switching",
+     "ach": "ACH-090"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture with engineering",
+     "ach": "ACH-089"
+    }
+   ],
+   "rationale": "Evaluation, model selection and AI platform roadmap fit; only a team of three, no group-level PM leadership."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering determinism",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "AI safety validation and team leadership transfer; no sanctions, transaction monitoring or compliance-automation evidence."
+  },
+  {
+   "id": "f62023c48bbc",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Generic roadmap work only; no reliability, networking or cloud infrastructure evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "AI automation, evaluation and team leadership fit; no customer-support or retail fintech evidence."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Roadmap and team leadership transfer; no money-movement, payments rails or controls evidence."
+  },
+  {
+   "id": "1c9e46cce384",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Roadmap ownership transfers; no payments, banking or PSP routing evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Roadmap ownership transfers; no payments, blockchain or Travel Rule evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering determinism",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Safety validation and evaluation partly transfer; no fraud, scam detection or risk-product evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Metrics-driven roadmap transfers; no consumer trading, conversion experiments or mobile UI evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "AI-tooling workflow and roadmap transfer; no workforce-management, operations or capacity-planning product evidence."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Release and technical coordination transfer; no identity, SSO or access-control product evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K in cumulative cost savings",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10 US biopharmaceutical company",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Owning an email platform with savings and cross-channel delivery is a strong match; no partner-integration or telecom API evidence."
+  },
+  {
+   "id": "76a8b5382453",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team for three roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Roadmap and team leadership partly transfer; no platform reliability, rate limits or director-scale evidence."
+  }
+ ]
+}
