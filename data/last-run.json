@@ -1,17 +1,29 @@
 {
-  "runAt": "2026-12-05T09:30:14.806Z",
+  "runAt": "2026-12-05T21:22:03.991Z",
   "failures": [
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workable:Hugging Face",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    {
+      "source": "workable:Jasper",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
+    },
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -21,97 +33,95 @@
   "sourceCounts": {
     "greenhouse": 235,
     "ashby": 66,
-    "workable": 0,
-    "smartrecruiters": 3,
     "lever": 108,
+    "smartrecruiters": 3,
     "rippling": 14,
     "workday": 3,
     "remotive": 0,
-    "workingnomads": 0,
-    "himalayas": 3,
+    "himalayas": 0,
+    "jobicy": 11,
+    "arbeitnow": 20,
     "jobspresso": 0,
-    "jobicy": 8,
-    "remoteok": 0,
-    "arbeitnow": 17,
-    "mindtheproduct": 5,
-    "lennysjobs": 0,
-    "welcometothejungle": 0,
+    "remoteok": 3,
+    "workingnomads": 0,
     "ycjobs": 24,
+    "mindtheproduct": 5,
     "aijobs": 0,
-    "shine": 8,
+    "welcometothejungle": 0,
+    "weworkremotely": 75,
     "wellfound": 26,
     "builtin": 2,
-    "foundit": 0,
-    "weworkremotely": 67,
-    "hirist": 0,
     "iimjobs": 0,
-    "instahyre": 7,
+    "shine": 8,
+    "hirist": 0,
+    "lennysjobs": 0,
+    "instahyre": 8,
     "jsearch": 25
   },
   "sponsorRows": 142600,
   "atsDetection": {
-    "companies": 101,
+    "companies": 91,
     "detected": 91,
-    "ms": 4138
+    "ms": 0
   },
-  "totalFetched": 621,
-  "corpus": 13655,
-  "sourcesOk": 28,
+  "totalFetched": 636,
+  "corpus": 13621,
+  "sourcesOk": 26,
   "invalid": 0,
-  "matched": 296,
-  "dedupRemoved": 75,
-  "newListings": 12,
-  "aboveThreshold": 6,
+  "matched": 297,
+  "dedupRemoved": 72,
+  "newListings": 10,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "d910322c4a87",
-      "title": "Director, Product Management, Core Platform",
-      "employer": "Salesforce",
-      "total_score": 0.334
+      "id": "e59d743f1291",
+      "title": "Principal Product Manager, Assisted Living & Memory Care",
+      "employer": "Inspiren",
+      "total_score": 0.23
     },
     {
-      "id": "754c4b5ffb14",
-      "title": "Director Product Offering Development",
-      "employer": "Lifelancer",
-      "total_score": 0.33
+      "id": "3369d6c06498",
+      "title": "Senior Product Manager",
+      "employer": "Wheel",
+      "total_score": 0.23
     },
     {
-      "id": "9104634ecbdc",
-      "title": "Sr Product Manager I, Mytonomy",
-      "employer": "RELX",
-      "total_score": 0.33
+      "id": "5d30898f3429",
+      "title": "Senior Product Manager- Clinical Intelligence",
+      "employer": "Reveleer",
+      "total_score": 0.23
     },
     {
-      "id": "d1918c6fe364",
-      "title": "Senior Product Manager - Business Lending",
-      "employer": "Mercury",
-      "total_score": 0.28
+      "id": "9abc02c75d66",
+      "title": "Director of Product, Onchain Compliance",
+      "employer": "TRM Labs",
+      "total_score": 0.23
     },
     {
-      "id": "9f1eacd78c6f",
-      "title": "Group Product Manager",
-      "employer": "Deutsche Telekom Digital Labs",
-      "total_score": 0.28
+      "id": "ac6fc17da02a",
+      "title": "Senior Product Manager (PayAdmin)",
+      "employer": "Branch",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 12,
-    "updated": 209
+    "appended": 10,
+    "updated": 215
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 15,
-  "backlog": 239,
-  "assetsToReview": 0,
-  "pendingActions": 15,
+  "pendingApprovals": 12,
+  "backlog": 141,
+  "assetsToReview": 1,
+  "pendingActions": 13,
   "stageMs": {
-    "visa": 1765,
-    "company_discovery": 1054,
-    "ats_fetch": 10573,
-    "boards": 8352,
-    "signals": 980,
-    "google": 3411
+    "visa": 730,
+    "company_discovery": 62,
+    "ats_fetch": 61428,
+    "boards": 10366,
+    "signals": 1220,
+    "google": 3212
   },
-  "durationMs": 26139,
-  "requests": 504
+  "durationMs": 77022,
+  "requests": 194
 }
