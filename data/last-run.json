@@ -1,21 +1,17 @@
 {
-  "runAt": "2026-12-04T21:31:57.195Z",
+  "runAt": "2026-12-05T09:30:14.806Z",
   "failures": [
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "workday:Salesforce",
-      "error": "HTTP 429 for https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "adzuna",
@@ -23,98 +19,99 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 236,
-    "ashby": 67,
+    "greenhouse": 235,
+    "ashby": 66,
     "workable": 0,
     "smartrecruiters": 3,
     "lever": 108,
     "rippling": 14,
+    "workday": 3,
     "remotive": 0,
     "workingnomads": 0,
     "himalayas": 3,
-    "jobspresso": 3,
-    "jobicy": 6,
-    "arbeitnow": 17,
+    "jobspresso": 0,
+    "jobicy": 8,
     "remoteok": 0,
-    "weworkremotely": 63,
-    "mindtheproduct": 10,
+    "arbeitnow": 17,
+    "mindtheproduct": 5,
+    "lennysjobs": 0,
     "welcometothejungle": 0,
-    "aijobs": 0,
     "ycjobs": 24,
-    "foundit": 0,
+    "aijobs": 0,
     "shine": 8,
     "wellfound": 26,
-    "iimjobs": 0,
     "builtin": 2,
+    "foundit": 0,
+    "weworkremotely": 67,
     "hirist": 0,
-    "lennysjobs": 0,
+    "iimjobs": 0,
     "instahyre": 7,
-    "jsearch": 26
+    "jsearch": 25
   },
   "sponsorRows": 142600,
   "atsDetection": {
-    "companies": 91,
+    "companies": 101,
     "detected": 91,
-    "ms": 0
+    "ms": 4138
   },
-  "totalFetched": 623,
-  "corpus": 13491,
-  "sourcesOk": 27,
+  "totalFetched": 621,
+  "corpus": 13655,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 295,
+  "matched": 296,
   "dedupRemoved": 75,
-  "newListings": 13,
-  "aboveThreshold": 4,
+  "newListings": 12,
+  "aboveThreshold": 6,
   "top": [
     {
-      "id": "2227142ee35f",
-      "title": "Product Lead, Authorization Boost",
-      "employer": "Stripe",
-      "total_score": 0.439
+      "id": "d910322c4a87",
+      "title": "Director, Product Management, Core Platform",
+      "employer": "Salesforce",
+      "total_score": 0.334
     },
     {
-      "id": "139be90d5741",
-      "title": "Head of Product Management -- Employment",
-      "employer": "Asurint",
+      "id": "754c4b5ffb14",
+      "title": "Director Product Offering Development",
+      "employer": "Lifelancer",
+      "total_score": 0.33
+    },
+    {
+      "id": "9104634ecbdc",
+      "title": "Sr Product Manager I, Mytonomy",
+      "employer": "RELX",
+      "total_score": 0.33
+    },
+    {
+      "id": "d1918c6fe364",
+      "title": "Senior Product Manager - Business Lending",
+      "employer": "Mercury",
       "total_score": 0.28
     },
     {
-      "id": "8d5ae0d8c961",
-      "title": "Director of Product, Platform &#038; KYA",
-      "employer": "Microblink",
+      "id": "9f1eacd78c6f",
+      "title": "Group Product Manager",
+      "employer": "Deutsche Telekom Digital Labs",
       "total_score": 0.28
-    },
-    {
-      "id": "521a45f0fcf9",
-      "title": "Principal Product Manager, AI Workflows",
-      "employer": "Mural",
-      "total_score": 0.28
-    },
-    {
-      "id": "63b5529b9c4a",
-      "title": "Director of Product",
-      "employer": "Riverlane",
-      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 13,
-    "updated": 207
+    "appended": 12,
+    "updated": 209
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 17,
-  "backlog": 167,
+  "pendingApprovals": 15,
+  "backlog": 239,
   "assetsToReview": 0,
-  "pendingActions": 17,
+  "pendingActions": 15,
   "stageMs": {
-    "visa": 739,
-    "company_discovery": 48,
-    "ats_fetch": 15193,
-    "boards": 10102,
-    "signals": 919,
-    "google": 2531
+    "visa": 1765,
+    "company_discovery": 1054,
+    "ats_fetch": 10573,
+    "boards": 8352,
+    "signals": 980,
+    "google": 3411
   },
-  "durationMs": 29536,
-  "requests": 186
+  "durationMs": 26139,
+  "requests": 504
 }
