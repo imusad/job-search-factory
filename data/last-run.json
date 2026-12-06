@@ -1,25 +1,9 @@
 {
-  "runAt": "2026-12-05T21:22:03.991Z",
+  "runAt": "2026-12-06T09:11:24.268Z",
   "failures": [
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "source": "workable:Hugging Face",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    {
-      "source": "workable:Jasper",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
     },
     {
       "source": "foundit",
@@ -34,94 +18,95 @@
     "greenhouse": 235,
     "ashby": 66,
     "lever": 108,
+    "workable": 0,
     "smartrecruiters": 3,
     "rippling": 14,
-    "workday": 3,
+    "workday": 55,
     "remotive": 0,
     "himalayas": 0,
-    "jobicy": 11,
-    "arbeitnow": 20,
+    "arbeitnow": 24,
+    "jobicy": 5,
     "jobspresso": 0,
-    "remoteok": 3,
+    "remoteok": 4,
     "workingnomads": 0,
+    "mindtheproduct": 4,
     "ycjobs": 24,
-    "mindtheproduct": 5,
-    "aijobs": 0,
+    "weworkremotely": 79,
     "welcometothejungle": 0,
-    "weworkremotely": 75,
+    "aijobs": 0,
     "wellfound": 26,
+    "shine": 8,
     "builtin": 2,
     "iimjobs": 0,
-    "shine": 8,
     "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 8,
+    "instahyre": 9,
     "jsearch": 25
   },
   "sponsorRows": 142600,
   "atsDetection": {
-    "companies": 91,
+    "companies": 92,
     "detected": 91,
-    "ms": 0
+    "ms": 234
   },
-  "totalFetched": 636,
-  "corpus": 13621,
-  "sourcesOk": 26,
+  "totalFetched": 691,
+  "corpus": 13949,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 297,
-  "dedupRemoved": 72,
-  "newListings": 10,
-  "aboveThreshold": 0,
+  "matched": 341,
+  "dedupRemoved": 77,
+  "newListings": 11,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "e59d743f1291",
-      "title": "Principal Product Manager, Assisted Living & Memory Care",
-      "employer": "Inspiren",
-      "total_score": 0.23
+      "id": "cf609a38383c",
+      "title": "Senior Product Manager, AI Inference - Dynamo",
+      "employer": "NVIDIA",
+      "total_score": 0.4
     },
     {
-      "id": "3369d6c06498",
-      "title": "Senior Product Manager",
-      "employer": "Wheel",
-      "total_score": 0.23
+      "id": "445f6ba5edeb",
+      "title": "Senior Product Manager, Accelerated Physics Libraries",
+      "employer": "NVIDIA",
+      "total_score": 0.4
     },
     {
-      "id": "5d30898f3429",
-      "title": "Senior Product Manager- Clinical Intelligence",
-      "employer": "Reveleer",
-      "total_score": 0.23
+      "id": "b6b3f3873430",
+      "title": "Senior Product Manager, Analytics Features",
+      "employer": "RevenueCat",
+      "total_score": 0.2724
     },
     {
-      "id": "9abc02c75d66",
-      "title": "Director of Product, Onchain Compliance",
-      "employer": "TRM Labs",
-      "total_score": 0.23
+      "id": "5438677bc54d",
+      "title": "Principal Product Manager - ClickStack",
+      "employer": "ClickHouse",
+      "total_score": 0.2724
     },
     {
-      "id": "ac6fc17da02a",
-      "title": "Senior Product Manager (PayAdmin)",
-      "employer": "Branch",
-      "total_score": 0.18
+      "id": "9d8b686509e1",
+      "title": "Senior Product Manager, AI-Enabled Workforce Operations",
+      "employer": "Coinbase, Inc.",
+      "total_score": 0.2324
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 10,
-    "updated": 215
+    "appended": 11,
+    "updated": 253
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 12,
-  "backlog": 141,
-  "assetsToReview": 1,
+  "pendingApprovals": 10,
+  "backlog": 191,
+  "assetsToReview": 3,
   "pendingActions": 13,
   "stageMs": {
-    "visa": 730,
-    "company_discovery": 62,
-    "ats_fetch": 61428,
-    "boards": 10366,
-    "signals": 1220,
-    "google": 3212
+    "visa": 1622,
+    "company_discovery": 1070,
+    "ats_fetch": 22277,
+    "boards": 11029,
+    "signals": 1075,
+    "google": 3775
   },
-  "durationMs": 77022,
-  "requests": 194
+  "durationMs": 40852,
+  "requests": 488
 }

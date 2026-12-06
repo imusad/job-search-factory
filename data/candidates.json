@@ -9233,5 +9233,121 @@
     ],
     "nominated_at": "2026-12-05T09:30:17.566Z",
     "description": "CORTEX | REMOTE (UK) | Staff Engineer, Software Engineer, Product Engineer, Business Operations Lead | £45k–£175k | Equity https:&#x2F;&#x2F;www.cortex-labs.ai We're building an open, sovereign AI pla"
+  },
+  {
+    "name": "AccioJob",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.900Z",
+    "website": "https://acciojob.com",
+    "description": "Offline-first tech skilling and placement for India",
+    "funding_stage": "late",
+    "ats_slug": "acciojob"
+  },
+  {
+    "name": "Terrakotta",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "website": "https://www.terrakotta.ai/",
+    "description": "AI prospecting for commercial real estate",
+    "funding_stage": "series_a",
+    "ats_slug": "terrakotta"
+  },
+  {
+    "name": "dl.new",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "A router with a flat bill for your coding agent\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google Pillowfort",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "Google's AI canvas to sketch, build and edit playable games\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SixWings",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "Turn GEO into a service your agency can sell and deliver\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Human Required",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "Human Required is a Mac focus app for AI coding\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Mira",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "The agent workspace for builders who can't stop shipping\n Discussion \n |\n Link"
+  },
+  {
+    "name": "TixSight",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "Know what your tickets are worth and when to sell\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Qwen4-35B-A3B",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "The first open-weight Qwen4 model built for local setups\n Discussion \n |\n Link"
+  },
+  {
+    "name": "PandaProbe",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-06T09:11:26.901Z",
+    "description": "Help your agents make fewer mistakes.\n Discussion \n |\n Link"
   }
 ]
