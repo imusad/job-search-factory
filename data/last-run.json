@@ -1,13 +1,13 @@
 {
-  "runAt": "2026-12-06T09:11:24.268Z",
+  "runAt": "2026-12-06T21:24:12.030Z",
   "failures": [
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "adzuna",
@@ -17,96 +17,97 @@
   "sourceCounts": {
     "greenhouse": 235,
     "ashby": 66,
-    "lever": 108,
     "workable": 0,
     "smartrecruiters": 3,
+    "lever": 108,
     "rippling": 14,
-    "workday": 55,
+    "workday": 18,
     "remotive": 0,
-    "himalayas": 0,
-    "arbeitnow": 24,
-    "jobicy": 5,
-    "jobspresso": 0,
-    "remoteok": 4,
     "workingnomads": 0,
+    "himalayas": 1,
+    "jobicy": 4,
+    "remoteok": 5,
+    "jobspresso": 2,
+    "arbeitnow": 25,
     "mindtheproduct": 4,
+    "weworkremotely": 84,
     "ycjobs": 24,
-    "weworkremotely": 79,
-    "welcometothejungle": 0,
     "aijobs": 0,
-    "wellfound": 26,
-    "shine": 8,
+    "welcometothejungle": 0,
+    "foundit": 0,
+    "lennysjobs": 0,
+    "wellfound": 28,
+    "shine": 7,
     "builtin": 2,
     "iimjobs": 0,
     "hirist": 0,
-    "lennysjobs": 0,
-    "instahyre": 9,
-    "jsearch": 25
+    "instahyre": 6,
+    "jsearch": 26
   },
   "sponsorRows": 142600,
   "atsDetection": {
-    "companies": 92,
+    "companies": 91,
     "detected": 91,
-    "ms": 234
+    "ms": 1
   },
-  "totalFetched": 691,
-  "corpus": 13949,
-  "sourcesOk": 27,
+  "totalFetched": 662,
+  "corpus": 13841,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 341,
+  "matched": 318,
   "dedupRemoved": 77,
-  "newListings": 11,
-  "aboveThreshold": 4,
+  "newListings": 9,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "cf609a38383c",
-      "title": "Senior Product Manager, AI Inference - Dynamo",
-      "employer": "NVIDIA",
-      "total_score": 0.4
+      "id": "c976e5509bed",
+      "title": "Senior Product Manager",
+      "employer": "Trading 212",
+      "total_score": 0.33
     },
     {
-      "id": "445f6ba5edeb",
-      "title": "Senior Product Manager, Accelerated Physics Libraries",
-      "employer": "NVIDIA",
-      "total_score": 0.4
+      "id": "dff1b0e48079",
+      "title": "Principal Product Manager, Patient Growth",
+      "employer": "Pomelo Care",
+      "total_score": 0.18
     },
     {
-      "id": "b6b3f3873430",
-      "title": "Senior Product Manager, Analytics Features",
-      "employer": "RevenueCat",
-      "total_score": 0.2724
+      "id": "ad72a6c15e6c",
+      "title": "Head of Product Growth (f/m/x)",
+      "employer": "Auto1Group",
+      "total_score": 0.08
     },
     {
-      "id": "5438677bc54d",
-      "title": "Principal Product Manager - ClickStack",
-      "employer": "ClickHouse",
-      "total_score": 0.2724
+      "id": "6b213a283320",
+      "title": "Senior Product Manager - Unannounced Project",
+      "employer": "Nmcareers",
+      "total_score": 0.08
     },
     {
-      "id": "9d8b686509e1",
-      "title": "Senior Product Manager, AI-Enabled Workforce Operations",
-      "employer": "Coinbase, Inc.",
-      "total_score": 0.2324
+      "id": "1a1f2a5fdb46",
+      "title": "Senior Product Manager, Data Platform - PDEGO",
+      "employer": "sonymusicentertainment",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 253
+    "appended": 9,
+    "updated": 232
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 10,
-  "backlog": 191,
-  "assetsToReview": 3,
-  "pendingActions": 13,
+  "pendingApprovals": 8,
+  "backlog": 158,
+  "assetsToReview": 2,
+  "pendingActions": 10,
   "stageMs": {
-    "visa": 1622,
-    "company_discovery": 1070,
-    "ats_fetch": 22277,
-    "boards": 11029,
-    "signals": 1075,
-    "google": 3775
+    "visa": 1580,
+    "company_discovery": 93,
+    "ats_fetch": 21079,
+    "boards": 9673,
+    "signals": 2984,
+    "google": 3001
   },
-  "durationMs": 40852,
-  "requests": 488
+  "durationMs": 38417,
+  "requests": 218
 }
