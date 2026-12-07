@@ -1,0 +1,1825 @@
+{
+ "generated_at": "2026-12-07T20:12:08.396764Z",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Consumer playback and format product; only generic PM execution overlaps, no consumer media experience recorded."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Consumer playback and format product; only generic PM execution overlaps, no consumer media experience recorded."
+  },
+  {
+   "id": "36d064e6a413",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Agentic delivery fits AI architecture experience; developer tooling domain and director scope are gaps."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "DevSecOps platform role; technical PM overlap only, no developer-tools product evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Network security product; technical PM overlap only, no security product evidence."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Consumer playback and format product; only generic PM execution overlaps, no consumer media experience recorded."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Consumer playback and format product; only generic PM execution overlaps, no consumer media experience recorded."
+  },
+  {
+   "id": "a4937f6c14f8",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Consumer playback and format product; only generic PM execution overlaps, no consumer media experience recorded."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 372,
+     "quote": "Adoption goals set and tracked",
+     "ach": "ACH-103"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Growth and metrics overlap, but consumer streaming subscription domain and no consumer-funnel evidence recorded."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 372,
+     "quote": "Adoption goals set and tracked",
+     "ach": "ACH-103"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Growth and metrics overlap, but consumer streaming subscription domain and no consumer-funnel evidence recorded."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Life-sciences SaaS adjacent to pharma MarTech; quality, lab or clinical domain depth not evidenced."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.3,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Pharma content authoring with GenAI directly mirrors owned GenAI email platform and approved-content workflows."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Life-sciences SaaS adjacent to pharma MarTech; quality, lab or clinical domain depth not evidenced."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Life-sciences commercial software with direct Vault, CRM and pharma MarTech experience; some role specifics unevidenced."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Platform security role; middleware and Vault architecture experience helps, but no access-control product ownership recorded."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Life-sciences SaaS adjacent to pharma MarTech; quality, lab or clinical domain depth not evidenced."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Life-sciences SaaS adjacent to pharma MarTech; quality, lab or clinical domain depth not evidenced."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Life-sciences SaaS adjacent to pharma MarTech; quality, lab or clinical domain depth not evidenced."
+  },
+  {
+   "id": "d910322c4a87",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI CRM platform fits enterprise SaaS and GenAI; director-level core platform scope not evidenced."
+  },
+  {
+   "id": "c976e5509bed",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Consumer trading app; generic senior PM overlap only, no fintech evidence."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 364,
+     "quote": "Stakeholder-management discipline across three client tracks",
+     "ach": "ACH-095"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Payments product leadership; no authorization or support-experience product evidence in records."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 364,
+     "quote": "Stakeholder-management discipline across three client tracks",
+     "ach": "ACH-095"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Payments product leadership; no authorization or support-experience product evidence in records."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 315,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 371,
+     "quote": "RFP response behind the USD 1M phased contract",
+     "ach": "ACH-102"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Technology-partner product role; integration and RFP work helps, but ISV partnership and data platform evidence is thin."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI product with growth focus; GenAI ownership fits, but growth-marketing experimentation evidence is limited."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM; web authoring product experience partial, infrastructure depth unevidenced."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Agentic AI enterprise product fits GenAI ownership; legal domain and embedded or API product depth unevidenced."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Agentic AI enterprise product fits GenAI ownership; legal domain and embedded or API product depth unevidenced."
+  },
+  {
+   "id": "2251461e7ec0",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 347,
+     "quote": "Defined the content-relationship model for knowledge-graph-sourced content clusters",
+     "ach": "ACH-078"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 347,
+     "quote": "Defined the content-relationship model for knowledge-graph-sourced content clusters",
+     "ach": "ACH-078"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI semantics and governance matches knowledge-graph, semantic layer and guardrails work; HR tech domain unevidenced."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 308,
+     "quote": "Problem validation and requirements freeze before solutioning",
+     "ach": "ACH-025"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Reporting and analytics product; generic PM fit, limited analytics product evidence."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 343,
+     "quote": "Demand-optimisation tool, revenue and service levels",
+     "ach": "ACH-040"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Life-sciences data platform with ML; GenAI and regulated-domain overlap, but patient-data product depth missing."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 274,
+     "quote": "Client value and satisfaction metrics",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Marketing web experience matches authoring web apps and adoption metrics; web-conversion experimentation not evidenced."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "AI foundations fits GenAI and evaluation work; fintech domain and group-level management unevidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "f62023c48bbc",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "insurance claims software",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Fintech and crypto product role; only generic PM and leadership overlap, no payments or trading evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI platform PM; GenAI product ownership fits, communications platform and developer audience not evidenced."
+  },
+  {
+   "id": "76a8b5382453",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "DevSecOps platform role; technical PM overlap only, no developer-tools product evidence."
+  }
+ ]
+}
