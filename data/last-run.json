@@ -1,13 +1,21 @@
 {
-  "runAt": "2026-12-06T21:24:12.030Z",
+  "runAt": "2026-12-07T10:13:43.635Z",
   "failures": [
+    {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -18,96 +26,95 @@
     "greenhouse": 235,
     "ashby": 66,
     "workable": 0,
-    "smartrecruiters": 3,
     "lever": 108,
+    "smartrecruiters": 3,
     "rippling": 14,
-    "workday": 18,
+    "workday": 3,
     "remotive": 0,
+    "himalayas": 2,
     "workingnomads": 0,
-    "himalayas": 1,
-    "jobicy": 4,
+    "jobspresso": 0,
+    "jobicy": 3,
     "remoteok": 5,
-    "jobspresso": 2,
-    "arbeitnow": 25,
+    "arbeitnow": 41,
     "mindtheproduct": 4,
-    "weworkremotely": 84,
-    "ycjobs": 24,
-    "aijobs": 0,
+    "weworkremotely": 88,
     "welcometothejungle": 0,
-    "foundit": 0,
-    "lennysjobs": 0,
+    "aijobs": 0,
+    "ycjobs": 23,
     "wellfound": 28,
-    "shine": 7,
     "builtin": 2,
+    "shine": 7,
     "iimjobs": 0,
+    "lennysjobs": 0,
     "hirist": 0,
-    "instahyre": 6,
-    "jsearch": 26
+    "instahyre": 8,
+    "jsearch": 25
   },
-  "sponsorRows": 142600,
+  "sponsorRows": 142596,
   "atsDetection": {
-    "companies": 91,
+    "companies": 96,
     "detected": 91,
-    "ms": 1
+    "ms": 454
   },
-  "totalFetched": 662,
-  "corpus": 13841,
-  "sourcesOk": 28,
+  "totalFetched": 665,
+  "corpus": 13650,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 318,
-  "dedupRemoved": 77,
-  "newListings": 9,
-  "aboveThreshold": 1,
+  "matched": 314,
+  "dedupRemoved": 86,
+  "newListings": 13,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "c976e5509bed",
-      "title": "Senior Product Manager",
-      "employer": "Trading 212",
-      "total_score": 0.33
+      "id": "6d1640038429",
+      "title": "Senior Product Manager - North America",
+      "employer": "Vontier",
+      "total_score": 0.23
     },
     {
-      "id": "dff1b0e48079",
-      "title": "Principal Product Manager, Patient Growth",
-      "employer": "Pomelo Care",
+      "id": "7d7ac4b58880",
+      "title": "Senior Product Manager, Payments",
+      "employer": "Upstart",
+      "total_score": 0.23
+    },
+    {
+      "id": "bf4e97cb746b",
+      "title": "Senior Product Manager",
+      "employer": "Upstart",
+      "total_score": 0.23
+    },
+    {
+      "id": "d1f9e9e146e9",
+      "title": "Product Lead",
+      "employer": "Tradl AI",
       "total_score": 0.18
     },
     {
-      "id": "ad72a6c15e6c",
-      "title": "Head of Product Growth (f/m/x)",
-      "employer": "Auto1Group",
-      "total_score": 0.08
-    },
-    {
-      "id": "6b213a283320",
-      "title": "Senior Product Manager - Unannounced Project",
-      "employer": "Nmcareers",
-      "total_score": 0.08
-    },
-    {
-      "id": "1a1f2a5fdb46",
-      "title": "Senior Product Manager, Data Platform - PDEGO",
-      "employer": "sonymusicentertainment",
+      "id": "c1c6b8d14b6e",
+      "title": "Product Lead - AI Investing",
+      "employer": "Bjak",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 9,
-    "updated": 232
+    "appended": 13,
+    "updated": 215
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 8,
+  "pendingApprovals": 3,
   "backlog": 158,
-  "assetsToReview": 2,
-  "pendingActions": 10,
+  "assetsToReview": 0,
+  "pendingActions": 3,
   "stageMs": {
-    "visa": 1580,
-    "company_discovery": 93,
-    "ats_fetch": 21079,
-    "boards": 9673,
-    "signals": 2984,
-    "google": 3001
+    "visa": 895,
+    "company_discovery": 1578,
+    "ats_fetch": 10172,
+    "boards": 9346,
+    "signals": 2500,
+    "google": 3357
   },
-  "durationMs": 38417,
-  "requests": 218
+  "durationMs": 27853,
+  "requests": 457
 }

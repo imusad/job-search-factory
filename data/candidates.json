@@ -3806,10 +3806,12 @@
   {
     "name": "Numen",
     "sources": [
-      "yc"
+      "yc",
+      "producthunt"
     ],
     "tiers": [
-      "vc_portfolio"
+      "vc_portfolio",
+      "product_directory"
     ],
     "nominated_at": "2026-11-25T07:23:23.843Z",
     "website": "https://www.numen.com",
@@ -9349,5 +9351,192 @@
     ],
     "nominated_at": "2026-12-06T09:11:26.901Z",
     "description": "Help your agents make fewer mistakes.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "OpenPencil",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Open-source, self-hostable Figma-compatible design workspace\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Opaline",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Local analytics for Claude Code, Codex and Antigravity\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SubQ Savant",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "A 4M-token reasoning model for long documents and code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Alesia",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "On-device AI Firewall for Agents, Data & Shadow AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "FirstRun",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Free AI onboarding audits on your own Claude plan\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Morrow",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "One brain for your company's people and AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hook Demo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Social content for your app, cut from your own footage\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Miga",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Turn TikTok and Instagram recipes into real recipes\n Discussion \n |\n Link"
+  },
+  {
+    "name": "OpenBase by Afterfault",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Browser infrastructure for AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Prestream",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Interview answers in your Mac's notch, 100% local\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Index for Mac",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "A Finder that finds things for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "HelpRange",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Let buyers ask their own AI about your data room\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Motn 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Make video ads in Claude & ChatGPT, edit them on a canvas\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Xtensio for Claude and ChatGPT",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "AI researches, writes, designs. Team edits. Client says yes.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini 4 Live & Live Translate",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Faster live voice AI and speech translation in 70+ languages\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cruise",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "Open-source software factory: from ticket to reviewed PR\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AI Sound Lab",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-07T10:13:46.017Z",
+    "description": "AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000&#x2F;month Hi, I'm James (Germany, TUM&#x2F;Ox"
   }
 ]
