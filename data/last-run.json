@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-07T10:13:43.635Z",
+  "runAt": "2026-12-08T03:04:17.240Z",
   "failures": [
     {
       "source": "workday:NVIDIA",
@@ -10,111 +10,104 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 235,
+    "greenhouse": 231,
     "ashby": 66,
     "workable": 0,
-    "lever": 108,
     "smartrecruiters": 3,
+    "lever": 108,
     "rippling": 14,
-    "workday": 3,
+    "workday": 18,
     "remotive": 0,
-    "himalayas": 2,
     "workingnomads": 0,
+    "himalayas": 4,
     "jobspresso": 0,
-    "jobicy": 3,
-    "remoteok": 5,
-    "arbeitnow": 41,
-    "mindtheproduct": 4,
-    "weworkremotely": 88,
-    "welcometothejungle": 0,
-    "aijobs": 0,
+    "jobicy": 4,
+    "arbeitnow": 31,
+    "remoteok": 3,
     "ycjobs": 23,
-    "wellfound": 28,
+    "weworkremotely": 90,
+    "mindtheproduct": 1,
+    "aijobs": 0,
+    "welcometothejungle": 0,
+    "foundit": 0,
+    "wellfound": 24,
+    "shine": 6,
     "builtin": 2,
-    "shine": 7,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
-    "instahyre": 8,
-    "jsearch": 25
+    "instahyre": 11,
+    "lennysjobs": 0,
+    "jsearch": 24
   },
   "sponsorRows": 142596,
   "atsDetection": {
-    "companies": 96,
+    "companies": 91,
     "detected": 91,
-    "ms": 454
+    "ms": 0
   },
-  "totalFetched": 665,
-  "corpus": 13650,
-  "sourcesOk": 27,
+  "totalFetched": 663,
+  "corpus": 13844,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 314,
-  "dedupRemoved": 86,
-  "newListings": 13,
-  "aboveThreshold": 0,
+  "matched": 316,
+  "dedupRemoved": 79,
+  "newListings": 9,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "6d1640038429",
-      "title": "Senior Product Manager - North America",
-      "employer": "Vontier",
-      "total_score": 0.23
+      "id": "d1e9372d56d9",
+      "title": "Lead Product Manager",
+      "employer": "Trading 212",
+      "total_score": 0.39
     },
     {
-      "id": "7d7ac4b58880",
-      "title": "Senior Product Manager, Payments",
-      "employer": "Upstart",
-      "total_score": 0.23
+      "id": "812b81087e69",
+      "title": "Senior Product Manager B2B platform",
+      "employer": "ScholarshipOwl",
+      "total_score": 0.29
     },
     {
-      "id": "bf4e97cb746b",
+      "id": "748f69f06c07",
+      "title": "Director of Product Development",
+      "employer": "Ansira",
+      "total_score": 0.29
+    },
+    {
+      "id": "1de09f15084c",
       "title": "Senior Product Manager",
-      "employer": "Upstart",
-      "total_score": 0.23
+      "employer": "Fluxon",
+      "total_score": 0.29
     },
     {
-      "id": "d1f9e9e146e9",
-      "title": "Product Lead",
-      "employer": "Tradl AI",
-      "total_score": 0.18
-    },
-    {
-      "id": "c1c6b8d14b6e",
-      "title": "Product Lead - AI Investing",
-      "employer": "Bjak",
-      "total_score": 0.08
+      "id": "78ef62904820",
+      "title": "AI Product Manager",
+      "employer": "Hubble Money",
+      "total_score": 0.24
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 13,
-    "updated": 215
+    "appended": 9,
+    "updated": 228
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 3,
-  "backlog": 158,
+  "pendingApprovals": 6,
+  "backlog": 230,
   "assetsToReview": 0,
-  "pendingActions": 3,
+  "pendingActions": 6,
   "stageMs": {
-    "visa": 895,
-    "company_discovery": 1578,
-    "ats_fetch": 10172,
-    "boards": 9346,
-    "signals": 2500,
-    "google": 3357
+    "visa": 2679,
+    "company_discovery": 97,
+    "ats_fetch": 21820,
+    "boards": 14495,
+    "signals": 1175,
+    "google": 4113
   },
-  "durationMs": 27853,
-  "requests": 457
+  "durationMs": 44385,
+  "requests": 217
 }
