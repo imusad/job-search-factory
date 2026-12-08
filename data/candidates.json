@@ -3260,10 +3260,12 @@
   {
     "name": "Concourse",
     "sources": [
-      "yc"
+      "yc",
+      "producthunt"
     ],
     "tiers": [
-      "vc_portfolio"
+      "vc_portfolio",
+      "product_directory"
     ],
     "nominated_at": "2026-11-25T07:23:23.843Z",
     "website": "https://concourse.ai/",
@@ -9538,5 +9540,583 @@
     ],
     "nominated_at": "2026-12-07T10:13:46.017Z",
     "description": "AI Sound Lab (4M music producers) | Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres) | REMOTE | Full-time (Contractor) | USD 3,000&#x2F;month Hi, I'm James (Germany, TUM&#x2F;Ox"
+  },
+  {
+    "name": "Knowtex",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "website": "http://www.knowtex.ai/",
+    "description": "Making doctors 2x more efficient with AI note-taking & charge capture",
+    "funding_stage": "series_a",
+    "ats_slug": "knowtex"
+  },
+  {
+    "name": "Sauna",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "website": "https://www.sauna.ai/",
+    "description": "AI agents you can rely on",
+    "funding_stage": "series_a",
+    "ats_slug": "sauna"
+  },
+  {
+    "name": "ResolveX",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Your second brain for work: record, remember, follow up\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MagicOS by Magic Patterns",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Claude Design alternative\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Yarkr",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Explore 469k+ pieces of know-how, written down for AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Blokay",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Give AI your a production database with guardrails\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Shotik",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The AI growth engineer for your app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Postatron",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Let your AI agent run your social media on 8 platforms\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Evals by Agnost AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Self-maintaining evals for your AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Weave Code Max",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "High-quality coding agent work without frontier prices\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Triagic",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "AI that investigates support tickets on your own systems.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Pen Buddy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Notes and study, rebuilt for the AI era\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Remix 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Idea→researched→tested→shipped, by agents on your real app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Makelead",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The AI sales rep that books meetings for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Reflex Workflows",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Build AI workflows into the software that runs your business\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Echoes",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Call anyone, in any language, in a voice like yours\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Loopback Inbox",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "One inbox for every agent you run\n Discussion \n |\n Link"
+  },
+  {
+    "name": "redu.cloud Sandboxes",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Open-source performance sandboxes\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cohere Transcribe 2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Top open-weight ASR with word timestamps and a 450M Nano\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Signal",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Turn one customer interview into a full case study campaign \n Discussion \n |\n Link"
+  },
+  {
+    "name": "Aux Browser",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The browser built for you and your agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Shotmaxxing",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The screen recorder for your AI agent to film demos\n Discussion \n |\n Link"
+  },
+  {
+    "name": "OpenBorg",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Give each AI agent its own Linux desktop you can take over.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Trigger.dev: Agent observability",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "See why your AI agent runs fail, then fix and replay them\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Deckbell",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The issue tracker with chat and coding agents built in\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Offiz",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "A company of AI agents on your computer\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Coredence",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "One memory for all your AI assistants, on your machine\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Veurone Studio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Make training videos as addictive as scrolling\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Fish Audio Transcribe Stream 2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Speech-to-text for voice agents, with early turn detection\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Skyflo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Your AI chief of staff does the prep for your next call\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wakerig",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Always-on machine for Claude Code and Codex\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Supermux Applets",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Ask your agent for a little app. It's on all your devices.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Suncly for Agent Tool Assurance",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Verify how your MCP tools actually behave\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Jolt",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "A Mac terminal with on-device AI that watches your agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Exaflop by Luminal",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Launch a swarm of coding agents that check their work.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ProhostAI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Team Chat & Tasks for AI Agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sayo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Real-time AI translator for calls and videos\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gopu",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Tap one key, get a reply drafted from what's on screen\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Chord",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Use Codex, Claude & Antigravity from your phone, in one app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Buffy by Freebuff",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Your 100% free, unlimited personal AI assistant\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Mo for pull requests",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Catch bugs before you merge with automated PR testing\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sonura 1.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Audio and visual studio with a browser-based DAW\n Discussion \n |\n Link"
+  },
+  {
+    "name": "HappyWan",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Alibaba's next-generation video model\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Agent+ by Tarrasmart",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Every missed chat in one inbox, plus tools to sell\n Discussion \n |\n Link"
+  },
+  {
+    "name": "EnvKit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Free Local Dev Stack for Windows, macOS & Linux\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AdFusion AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Free AI audit of your ads and analytics\n Discussion \n |\n Link"
+  },
+  {
+    "name": "edie",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "The agentic video editor\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Zo Cloud",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Infrastructure for autonomous software\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Blitztask",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Tell Lena what's on your plate and she plans your day\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Encoded Brands",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "A single file that keeps any AI and agent on-brand.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Caidera",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "AI platform for compliant marketing content\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Veridue",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-08T12:06:02.427Z",
+    "description": "Veridue | AI Product Engineer, M&A | London (hybrid) | Climate Tech I’m Xander, CTO at Veridue. We build AI for renewable energy M&A and due diligence. We raised a $4M pre-seed led by Episode 1 Ventur"
   }
 ]

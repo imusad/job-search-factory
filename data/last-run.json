@@ -1,13 +1,21 @@
 {
-  "runAt": "2026-12-08T03:04:17.240Z",
+  "runAt": "2026-12-08T12:05:57.287Z",
   "failures": [
+    {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workable:Hugging Face",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    {
+      "source": "workable:Jasper",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
     },
     {
       "source": "adzuna",
@@ -15,99 +23,98 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 231,
+    "greenhouse": 227,
     "ashby": 66,
-    "workable": 0,
-    "smartrecruiters": 3,
     "lever": 108,
-    "rippling": 14,
-    "workday": 18,
+    "smartrecruiters": 3,
+    "rippling": 15,
+    "workday": 5,
     "remotive": 0,
-    "workingnomads": 0,
-    "himalayas": 4,
+    "himalayas": 5,
+    "weworkremotely": 89,
+    "jobicy": 10,
     "jobspresso": 0,
-    "jobicy": 4,
-    "arbeitnow": 31,
-    "remoteok": 3,
+    "arbeitnow": 23,
+    "workingnomads": 0,
+    "mindtheproduct": 3,
+    "remoteok": 6,
     "ycjobs": 23,
-    "weworkremotely": 90,
-    "mindtheproduct": 1,
+    "lennysjobs": 0,
     "aijobs": 0,
-    "welcometothejungle": 0,
     "foundit": 0,
     "wellfound": 24,
-    "shine": 6,
+    "welcometothejungle": 0,
+    "shine": 7,
     "builtin": 2,
     "iimjobs": 0,
     "hirist": 0,
     "instahyre": 11,
-    "lennysjobs": 0,
-    "jsearch": 24
+    "jsearch": 18
   },
-  "sponsorRows": 142596,
+  "sponsorRows": 142624,
   "atsDetection": {
-    "companies": 91,
+    "companies": 107,
     "detected": 91,
-    "ms": 0
+    "ms": 6702
   },
-  "totalFetched": 663,
-  "corpus": 13844,
-  "sourcesOk": 28,
+  "totalFetched": 645,
+  "corpus": 13819,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 316,
-  "dedupRemoved": 79,
-  "newListings": 9,
-  "aboveThreshold": 4,
+  "matched": 304,
+  "dedupRemoved": 73,
+  "newListings": 17,
+  "aboveThreshold": 12,
   "top": [
     {
-      "id": "d1e9372d56d9",
-      "title": "Lead Product Manager",
-      "employer": "Trading 212",
-      "total_score": 0.39
+      "id": "3497127170dd",
+      "title": "Senior Product Manager - International",
+      "employer": "Coinbase",
+      "total_score": 0.47
     },
     {
-      "id": "812b81087e69",
-      "title": "Senior Product Manager B2B platform",
-      "employer": "ScholarshipOwl",
-      "total_score": 0.29
+      "id": "eedb3845649f",
+      "title": "Principal Product Manager - Geospatial Data Processing",
+      "employer": "NVIDIA",
+      "total_score": 0.42
     },
     {
-      "id": "748f69f06c07",
-      "title": "Director of Product Development",
-      "employer": "Ansira",
-      "total_score": 0.29
+      "id": "e7448f1d3f37",
+      "title": "(USA) Director, Product Management",
+      "employer": "Walmart - Internal",
+      "total_score": 0.31
     },
     {
-      "id": "1de09f15084c",
-      "title": "Senior Product Manager",
-      "employer": "Fluxon",
-      "total_score": 0.29
+      "id": "561bc84baf17",
+      "title": "Senior Product Manager, Platform Experience",
+      "employer": "Ondo Finance",
+      "total_score": 0.31
     },
     {
-      "id": "78ef62904820",
-      "title": "AI Product Manager",
-      "employer": "Hubble Money",
-      "total_score": 0.24
+      "id": "aca9fb869d43",
+      "title": "Director of Product Management, Safety",
+      "employer": "Pinterest",
+      "total_score": 0.31
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 9,
-    "updated": 228
+    "appended": 17,
+    "updated": 214
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 6,
-  "backlog": 230,
+  "pendingApprovals": 18,
+  "backlog": 272,
   "assetsToReview": 0,
-  "pendingActions": 6,
+  "pendingActions": 18,
   "stageMs": {
-    "visa": 2679,
-    "company_discovery": 97,
-    "ats_fetch": 21820,
-    "boards": 14495,
-    "signals": 1175,
-    "google": 4113
+    "visa": 3800,
+    "company_discovery": 1430,
+    "ats_fetch": 68478,
+    "boards": 8574,
+    "signals": 1263,
+    "google": 4116
   },
-  "durationMs": 44385,
-  "requests": 217
+  "durationMs": 87666,
+  "requests": 596
 }
