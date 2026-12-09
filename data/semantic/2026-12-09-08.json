@@ -1,0 +1,1340 @@
+{
+ "generated_at": "2026-12-09T08:12:23.621952+00:00",
+ "scores": [
+  {
+   "id": "bf916441bfae",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Consumer media format PM; transferable roadmap leadership but no consumer-scale or media evidence."
+  },
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Consumer audiobooks PM; generic product delivery overlap only, no consumer or media experience recorded."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Security PM; technical-decision and AI product ownership transfer, but no security-domain evidence."
+  },
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1220,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Fintech international expansion; stakeholder and global release experience, no fintech or localisation evidence."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Payments authorization optimisation; no payments or ML-optimisation evidence beyond general PM craft."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1220,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    },
+    {
+     "line": 1386,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Support experience product; stakeholder and AI-tool workflow overlap, no support-product evidence."
+  },
+  {
+   "id": "2251461e7ec0",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 485,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Title implies AI semantics and governance; listing text empty, so score rests on GenAI governance evidence only."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Payments product lead; listing has no description and no payments evidence exists."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1534,
+     "quote": "Demand-optimisation tool, revenue and service levels",
+     "ach": "ACH-040"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1534,
+     "quote": "Demand-optimisation tool, revenue and service levels",
+     "ach": "ACH-040"
+    }
+   ],
+   "rationale": "Reporting and analytics lead; limited analytics evidence from demand-optimisation work, listing text empty."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Developer-platform billing PM; technical integration experience transfers, no devtools or billing evidence."
+  },
+  {
+   "id": "2f488247cf1b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Playback principal PM; no media-playback or consumer-scale evidence."
+  },
+  {
+   "id": "f0c42c700c60",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "TV and desktop consumer PM; leadership and roadmap transfer only."
+  },
+  {
+   "id": "a4937f6c14f8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Core playback PM; no consumer media or playback evidence."
+  },
+  {
+   "id": "9ac83e3550f3",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Freemium conversion PM; licence revenue ownership is adjacent, but no consumer funnel evidence."
+  },
+  {
+   "id": "1086585e2da0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Subscriptions PM; product-suite and licence revenue work is adjacent, no consumer subscription evidence."
+  },
+  {
+   "id": "d910322c4a87",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Director core AI platform; strong AI product and enterprise suite evidence, but no director-scale org leadership."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Partnerships director; integration and suite experience transfer, but no ISV partnership programme evidence."
+  },
+  {
+   "id": "7afacf7d6bc7",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1386,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 485,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI growth-marketing PM; strong AI product and marketing-tech evidence, no growth experimentation recorded."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM; technical decisions transfer, no infrastructure or hosting evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Embedded agentic-AI PM in regulated knowledge work; strong GenAI and compliance evidence, no embedded-surface work."
+  },
+  {
+   "id": "bd92b098f728",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "API product lead for legal AI; AI and payload-analysis evidence, but no public API product ownership."
+  },
+  {
+   "id": "7ce9b2339442",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Product lead at life-sciences data company; AI and pharma domain evidence, no patient-data platform experience."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Global tax platform director; listing text empty, no tax-platform or director-level evidence."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Generic lead PM at HR platform; listing text empty, only general product craft transfers."
+  },
+  {
+   "id": "737262eb91c5",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Benefits marketplace lead; listing empty, no marketplace or benefits evidence."
+  },
+  {
+   "id": "babd70903104",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Benefits marketplace and PEO lead; listing empty, no benefits or PEO evidence."
+  },
+  {
+   "id": "c43d443ffbb2",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Finance accounting product lead; listing empty, no accounting-software evidence."
+  },
+  {
+   "id": "9af3a281077a",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1386,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Finance experience lead; listing empty, only general product work transfers."
+  },
+  {
+   "id": "a2e91dca5c5e",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 554,
+     "quote": "Seven-stage GenAI email-generation experience",
+     "ach": "ACH-014"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "UI platform lead; GenAI UX work is adjacent, but listing is empty and no design-system evidence."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Threat intelligence PM; AI product and technical depth transfer, no security evidence."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Serverless developer platform PM; technical integration transfers, no developer-platform evidence."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 671,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 671,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "New database product PM; vector database and RAG scoping is adjacent, no database product ownership."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 789,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Observability PM; LLM evaluation and observability work is adjacent, but not infrastructure observability."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Dashboards and configuration PM for trust; guardrail and UX evidence partial, no security configuration work."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Enterprise SaaS web-marketing PM; marketing authoring apps and roadmap evidence, no web analytics or experimentation."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 485,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Group PM for AI foundations; strong AI and evaluation evidence and team lead, but no fintech or platform scale."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1220,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Compliance automation GPM; regulated-content guardrails and AI transfer, no financial compliance evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Customer engagement GPM; team leadership and engagement-content AI evidence, no fintech."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Money movement GPM; no payments or fintech evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Payments network PM; no payments evidence, only technical-decision overlap."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Fintech risk PM; guardrail work is loosely adjacent, no risk or fraud evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "rationale": "Consumer trading PM; no trading or consumer fintech evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1488,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Workforce management PM; enterprise product evidence only, no workforce-domain work."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Workspace and multi-user PM; suite and technical evidence, no multi-tenant account work."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Principal PM in communications platform; AI and API evidence transfers, no CPaaS or developer-facing product."
+  },
+  {
+   "id": "76a8b5382453",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1328,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Director of platform PM; team lead of three is thin for director scope, no devtools evidence."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1386,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Senior PM at enterprise SaaS; suite ownership and roadmap evidence, no customer-support domain."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 485,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Agentic decisioning platform PM; strong agentic AI and evaluation evidence, no financial-institution domain experience."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1386,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1610,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Consumer lending core experience PM; no lending or consumer-finance evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1860,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1860,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1845,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Veeva senior PM; direct Veeva Vault and CRM integration experience in pharma, but no Veeva employer product ownership."
+  }
+ ]
+}
