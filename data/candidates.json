@@ -10118,5 +10118,412 @@
     ],
     "nominated_at": "2026-12-08T12:06:02.427Z",
     "description": "Veridue | AI Product Engineer, M&A | London (hybrid) | Climate Tech I’m Xander, CTO at Veridue. We build AI for renewable energy M&A and due diligence. We raised a $4M pre-seed led by Episode 1 Ventur"
+  },
+  {
+    "name": "Mina 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "AI sales teammate that works the whole call with your reps\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Mistral Crashtral",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Mistral's physics model for frontal crash simulation\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Canva Cora",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Canva's AI agent that builds whole projects, fully editable\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ForeverLink",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "The MCP for your World of Warcraft character\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Nano Banana 3",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Google's image model with 8K output, transparency and layers\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Career Visibility Report by Trove",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "See what AI tells people about you for free\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Doan",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Design screens with your coding agent before it writes code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AirAss",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "An AI in your AirPods that whispers the answer mid-call\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Typist",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Voice keyboard that types Hinglish the way you text\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Fencer Intel",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Find exploited vulnerabilities in your dependencies, free\n Discussion \n |\n Link"
+  },
+  {
+    "name": "agent-bridge",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Let your AI coding agent use all your computers\n Discussion \n |\n Link"
+  },
+  {
+    "name": "StatsRaven",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Self-hosted analytics you can talk to\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Amnify",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "AI agents that find security issues and fix them via PRs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Nekomi",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Mixed-language AI subtitles on web, Premiere & Resolve\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Haiva Companion",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Your private AI companion, even offline\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Slatebox",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Free, open-source Miro alternative for teams and agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "CloudSwap",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Run every agent job on the cheapest cloud that fits\n Discussion \n |\n Link"
+  },
+  {
+    "name": "kitvas",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Prototype screens from your own design system in Claude Code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MailManager",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "AI files old and new mail in Gmail or Outlook\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Switch for Claude",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Every Claude account open at once, with live usage limits\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Switch AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Your AI agents are now teammates in Slack or Teams\n Discussion \n |\n Link"
+  },
+  {
+    "name": "FluidCut",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Edit video from inside Claude with plain words\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Viktor Jobs",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Delegate outcomes, not tasks\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Invenio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Offline AI search for videos, photos & faces on Mac\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Context Link",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Keep company context across multiple tools in sync\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GrowDesk",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "See what ChatGPT says about your business, then fix it\n Discussion \n |\n Link"
+  },
+  {
+    "name": "hivemon",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "An agentic process monitor for your terminal\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Motionmallow",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "The video editor that does the editing for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Whalesync Workflows",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Your AI agent builds automations. Whalesync runs them.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lenz",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "The second pair of eyes for your ChatGPT & Claude work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Citable",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Your performance marketer to win buyers who decide in AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Vevos",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Give your AI agents a playbook, and proof they followed it\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Vasona &#x2F; HiringCafe",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Vasona &#x2F; HiringCafe | San Francisco Bay Area, CA | Full-Stack Engineer | In-person | Full-time | $150K - $300K Vasona.co is a Stanford AI Lab spinout. Our mission is to help every person on earth"
+  },
+  {
+    "name": "TalentGro Global",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "TalentGro Global | Senior Full Stack Developer (AI-first) | Zirakpur, India | Hybrid | Full-time | https:&#x2F;&#x2F;talentg.io HOW TO APPLY: Email your resume + proposal to contact@talentgroglobal.co"
+  },
+  {
+    "name": "Acquill",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New Zealand) | Full-time | https:&#x2F;&#x2F;acquill.com&#x2F;careers Acquill is an "
+  },
+  {
+    "name": "Serendy",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "Serendy | Two roles: Senior Mobile Engineer (React Native&#x2F;Expo) + Senior Backend Engineer (Supabase&#x2F;Postgres, partner product feeds) | REMOTE | Part-time freelance from Jan 2027, more perman"
+  },
+  {
+    "name": "SAIL",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-09T13:13:57.438Z",
+    "description": "SAIL (Simple AI Longevity, Inc.) | Independent Software Sales Reps | REMOTE (US) | Commission only (1099) | https:&#x2F;&#x2F;sailsolutions.io This is a commission-only SALES role (you sell our softwa"
   }
 ]

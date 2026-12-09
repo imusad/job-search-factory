@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-09T00:12:33.862Z",
+  "runAt": "2026-12-09T13:13:54.834Z",
   "failures": [
     {
       "source": "workday:NVIDIA",
@@ -14,10 +14,6 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
@@ -26,95 +22,96 @@
     "greenhouse": 233,
     "ashby": 66,
     "workable": 0,
+    "lever": 97,
     "smartrecruiters": 3,
-    "lever": 106,
     "rippling": 16,
     "workday": 2,
     "remotive": 0,
     "workingnomads": 0,
-    "weworkremotely": 93,
-    "jobicy": 9,
-    "remoteok": 6,
-    "jobspresso": 0,
     "himalayas": 0,
-    "arbeitnow": 33,
-    "mindtheproduct": 1,
+    "jobicy": 10,
+    "remoteok": 5,
+    "arbeitnow": 27,
+    "jobspresso": 1,
+    "mindtheproduct": 2,
     "ycjobs": 24,
+    "weworkremotely": 89,
     "welcometothejungle": 0,
     "aijobs": 0,
     "shine": 7,
+    "foundit": 0,
     "wellfound": 29,
     "builtin": 2,
     "iimjobs": 0,
     "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 14,
+    "instahyre": 16,
     "jsearch": 19
   },
-  "sponsorRows": 142624,
+  "sponsorRows": 142654,
   "atsDetection": {
-    "companies": 91,
+    "companies": 98,
     "detected": 91,
-    "ms": 1
+    "ms": 2692
   },
-  "totalFetched": 663,
-  "corpus": 13625,
-  "sourcesOk": 27,
+  "totalFetched": 648,
+  "corpus": 13575,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 312,
-  "dedupRemoved": 78,
-  "newListings": 15,
-  "aboveThreshold": 4,
+  "matched": 297,
+  "dedupRemoved": 76,
+  "newListings": 13,
+  "aboveThreshold": 2,
   "top": [
     {
-      "id": "737262eb91c5",
-      "title": "Product Lead, Benefits Marketplace",
+      "id": "8939d0d7f813",
+      "title": "Product Lead, PEO Growth",
       "employer": "Rippling",
-      "total_score": 0.364
+      "total_score": 0.3457
     },
     {
-      "id": "50056f296a02",
-      "title": "Senior Product Manager, Wallets",
-      "employer": "Cloudflare",
+      "id": "1da6e91be708",
+      "title": "Group Product Manager, Shared Security Platform Capabilities",
+      "employer": "Datadog",
       "total_score": 0.3
     },
     {
-      "id": "0a11cbba3f89",
-      "title": "Senior Product Manager, Data Product & Integrations",
-      "employer": "TRM Labs",
-      "total_score": 0.28
+      "id": "82ddb2430fb4",
+      "title": "Senior Product Manager II, Platform",
+      "employer": "Redox",
+      "total_score": 0.2467
     },
     {
-      "id": "4f103688013d",
-      "title": "Senior Product Manager Growth (f/m/d)",
-      "employer": "Trusted Shops SE (DE)",
-      "total_score": 0.28
+      "id": "5456cbfe6c17",
+      "title": "Senior Product Manager",
+      "employer": "Digii",
+      "total_score": 0.2467
     },
     {
-      "id": "8d19d996f6fe",
-      "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
-      "employer": "Pliant",
-      "total_score": 0.23
+      "id": "d0e64df70cd2",
+      "title": "AI Product Manager",
+      "employer": "Binocs.co",
+      "total_score": 0.2467
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 15,
-    "updated": 219
+    "appended": 13,
+    "updated": 208
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 20,
-  "backlog": 227,
+  "pendingApprovals": 22,
+  "backlog": 243,
   "assetsToReview": 0,
-  "pendingActions": 20,
+  "pendingActions": 22,
   "stageMs": {
-    "visa": 1402,
-    "company_discovery": 100,
-    "ats_fetch": 6846,
-    "boards": 24608,
-    "signals": 2582,
-    "google": 3558
+    "visa": 1479,
+    "company_discovery": 1175,
+    "ats_fetch": 14994,
+    "boards": 15330,
+    "signals": 2409,
+    "google": 4422
   },
-  "durationMs": 39102,
-  "requests": 178
+  "durationMs": 39814,
+  "requests": 507
 }
