@@ -1,0 +1,2145 @@
+{
+ "generated_at": "2026-12-10T08:12:16Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "International crypto expansion PM; no fintech or market-expansion evidence recorded."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Developer-tools PM role; no developer-platform evidence beyond generic product and compliance work."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Security product PM; no security product evidence beyond guardrail and red-team testing."
+  },
+  {
+   "id": "d910322c4a87",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Director agentic platform role matches GenAI work but exceeds Iman's team-of-three leadership scope."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "GenAI/LLM life-sciences PM role closely matches Iman's production LLM products in regulated pharma."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Campaign management in life sciences fits Iman's pharma email and banner suite; no LLM emphasis."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Digital asset management for life sciences adjacent to Iman's approved-content asset generation; limited DAM evidence."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Entity resolution data product; some LLM overlap but little data-matching evidence."
+  },
+  {
+   "id": "e339289db6dc",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "AI content authoring for life sciences mirrors Iman's GenAI pharma content products and compliance workflows."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "LIMS is lab informatics with no recorded evidence; only generic enterprise SaaS PM transfer."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "LLM-era CRM role; Iman has pharma and GenAI evidence but no patient-engagement product experience."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Regulated promotional content with AI aligns with approved-content GenAI pipelines Iman owns."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Vault CRM role partially matches suite leadership and pharma domain; no direct CRM product ownership."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Service-center CRM scope only partially overlaps; pharma domain and enterprise SaaS experience transfer."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences CRM suite strategy fits suite leadership; CRM depth limited to using Veeva CRM."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Platform access control is security infrastructure; only generic PM and Vault adjacency evidenced."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Quality management software; regulated domain adjacency but no QMS evidence."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Clinical operations software; regulated life sciences adjacency but no clinical product evidence."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Lab software role; little recorded evidence of laboratory or scientific product work."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Payments authorization optimization; no payments or data-science product evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI-assisted support experience; GenAI transfer but no payments or support product evidence."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Partner director role in AI platform ecosystem; GenAI knowledge but no partnerships evidence."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM with agent features; no infrastructure evidence, AI work partially transfers."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Web experience PM at enterprise SaaS; little recorded web growth evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI foundations PM matches LLM, RAG and evaluation work; fintech domain not evidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered abou",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Compliance automation with AI; regulated pharma review workflows transfer, crypto compliance does not."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Customer engagement with LLM and agents fits GenAI products; crypto consumer domain unevidenced."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Group PM for money movement; no payments evidence and no group-PM scale."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Payments and trust network PM; no payments evidence, generic product ownership transfers."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Risk product at crypto exchange; no fintech risk evidence, generic PM skills transfer."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Consumer trading product; no trading or consumer fintech evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Workforce management with generative AI; GenAI evidence transfers, domain differs."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Enterprise workspace and security product; only generic enterprise SaaS PM evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Principal PM at communications platform; generic product leadership only, no API platform evidence."
+  },
+  {
+   "id": "76a8b5382453",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Director of platforms for SaaS developer tools; leadership scope and developer-platform domain unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Generic enterprise SaaS PM role; suite ownership and B2B apps match, little AI specificity."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Medical grants workflow in life sciences; adjacent domain but no direct evidence of grants products."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the ful",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Medical inquiry application for life sciences; transferable enterprise SaaS and pharma stakeholder experience only."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "SAP ERP integrations; Iman shows integration trade-offs but no ERP experience."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Agentic AI platform for enterprise decisioning matches multi-agent work; fintech risk domain not evidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and direc",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, a",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product tha",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI-centered fintech core experience; GenAI evidence transfers but lending domain is absent."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "737262eb91c5",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "c43d443ffbb2",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "9af3a281077a",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "8939d0d7f813",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "a2e91dca5c5e",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "JD excerpt contains no role content, so no requirement can be matched; scored minimally per R12."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1177,
+     "quote": "Operated as product decision point across VP",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decision",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 B",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner auth",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suit",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Threat intelligence PM; no security domain evidence beyond AI safety testing."
+  }
+ ]
+}
