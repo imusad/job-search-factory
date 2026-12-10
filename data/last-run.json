@@ -1,21 +1,13 @@
 {
-  "runAt": "2026-12-10T04:21:22.508Z",
+  "runAt": "2026-12-10T15:42:46.368Z",
   "failures": [
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "source": "adzuna",
@@ -29,92 +21,93 @@
     "workable": 0,
     "smartrecruiters": 3,
     "rippling": 16,
-    "workday": 2,
+    "workday": 41,
     "remotive": 0,
-    "himalayas": 1,
-    "weworkremotely": 92,
-    "arbeitnow": 20,
-    "jobspresso": 0,
+    "himalayas": 2,
+    "weworkremotely": 90,
+    "jobicy": 6,
+    "jobspresso": 1,
+    "arbeitnow": 16,
     "workingnomads": 0,
-    "mindtheproduct": 7,
-    "jobicy": 9,
-    "ycjobs": 24,
+    "mindtheproduct": 6,
     "remoteok": 4,
-    "aijobs": 0,
-    "welcometothejungle": 0,
-    "wellfound": 29,
-    "builtin": 2,
-    "iimjobs": 0,
-    "shine": 7,
-    "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 12,
-    "jsearch": 2
+    "ycjobs": 24,
+    "welcometothejungle": 0,
+    "aijobs": 0,
+    "wellfound": 29,
+    "shine": 7,
+    "builtin": 2,
+    "foundit": 0,
+    "iimjobs": 0,
+    "hirist": 0,
+    "instahyre": 6,
+    "jsearch": 10
   },
-  "sponsorRows": 142654,
+  "sponsorRows": 142643,
   "atsDetection": {
-    "companies": 91,
-    "detected": 91,
-    "ms": 1
+    "companies": 96,
+    "detected": 92,
+    "ms": 1523
   },
-  "totalFetched": 623,
-  "corpus": 13514,
-  "sourcesOk": 27,
+  "totalFetched": 656,
+  "corpus": 13782,
+  "sourcesOk": 28,
   "invalid": 0,
-  "matched": 283,
-  "dedupRemoved": 76,
+  "matched": 304,
+  "dedupRemoved": 78,
   "newListings": 8,
-  "aboveThreshold": 4,
+  "aboveThreshold": 6,
   "top": [
     {
-      "id": "90f331b3bad2",
-      "title": "Senior Product Manager, Movement & Physical Health",
-      "employer": "Oura Health Ltd",
-      "total_score": 0.33
+      "id": "791691cb6548",
+      "title": "Senior Product Manager, Billing Engine & Platforms Monetization",
+      "employer": "GitLab",
+      "total_score": 0.45
     },
     {
-      "id": "87a61ace671f",
-      "title": "Senior Product Manager II, Search Platform",
-      "employer": "BOLD",
-      "total_score": 0.33
+      "id": "4f7d4b27b093",
+      "title": "Head of Product Management - Artist Products",
+      "employer": "Spotify",
+      "total_score": 0.39
     },
     {
-      "id": "279ea89d546a",
-      "title": "Senior Product Manager II (Growth & Traffic)",
-      "employer": "BOLD",
-      "total_score": 0.33
+      "id": "40f6111ba124",
+      "title": "Director of Product and Customer Success",
+      "employer": "Goldschmitt and Associates",
+      "total_score": 0.28
     },
     {
-      "id": "1de1b5afec84",
-      "title": "Director, Product Management - Design Systems",
-      "employer": "Figma",
-      "total_score": 0.29
+      "id": "7d65b2fe6a21",
+      "title": "Senior Product Manager, Laboratory Analytics and Optimization Solutions, Perform",
+      "employer": "Danaher",
+      "total_score": 0.28
     },
     {
-      "id": "2cdb1203b847",
-      "title": "Senior Product Manager",
-      "employer": "Decathlontechnology",
-      "total_score": 0.18
+      "id": "31b45c625b22",
+      "title": "Product Lead Counsel",
+      "employer": "Binance",
+      "total_score": 0.28
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 8,
-    "updated": 199
+    "updated": 218
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 14,
-  "backlog": 294,
+  "pendingApprovals": 17,
+  "backlog": 233,
   "assetsToReview": 0,
-  "pendingActions": 14,
+  "pendingActions": 17,
   "stageMs": {
-    "visa": 766,
-    "company_discovery": 71,
-    "ats_fetch": 7117,
-    "boards": 45325,
-    "signals": 2209,
-    "google": 3224
+    "visa": 1351,
+    "company_discovery": 1760,
+    "ats_fetch": 31025,
+    "boards": 43628,
+    "signals": 1267,
+    "google": 3488
   },
-  "durationMs": 58718,
-  "requests": 180
+  "durationMs": 82524,
+  "requests": 588
 }

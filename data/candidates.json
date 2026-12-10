@@ -10525,5 +10525,195 @@
     ],
     "nominated_at": "2026-12-09T13:13:57.438Z",
     "description": "SAIL (Simple AI Longevity, Inc.) | Independent Software Sales Reps | REMOTE (US) | Commission only (1099) | https:&#x2F;&#x2F;sailsolutions.io This is a commission-only SALES role (you sell our softwa"
+  },
+  {
+    "name": "Parallel",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "website": "https://www.beparallel.com/",
+    "description": "AI agents that run hospitals' hardest workflows",
+    "funding_stage": "late",
+    "ats_slug": "parallel"
+  },
+  {
+    "name": "camelRun by camelAI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Spin up reliable AI agents fast. Any model. $0 when idle.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Encore",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Let your agent ship to production in your own cloud\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tavus PAL Portal",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "In-person AI kiosk that talks, listens and takes orders\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AI Race 2026",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Relive AI evolving in 2026 & call the winner for 2027\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Laminary",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Each team's AI sees pending, in progress, and complete code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sky by SKYLARK",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Your AI travel concierge for luxury hotels\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ideogram 4.6 Dev",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Open-weights image editing model you can run on 24 GB\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Smooth AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Real-time AI for global professionals\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MiniMax Code",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Coding harness and desktop agent built for token efficiency\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Bond",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "The AI manager for your work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Crew Chief",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Claude Code as a manager that picks the best model per task\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini Minis",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "An agent model built for privacy and teamwork\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Dotmail by OpenAI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Give your ChatGPT agent its own email address\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ownfeed 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "One feed of Reddit & X posts that need your product\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cora by Canva",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Canva's AI agent that builds whole projects, fully editable\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Pango.ai",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-10T15:42:49.408Z",
+    "description": "Pango.ai (YC S26) | Founding Engineer (Full-stack) | Stockholm, Sweden | Hybrid | Full-time | Visa sponsorship possible AI agents are about to rewrite how companies run. We're doing it for e-commerce,"
   }
 ]
