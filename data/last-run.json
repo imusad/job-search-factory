@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-09T13:13:54.834Z",
+  "runAt": "2026-12-10T04:21:22.508Z",
   "failures": [
     {
       "source": "workday:NVIDIA",
@@ -14,104 +14,107 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
+    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 233,
-    "ashby": 66,
-    "workable": 0,
+    "greenhouse": 234,
+    "ashby": 62,
     "lever": 97,
+    "workable": 0,
     "smartrecruiters": 3,
     "rippling": 16,
     "workday": 2,
     "remotive": 0,
+    "himalayas": 1,
+    "weworkremotely": 92,
+    "arbeitnow": 20,
+    "jobspresso": 0,
     "workingnomads": 0,
-    "himalayas": 0,
-    "jobicy": 10,
-    "remoteok": 5,
-    "arbeitnow": 27,
-    "jobspresso": 1,
-    "mindtheproduct": 2,
+    "mindtheproduct": 7,
+    "jobicy": 9,
     "ycjobs": 24,
-    "weworkremotely": 89,
-    "welcometothejungle": 0,
+    "remoteok": 4,
     "aijobs": 0,
-    "shine": 7,
-    "foundit": 0,
+    "welcometothejungle": 0,
     "wellfound": 29,
     "builtin": 2,
     "iimjobs": 0,
+    "shine": 7,
     "hirist": 0,
     "lennysjobs": 0,
-    "instahyre": 16,
-    "jsearch": 19
+    "instahyre": 12,
+    "jsearch": 2
   },
   "sponsorRows": 142654,
   "atsDetection": {
-    "companies": 98,
+    "companies": 91,
     "detected": 91,
-    "ms": 2692
+    "ms": 1
   },
-  "totalFetched": 648,
-  "corpus": 13575,
-  "sourcesOk": 28,
+  "totalFetched": 623,
+  "corpus": 13514,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 297,
+  "matched": 283,
   "dedupRemoved": 76,
-  "newListings": 13,
-  "aboveThreshold": 2,
+  "newListings": 8,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "8939d0d7f813",
-      "title": "Product Lead, PEO Growth",
-      "employer": "Rippling",
-      "total_score": 0.3457
+      "id": "90f331b3bad2",
+      "title": "Senior Product Manager, Movement & Physical Health",
+      "employer": "Oura Health Ltd",
+      "total_score": 0.33
     },
     {
-      "id": "1da6e91be708",
-      "title": "Group Product Manager, Shared Security Platform Capabilities",
-      "employer": "Datadog",
-      "total_score": 0.3
+      "id": "87a61ace671f",
+      "title": "Senior Product Manager II, Search Platform",
+      "employer": "BOLD",
+      "total_score": 0.33
     },
     {
-      "id": "82ddb2430fb4",
-      "title": "Senior Product Manager II, Platform",
-      "employer": "Redox",
-      "total_score": 0.2467
+      "id": "279ea89d546a",
+      "title": "Senior Product Manager II (Growth & Traffic)",
+      "employer": "BOLD",
+      "total_score": 0.33
     },
     {
-      "id": "5456cbfe6c17",
+      "id": "1de1b5afec84",
+      "title": "Director, Product Management - Design Systems",
+      "employer": "Figma",
+      "total_score": 0.29
+    },
+    {
+      "id": "2cdb1203b847",
       "title": "Senior Product Manager",
-      "employer": "Digii",
-      "total_score": 0.2467
-    },
-    {
-      "id": "d0e64df70cd2",
-      "title": "AI Product Manager",
-      "employer": "Binocs.co",
-      "total_score": 0.2467
+      "employer": "Decathlontechnology",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 13,
-    "updated": 208
+    "appended": 8,
+    "updated": 199
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 22,
-  "backlog": 243,
+  "pendingApprovals": 14,
+  "backlog": 294,
   "assetsToReview": 0,
-  "pendingActions": 22,
+  "pendingActions": 14,
   "stageMs": {
-    "visa": 1479,
-    "company_discovery": 1175,
-    "ats_fetch": 14994,
-    "boards": 15330,
-    "signals": 2409,
-    "google": 4422
+    "visa": 766,
+    "company_discovery": 71,
+    "ats_fetch": 7117,
+    "boards": 45325,
+    "signals": 2209,
+    "google": 3224
   },
-  "durationMs": 39814,
-  "requests": 507
+  "durationMs": 58718,
+  "requests": 180
 }
