@@ -1,17 +1,13 @@
 {
-  "runAt": "2026-12-11T06:42:13.830Z",
+  "runAt": "2026-12-11T16:51:47.348Z",
   "failures": [
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "instahyre",
+      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
     {
       "source": "adzuna",
@@ -19,99 +15,80 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 226,
-    "ashby": 61,
+    "greenhouse": 228,
+    "ashby": 62,
+    "lever": 94,
     "workable": 0,
     "smartrecruiters": 3,
-    "lever": 94,
     "rippling": 17,
-    "workday": 1,
+    "workday": 44,
     "remotive": 0,
     "workingnomads": 0,
-    "weworkremotely": 91,
+    "remoteok": 4,
     "jobicy": 5,
-    "remoteok": 5,
-    "jobspresso": 2,
-    "himalayas": 1,
-    "arbeitnow": 30,
-    "mindtheproduct": 4,
-    "welcometothejungle": 0,
+    "himalayas": 0,
+    "weworkremotely": 90,
+    "jobspresso": 0,
+    "arbeitnow": 14,
+    "mindtheproduct": 6,
+    "lennysjobs": 0,
     "aijobs": 0,
     "ycjobs": 24,
-    "foundit": 0,
     "wellfound": 23,
-    "shine": 7,
+    "welcometothejungle": 0,
     "builtin": 2,
+    "shine": 7,
+    "foundit": 0,
     "iimjobs": 0,
     "hirist": 0,
-    "lennysjobs": 0,
-    "instahyre": 4,
-    "jsearch": 27
+    "jsearch": 16
   },
-  "sponsorRows": 142643,
+  "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 92,
+    "companies": 97,
     "detected": 92,
-    "ms": 0
+    "ms": 1290
   },
-  "totalFetched": 627,
-  "corpus": 13643,
-  "sourcesOk": 28,
+  "totalFetched": 639,
+  "corpus": 13788,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 284,
-  "dedupRemoved": 70,
-  "newListings": 16,
-  "aboveThreshold": 7,
+  "matched": 290,
+  "dedupRemoved": 68,
+  "newListings": 2,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "46a1e9f64294",
-      "title": "Product Lead, AI Growth & Monetization",
-      "employer": "Rippling",
-      "total_score": 0.339
+      "id": "99e9490fc1c3",
+      "title": "Principal Product Manager, Tigris Agent Cloud",
+      "employer": "Dropbox",
+      "total_score": 0.4
     },
     {
-      "id": "dda3d38f7f88",
-      "title": "Senior Product Manager - Admin & MSP",
-      "employer": "Bitwarden",
-      "total_score": 0.31
-    },
-    {
-      "id": "3cf33f187db6",
-      "title": "Senior Product Manager",
-      "employer": "Tremendous",
-      "total_score": 0.31
-    },
-    {
-      "id": "ff8acf286069",
-      "title": "Director of Product",
-      "employer": "Orcrist Technologies",
-      "total_score": 0.31
-    },
-    {
-      "id": "256f959faa50",
-      "title": "Senior Product Manager &#8211; Social Trading",
-      "employer": "Trust Wallet",
-      "total_score": 0.31
+      "id": "74c2227d01a3",
+      "title": "Senior Product Manager, Measurement & Optimization",
+      "employer": "IQVIA",
+      "total_score": 0.2066
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 16,
-    "updated": 198
+    "appended": 2,
+    "updated": 220
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 17,
-  "backlog": 282,
+  "pendingApprovals": 13,
+  "backlog": 191,
   "assetsToReview": 0,
-  "pendingActions": 17,
+  "pendingActions": 13,
   "stageMs": {
-    "visa": 1863,
-    "company_discovery": 104,
-    "ats_fetch": 7017,
-    "boards": 10118,
-    "signals": 714,
-    "google": 2858
+    "visa": 1197,
+    "company_discovery": 1694,
+    "ats_fetch": 20549,
+    "boards": 24200,
+    "signals": 3273,
+    "google": 4560
   },
-  "durationMs": 22683,
-  "requests": 179
+  "durationMs": 55480,
+  "requests": 579
 }

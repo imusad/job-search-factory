@@ -10715,5 +10715,173 @@
     ],
     "nominated_at": "2026-12-10T15:42:49.408Z",
     "description": "Pango.ai (YC S26) | Founding Engineer (Full-stack) | Stockholm, Sweden | Hybrid | Full-time | Visa sponsorship possible AI agents are about to rewrite how companies run. We're doing it for e-commerce,"
+  },
+  {
+    "name": "Topkey",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.121Z",
+    "website": "https://www.topkey.io/",
+    "description": "",
+    "funding_stage": "series_a",
+    "ats_slug": "topkey"
+  },
+  {
+    "name": "frugl",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Fine-tune a 1B LLM on your machine. No cloud GPU.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Duet",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Your AI coworker that spots what needs attention\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Koyal TTS by Plivo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "TTS for voice agents native in 14+ languages all \n Discussion \n |\n Link"
+  },
+  {
+    "name": "Nico",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "AI desktop buddy. Share your screen, talk about anything.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Explore",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Find, remix, and share what people make with Claude\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Behavly",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Agentic Analytics and Lifecycle Email for SaaS\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Brandfetch for ChatGPT",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Clarify Signals",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Buying signals, right in your CRM.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lumo Code",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Private AI coding for your terminal\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tacit Headphones",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Headphones that turn silently mouthed words into AI prompts\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Solar Mini 4.5 by Upstage",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "A compact AI model for coding and document agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Exa 3.1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.122Z",
+    "description": "Faster search for AI agents, with a bigger structured index\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Kaida",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.123Z",
+    "description": "Kaida | Remote | https:&#x2F;&#x2F;kaida.dev&#x2F; Hi! I am Max. I do des & dev 13+ years. We are building AI frontend framework & platform for creating digital products. Looking for sales manager: ht"
+  },
+  {
+    "name": "Multifactor",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-11T16:51:50.123Z",
+    "description": "Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer | $160k–$230k + 0.25%–0.5% Multifactor is the best way to securel"
   }
 ]
