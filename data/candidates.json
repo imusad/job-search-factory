@@ -10883,5 +10883,146 @@
     ],
     "nominated_at": "2026-12-11T16:51:50.123Z",
     "description": "Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer | $160k–$230k + 0.25%–0.5% Multifactor is the best way to securel"
+  },
+  {
+    "name": "Gusto",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "website": "https://gusto.com",
+    "description": "Growing the small business economy with technology and heart",
+    "funding_stage": "late",
+    "ats_slug": "gusto"
+  },
+  {
+    "name": "RMFG",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "website": "https://www.rmfg.com",
+    "description": "Advanced Contract MFG for fast moving hardware companies",
+    "funding_stage": "series_a",
+    "ats_slug": "rmfg"
+  },
+  {
+    "name": "Firecrawl",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "website": "https://www.firecrawl.dev",
+    "description": "The open knowledge economy for AI.",
+    "funding_stage": "late",
+    "ats_slug": "firecrawl"
+  },
+  {
+    "name": "Weaver",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "Your proactive AI agent for email and message\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SoloRiff",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "AI sales agent: finds customers, runs demos, closes deals\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Amazon Trainium3SR",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "AWS's two-chip inference system for faster token output\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Roma",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "The to-do list for your AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tickabee",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "Schedule social media inside ChatGPT and Claude\n Discussion \n |\n Link"
+  },
+  {
+    "name": "POKO",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "Your pet cat with superpowers\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GPT-6.3 Astra",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "OpenAI's new flagship that sees, hears and works for hours\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wenya",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "Find a time that works for everyone, right in the chat\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Stradem",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-12T15:52:39.105Z",
+    "description": "Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https:&#x2F;&#x2F;stradem.com Stradem"
   }
 ]

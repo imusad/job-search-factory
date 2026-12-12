@@ -1,17 +1,21 @@
 {
-  "runAt": "2026-12-12T06:39:12.787Z",
+  "runAt": "2026-12-12T15:52:36.278Z",
   "failures": [
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "ashby:Rollstack",
+      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -35,89 +39,89 @@
     "rippling": 17,
     "workday": 2,
     "remotive": 0,
-    "himalayas": 1,
-    "arbeitnow": 15,
-    "jobicy": 5,
-    "jobspresso": 0,
-    "remoteok": 2,
     "workingnomads": 0,
-    "mindtheproduct": 2,
-    "ycjobs": 24,
     "weworkremotely": 92,
-    "shine": 7,
-    "aijobs": 0,
-    "wellfound": 28,
-    "builtin": 2,
+    "himalayas": 1,
+    "jobspresso": 2,
+    "jobicy": 13,
+    "remoteok": 2,
+    "arbeitnow": 17,
+    "mindtheproduct": 2,
     "welcometothejungle": 0,
+    "ycjobs": 24,
+    "wellfound": 28,
+    "aijobs": 0,
+    "builtin": 2,
+    "shine": 7,
+    "iimjobs": 0,
     "hirist": 0,
     "lennysjobs": 0,
-    "jsearch": 25,
-    "iimjobs": 0
+    "jsearch": 27
   },
   "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 92,
+    "companies": 95,
     "detected": 92,
-    "ms": 1
+    "ms": 695
   },
-  "totalFetched": 610,
-  "corpus": 13448,
+  "totalFetched": 624,
+  "corpus": 13446,
   "sourcesOk": 26,
   "invalid": 0,
-  "matched": 275,
-  "dedupRemoved": 69,
-  "newListings": 11,
-  "aboveThreshold": 3,
+  "matched": 284,
+  "dedupRemoved": 74,
+  "newListings": 7,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "acb902e4f538",
-      "title": "Senior Product Manager, Analytics Engine",
-      "employer": "MongoDB",
-      "total_score": 0.3
+      "id": "192d58c33f51",
+      "title": "Senior Product Manager, App o11y",
+      "employer": "Grafana Labs",
+      "total_score": 0.33
     },
     {
-      "id": "62236656694f",
-      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
-      "employer": "Reddit",
-      "total_score": 0.28
-    },
-    {
-      "id": "fb68a1d4c423",
-      "title": "Senior Product Manager, Hyperforce Platform",
-      "employer": "Salesforce",
-      "total_score": 0.275
-    },
-    {
-      "id": "d99664cab22a",
-      "title": "Senior Product Manager, AI-Enabled Finance Planning",
-      "employer": "Coinbase, Inc.",
-      "total_score": 0.24
-    },
-    {
-      "id": "400ffeccfa19",
-      "title": "Senior Product Manager",
-      "employer": "Wgsn",
+      "id": "db76ce815763",
+      "title": "Senior Product Manager, Foundations",
+      "employer": "Clasp",
       "total_score": 0.23
+    },
+    {
+      "id": "f8ab5863cb4b",
+      "title": "Senior Product Manager (B2B Product)",
+      "employer": "BTSE",
+      "total_score": 0.23
+    },
+    {
+      "id": "41df7f4d12b3",
+      "title": "Senior Product Manager - Platform",
+      "employer": "Tremendous",
+      "total_score": 0.23
+    },
+    {
+      "id": "79446d33513b",
+      "title": "Senior Product Manager",
+      "employer": "1Password",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 195
+    "appended": 7,
+    "updated": 203
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 10,
-  "backlog": 226,
+  "pendingApprovals": 7,
+  "backlog": 191,
   "assetsToReview": 0,
-  "pendingActions": 10,
+  "pendingActions": 7,
   "stageMs": {
-    "visa": 756,
-    "company_discovery": 71,
-    "ats_fetch": 9523,
-    "boards": 14789,
-    "signals": 2175,
-    "google": 3834
+    "visa": 1537,
+    "company_discovery": 1398,
+    "ats_fetch": 9006,
+    "boards": 29924,
+    "signals": 2658,
+    "google": 3856
   },
-  "durationMs": 31153,
-  "requests": 174
+  "durationMs": 48386,
+  "requests": 495
 }
