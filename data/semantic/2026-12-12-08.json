@@ -1,0 +1,1595 @@
+{
+ "generated_at": "2026-12-12T08:12:34Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Strategy and roadmap ownership transfers; no fintech, trading or India-market evidence in the record."
+  },
+  {
+   "id": "d910322c4a87",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Suite leadership and team lead fit; data-platform ownership (warehouse, CRM sync) is not evidenced."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 334,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI-native curiosity and technical depth fit; no network-security product evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "AI agents for MLR review and content generation match Iman's pharma GenAI content products almost exactly."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Campaign marketing-automation roadmap fits suite and email authoring work in pharma CRM and Vault integrations."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Approved-asset DAM adjoins PromoMats-integrated content work; no DAM-specific product ownership recorded."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 349,
+     "quote": "Shaped the direction for multiple knowledge graphs feeding one semantic layer",
+     "ach": "ACH-080"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Precision/recall evaluation and HCP data adjacency; no entity-resolution or MDM ML pipeline ownership."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Enterprise life-sciences software fit; LIMS and manufacturing quality domain not evidenced."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Vault CRM ecosystem and AI agents fit; patient support programmes are not directly evidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.3,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 361,
+     "quote": "Championed the explainability (XAI) practice across the commercial-content space",
+     "ach": "ACH-092"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "PromoMats claims and MLR content workflows align strongly with Iman's compliant GenAI content products."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Vault CRM platform and AI agent roadmap fit; MedTech device workflows not evidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Vault CRM platform and AI agents fit; contact-centre and telephony channels not evidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Suite strategy and AI agent roadmap match suite leadership and agentic work, with Vault CRM familiarity."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Technical Vault integration and security-architecture adjacency; access-control framework ownership not evidenced."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 334,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 312,
+     "quote": "Story decomposition at scale",
+     "ach": "ACH-050"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Hands-on enterprise life-sciences PM adjacency; quality-event management not evidenced."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Suite strategy and Vault knowledge fit; clinical-trial operations domain not evidenced."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Hands-on zero-to-one building and executive collaboration fit; broad pioneering remit has little specific evidence."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Platform vision and data-science partnering transfer; payments intelligence evidence absent."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI product leadership and team lead fit; support-experience domain not evidenced."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Partner-ecosystem and ISV marketplace management not evidenced; only GTM and technical adjacency."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Technical product judgement transfers; cloud hosting and edge infrastructure not evidenced."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Licence revenue and savings metrics adjacent; usage metering and billing pipelines not evidenced."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Hands-on technical PM adjacency; operator tooling for dedicated instances not evidenced."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "AI-product architecture fluency transfers; object-storage and developer-platform ownership not evidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 302,
+     "quote": "Banner feedback triage",
+     "ach": "ACH-019"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Roadmap and web authoring product experience fit; website journeys and growth experimentation not evidenced."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "LLM evaluation, guardrails and model strategy match strongly; internal AI platform and fintech not evidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "AI automation, auditability and team leadership fit; compliance and transaction monitoring not evidenced."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "AI agent flows and PM leadership fit; customer-support operations domain not evidenced."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Governed AI agents and auditability transfer; payments rails and money-movement controls not evidenced."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Product and GTM ownership transfer; Travel Rule and crypto network evidence absent."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Evaluation and accuracy metrics adjacent; fraud and risk product experience not evidenced."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Generic roadmap ownership only; consumer trading and experimentation not evidenced."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI evaluation, auditability and requirements discipline fit; workforce management and partner billing not evidenced."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Security-architecture adjacency; enterprise identity, SSO and SCIM product ownership not evidenced."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Email platform ownership and integrations strongly adjacent; data-plane infrastructure and deliverability not evidenced."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Zero-to-one product building fits; medical-affairs grants management domain not evidenced."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Medical-affairs content responses are adjacent to Iman's pharma GenAI content work; MedInquiry itself not evidenced."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "rationale": "Integration architecture trade-offs fit; SAP ERP and quality-manufacturing integrations not evidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "End-to-end module ownership and release discipline fit; ITSM and CX software domain not evidenced."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 300,
+     "quote": "Production system architecture for the GenAI email platform",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Agentic platform strategy and evaluation align; developer platform and fintech decisioning not evidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI strategy and roadmap fit; consumer lending, ARPU and A/B testing are not evidenced."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "737262eb91c5",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "c43d443ffbb2",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "9af3a281077a",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "8939d0d7f813",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "a2e91dca5c5e",
+   "experience_raw": 1.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Job description text is empty; no evidence-based match possible."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 299,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Agentic GenAI product ownership and evaluation fit; legal-domain and Word add-in surfaces not evidenced."
+  }
+ ]
+}
