@@ -1,13 +1,25 @@
 {
-  "runAt": "2026-12-11T16:51:47.348Z",
+  "runAt": "2026-12-12T06:39:12.787Z",
   "failures": [
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+    },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+    },
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -15,80 +27,97 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 228,
-    "ashby": 62,
+    "greenhouse": 230,
+    "ashby": 61,
     "lever": 94,
     "workable": 0,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 44,
+    "workday": 2,
     "remotive": 0,
-    "workingnomads": 0,
-    "remoteok": 4,
+    "himalayas": 1,
+    "arbeitnow": 15,
     "jobicy": 5,
-    "himalayas": 0,
-    "weworkremotely": 90,
     "jobspresso": 0,
-    "arbeitnow": 14,
-    "mindtheproduct": 6,
-    "lennysjobs": 0,
-    "aijobs": 0,
+    "remoteok": 2,
+    "workingnomads": 0,
+    "mindtheproduct": 2,
     "ycjobs": 24,
-    "wellfound": 23,
-    "welcometothejungle": 0,
-    "builtin": 2,
+    "weworkremotely": 92,
     "shine": 7,
-    "foundit": 0,
-    "iimjobs": 0,
+    "aijobs": 0,
+    "wellfound": 28,
+    "builtin": 2,
+    "welcometothejungle": 0,
     "hirist": 0,
-    "jsearch": 16
+    "lennysjobs": 0,
+    "jsearch": 25,
+    "iimjobs": 0
   },
   "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 97,
+    "companies": 92,
     "detected": 92,
-    "ms": 1290
+    "ms": 1
   },
-  "totalFetched": 639,
-  "corpus": 13788,
-  "sourcesOk": 27,
+  "totalFetched": 610,
+  "corpus": 13448,
+  "sourcesOk": 26,
   "invalid": 0,
-  "matched": 290,
-  "dedupRemoved": 68,
-  "newListings": 2,
-  "aboveThreshold": 1,
+  "matched": 275,
+  "dedupRemoved": 69,
+  "newListings": 11,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "99e9490fc1c3",
-      "title": "Principal Product Manager, Tigris Agent Cloud",
-      "employer": "Dropbox",
-      "total_score": 0.4
+      "id": "acb902e4f538",
+      "title": "Senior Product Manager, Analytics Engine",
+      "employer": "MongoDB",
+      "total_score": 0.3
     },
     {
-      "id": "74c2227d01a3",
-      "title": "Senior Product Manager, Measurement & Optimization",
-      "employer": "IQVIA",
-      "total_score": 0.2066
+      "id": "62236656694f",
+      "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
+      "employer": "Reddit",
+      "total_score": 0.28
+    },
+    {
+      "id": "fb68a1d4c423",
+      "title": "Senior Product Manager, Hyperforce Platform",
+      "employer": "Salesforce",
+      "total_score": 0.275
+    },
+    {
+      "id": "d99664cab22a",
+      "title": "Senior Product Manager, AI-Enabled Finance Planning",
+      "employer": "Coinbase, Inc.",
+      "total_score": 0.24
+    },
+    {
+      "id": "400ffeccfa19",
+      "title": "Senior Product Manager",
+      "employer": "Wgsn",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 2,
-    "updated": 220
+    "appended": 11,
+    "updated": 195
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 13,
-  "backlog": 191,
+  "pendingApprovals": 10,
+  "backlog": 226,
   "assetsToReview": 0,
-  "pendingActions": 13,
+  "pendingActions": 10,
   "stageMs": {
-    "visa": 1197,
-    "company_discovery": 1694,
-    "ats_fetch": 20549,
-    "boards": 24200,
-    "signals": 3273,
-    "google": 4560
+    "visa": 756,
+    "company_discovery": 71,
+    "ats_fetch": 9523,
+    "boards": 14789,
+    "signals": 2175,
+    "google": 3834
   },
-  "durationMs": 55480,
-  "requests": 579
+  "durationMs": 31153,
+  "requests": 174
 }
