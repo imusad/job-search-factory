@@ -1,0 +1,2005 @@
+{
+ "generated_at": "2026-12-12T20:12:33Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 277,
+     "quote": "Cumulative client cost savings from the email platform, 2022 to Aug 2026",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 278,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager - International: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "GitLab Senior Product Manager, Billing Engine & Platforms: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "GitLab Senior Product Manager, Switchboard: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Cloudflare Senior Product Manager - Zero-Day Protection: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Campaign Manager: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Digital Asset Management: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Entity Resolution (OpenDa: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - LIMS: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Patient CRM: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.1,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - PromoMats: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Vault CRM - Med Tech: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Vault CRM - Service Cente: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Vault CRM Suite: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Vault Platform Access Con: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Vault QMS: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Veeva Clinical Operations: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Veeva Labs: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "d910322c4a87",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Salesforce Director, Product Management, Core Platform: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "192d58c33f51",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Grafana Labs Senior Product Manager, App o11y: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Stripe Product Lead, Authorization Boost: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Stripe Product Lead, Support Experience: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Databricks Sr. Technology Partner Director, Product Partnersh: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Webflow Senior Product Manager, Cloud Infrastructure: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Harvey Senior Product Manager, Embedded Experiences: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Dropbox Principal Product Manager, Tigris Agent Cloud: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Dropbox Senior Product Manager, Web Experience: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Coinbase Group Product Manager, AI Foundations: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Coinbase Group Product Manager, Compliance Automation: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Coinbase Group Product Manager, Customer Engagement & Exper: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Group Product Manager, Money Movement: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager, Payments & TRUST Network: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager, Risk: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager, Simple Trading: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 334,
+     "quote": "AI tools in the PM workflow",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 337,
+     "quote": "Claude-powered Jira dashboard",
+     "ach": "ACH-068"
+    },
+    {
+     "line": 339,
+     "quote": "End-to-end PDLC workflow using Claude for PM team",
+     "ach": "ACH-076"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager, Workforce Management: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "375a77e1b52e",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Coinbase Senior Product Manager, Workspace and Multi-User: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Twilio Principal Product Manager: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Freshworks Senior Product Manager: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Medical Grants Management: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 323,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - Medical Inquiry: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Veeva Senior Product Manager - SAP ERP Integrations: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Taktile Senior Product Manager - Platform: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Prosper Sr. Product Manager, Core Experience: partial overlap with Iman's product and GenAI record; unmatched must-haves lower the score."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "737262eb91c5",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "c43d443ffbb2",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "9af3a281077a",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  },
+  {
+   "id": "8939d0d7f813",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 338,
+     "quote": "Product suite implementation for BI client, $1M phased contract",
+     "ach": "ACH-075"
+    }
+   ],
+   "rationale": "Thin JD excerpt; score kept conservative with limited evidence."
+  }
+ ]
+}
