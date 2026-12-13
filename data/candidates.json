@@ -11024,5 +11024,148 @@
     ],
     "nominated_at": "2026-12-12T15:52:39.105Z",
     "description": "Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https:&#x2F;&#x2F;stradem.com Stradem"
+  },
+  {
+    "name": "Sitepeel",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "Copy any website's design, fonts, colors and assets\n Discussion \n |\n Link"
+  },
+  {
+    "name": "LocalBrief",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "100% offline AI meeting recorder & studio for iPhone & Mac\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ArtifactKit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "One home for the artifacts you make with any AI agent\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Treehouse",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "A shared folder for your team and your AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Aucert",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "AI experts that test your mobile app on every build\n Discussion \n |\n Link"
+  },
+  {
+    "name": "BrewPing",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "Control coding agents from your phone over your LAN\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google MedGemma 2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "Google's open health AI model that runs on a phone\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SoftSync",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "The all-in-one AI CRM for growth\n Discussion \n |\n Link"
+  },
+  {
+    "name": "LittlePost",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "Talk to your phone, and a real photo postcard is mailed\n Discussion \n |\n Link"
+  },
+  {
+    "name": "DocsAlot Support Widget",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "AI support answers from your docs, right on your website\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini Transcribe 1 & Live 1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "Google's speech-to-text for live calls and long recordings\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Free AI Mastering",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "AI mastering that runs in your browser – no upload to master\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AgentHub",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-13T14:45:44.758Z",
+    "description": "AgentHub | Customer Support Specialist | REMOTE (US only) | Contract, hourly $27-34&#x2F;hr, 20-25 h&#x2F;week AgentHub is a Windows desktop app that puts 160+ AI agents in one place. Small product te"
   }
 ]

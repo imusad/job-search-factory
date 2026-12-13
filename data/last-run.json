@@ -1,9 +1,13 @@
 {
-  "runAt": "2026-12-13T05:18:15.311Z",
+  "runAt": "2026-12-13T14:45:42.299Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:NVIDIA",
@@ -14,16 +18,8 @@
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
-    },
-    {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -39,75 +35,58 @@
     "rippling": 17,
     "workday": 2,
     "remotive": 0,
-    "himalayas": 3,
-    "arbeitnow": 36,
-    "jobicy": 12,
-    "jobspresso": 1,
-    "remoteok": 1,
     "workingnomads": 0,
+    "himalayas": 2,
+    "weworkremotely": 94,
+    "jobicy": 5,
+    "arbeitnow": 36,
+    "remoteok": 1,
+    "jobspresso": 1,
     "mindtheproduct": 2,
     "ycjobs": 24,
-    "weworkremotely": 94,
+    "welcometothejungle": 0,
     "aijobs": 0,
     "wellfound": 26,
-    "builtin": 2,
-    "welcometothejungle": 0,
-    "shine": 6,
-    "iimjobs": 0,
     "lennysjobs": 0,
+    "builtin": 2,
+    "shine": 7,
+    "iimjobs": 0,
+    "foundit": 0,
     "hirist": 0,
     "jsearch": 20
   },
   "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 92,
+    "companies": 95,
     "detected": 92,
-    "ms": 0
+    "ms": 724
   },
-  "totalFetched": 634,
-  "corpus": 13437,
-  "sourcesOk": 26,
+  "totalFetched": 627,
+  "corpus": 13471,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 295,
-  "dedupRemoved": 82,
-  "newListings": 7,
+  "matched": 286,
+  "dedupRemoved": 76,
+  "newListings": 2,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "7312e2a7b110",
-      "title": "Senior Product Manager, 1: Many Merchant Growth",
-      "employer": "Affirm",
+      "id": "2dfd4eabd591",
+      "title": "Product Lead, Predictive Platform",
+      "employer": "6sense",
       "total_score": 0.23
     },
     {
-      "id": "357e6029461e",
-      "title": "Staff AI Product Manager",
-      "employer": "Lattice",
+      "id": "5e643b9de7f5",
+      "title": "Senior Product Manager (B2B)",
+      "employer": "Sprout Social",
       "total_score": 0.23
-    },
-    {
-      "id": "8da9f86c1a0e",
-      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "employer": "Ewor",
-      "total_score": 0.08
-    },
-    {
-      "id": "d05adc04b37a",
-      "title": "Lead Product Manager - NaturalMotion",
-      "employer": "Zyngacareers",
-      "total_score": 0.08
-    },
-    {
-      "id": "81099fa20f53",
-      "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
-      "employer": "Ewor",
-      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 7,
-    "updated": 206
+    "appended": 2,
+    "updated": 208
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 1,
@@ -115,13 +94,13 @@
   "assetsToReview": 0,
   "pendingActions": 1,
   "stageMs": {
-    "visa": 713,
-    "company_discovery": 76,
-    "ats_fetch": 12468,
-    "boards": 21891,
-    "signals": 2155,
-    "google": 4054
+    "visa": 1339,
+    "company_discovery": 1179,
+    "ats_fetch": 7893,
+    "boards": 7565,
+    "signals": 3086,
+    "google": 2699
   },
-  "durationMs": 41362,
-  "requests": 178
+  "durationMs": 23765,
+  "requests": 493
 }
