@@ -1,6 +1,10 @@
 {
-  "runAt": "2026-12-12T15:52:36.278Z",
+  "runAt": "2026-12-13T05:18:15.311Z",
   "failures": [
+    {
+      "source": "ashby:Rollstack",
+      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+    },
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -8,10 +12,6 @@
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "ashby:Rollstack",
-      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
       "source": "workday:IQVIA",
@@ -39,89 +39,89 @@
     "rippling": 17,
     "workday": 2,
     "remotive": 0,
+    "himalayas": 3,
+    "arbeitnow": 36,
+    "jobicy": 12,
+    "jobspresso": 1,
+    "remoteok": 1,
     "workingnomads": 0,
-    "weworkremotely": 92,
-    "himalayas": 1,
-    "jobspresso": 2,
-    "jobicy": 13,
-    "remoteok": 2,
-    "arbeitnow": 17,
     "mindtheproduct": 2,
-    "welcometothejungle": 0,
     "ycjobs": 24,
-    "wellfound": 28,
+    "weworkremotely": 94,
     "aijobs": 0,
+    "wellfound": 26,
     "builtin": 2,
-    "shine": 7,
+    "welcometothejungle": 0,
+    "shine": 6,
     "iimjobs": 0,
-    "hirist": 0,
     "lennysjobs": 0,
-    "jsearch": 27
+    "hirist": 0,
+    "jsearch": 20
   },
   "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 95,
+    "companies": 92,
     "detected": 92,
-    "ms": 695
+    "ms": 0
   },
-  "totalFetched": 624,
-  "corpus": 13446,
+  "totalFetched": 634,
+  "corpus": 13437,
   "sourcesOk": 26,
   "invalid": 0,
-  "matched": 284,
-  "dedupRemoved": 74,
+  "matched": 295,
+  "dedupRemoved": 82,
   "newListings": 7,
-  "aboveThreshold": 1,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "192d58c33f51",
-      "title": "Senior Product Manager, App o11y",
-      "employer": "Grafana Labs",
-      "total_score": 0.33
-    },
-    {
-      "id": "db76ce815763",
-      "title": "Senior Product Manager, Foundations",
-      "employer": "Clasp",
+      "id": "7312e2a7b110",
+      "title": "Senior Product Manager, 1: Many Merchant Growth",
+      "employer": "Affirm",
       "total_score": 0.23
     },
     {
-      "id": "f8ab5863cb4b",
-      "title": "Senior Product Manager (B2B Product)",
-      "employer": "BTSE",
+      "id": "357e6029461e",
+      "title": "Staff AI Product Manager",
+      "employer": "Lattice",
       "total_score": 0.23
     },
     {
-      "id": "41df7f4d12b3",
-      "title": "Senior Product Manager - Platform",
-      "employer": "Tremendous",
-      "total_score": 0.23
+      "id": "8da9f86c1a0e",
+      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "employer": "Ewor",
+      "total_score": 0.08
     },
     {
-      "id": "79446d33513b",
-      "title": "Senior Product Manager",
-      "employer": "1Password",
-      "total_score": 0.18
+      "id": "d05adc04b37a",
+      "title": "Lead Product Manager - NaturalMotion",
+      "employer": "Zyngacareers",
+      "total_score": 0.08
+    },
+    {
+      "id": "81099fa20f53",
+      "title": "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d)",
+      "employer": "Ewor",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 7,
-    "updated": 203
+    "updated": 206
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 7,
+  "pendingApprovals": 1,
   "backlog": 191,
   "assetsToReview": 0,
-  "pendingActions": 7,
+  "pendingActions": 1,
   "stageMs": {
-    "visa": 1537,
-    "company_discovery": 1398,
-    "ats_fetch": 9006,
-    "boards": 29924,
-    "signals": 2658,
-    "google": 3856
+    "visa": 713,
+    "company_discovery": 76,
+    "ats_fetch": 12468,
+    "boards": 21891,
+    "signals": 2155,
+    "google": 4054
   },
-  "durationMs": 48386,
-  "requests": 495
+  "durationMs": 41362,
+  "requests": 178
 }
