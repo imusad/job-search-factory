@@ -1,13 +1,9 @@
 {
-  "runAt": "2026-12-13T14:45:42.299Z",
+  "runAt": "2026-12-14T04:29:49.490Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:NVIDIA",
@@ -22,6 +18,10 @@
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
     {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
+    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
@@ -29,78 +29,95 @@
   "sourceCounts": {
     "greenhouse": 230,
     "ashby": 61,
-    "lever": 94,
     "workable": 0,
     "smartrecruiters": 3,
+    "lever": 94,
     "rippling": 17,
-    "workday": 2,
+    "workday": 6,
     "remotive": 0,
+    "himalayas": 4,
     "workingnomads": 0,
-    "himalayas": 2,
     "weworkremotely": 94,
-    "jobicy": 5,
-    "arbeitnow": 36,
     "remoteok": 1,
-    "jobspresso": 1,
+    "jobicy": 4,
+    "arbeitnow": 37,
+    "jobspresso": 0,
     "mindtheproduct": 2,
-    "ycjobs": 24,
     "welcometothejungle": 0,
+    "ycjobs": 24,
     "aijobs": 0,
     "wellfound": 26,
-    "lennysjobs": 0,
     "builtin": 2,
     "shine": 7,
     "iimjobs": 0,
-    "foundit": 0,
+    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 20
+    "jsearch": 17
   },
   "sponsorRows": 142628,
   "atsDetection": {
-    "companies": 95,
+    "companies": 92,
     "detected": 92,
-    "ms": 724
+    "ms": 1
   },
-  "totalFetched": 627,
-  "corpus": 13471,
-  "sourcesOk": 27,
+  "totalFetched": 629,
+  "corpus": 13585,
+  "sourcesOk": 26,
   "invalid": 0,
-  "matched": 286,
-  "dedupRemoved": 76,
-  "newListings": 2,
+  "matched": 290,
+  "dedupRemoved": 78,
+  "newListings": 7,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "2dfd4eabd591",
-      "title": "Product Lead, Predictive Platform",
-      "employer": "6sense",
+      "id": "50bc54880caf",
+      "title": "Senior Product Manager- Agentic Commerce",
+      "employer": "Progressive Leasing",
       "total_score": 0.23
     },
     {
-      "id": "5e643b9de7f5",
-      "title": "Senior Product Manager (B2B)",
-      "employer": "Sprout Social",
+      "id": "b1ce945ed67f",
+      "title": "Principal Product Manager, AXP Operations & Reliability",
+      "employer": "Humana",
       "total_score": 0.23
+    },
+    {
+      "id": "99109dbf4dcb",
+      "title": "Principal Product Manager, AI Agents for Scientific Discovery",
+      "employer": "SandboxAQ",
+      "total_score": 0.23
+    },
+    {
+      "id": "537477d4d0bf",
+      "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
+      "employer": "Geotab",
+      "total_score": 0.08
+    },
+    {
+      "id": "de6683d4b4a3",
+      "title": "Senior Product Manager, AI/ML Platform",
+      "employer": "Apple",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 2,
-    "updated": 208
+    "appended": 7,
+    "updated": 205
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 1,
+  "pendingApprovals": 0,
   "backlog": 191,
   "assetsToReview": 0,
-  "pendingActions": 1,
+  "pendingActions": 0,
   "stageMs": {
-    "visa": 1339,
-    "company_discovery": 1179,
-    "ats_fetch": 7893,
-    "boards": 7565,
-    "signals": 3086,
-    "google": 2699
+    "visa": 2164,
+    "company_discovery": 96,
+    "ats_fetch": 10515,
+    "boards": 15792,
+    "signals": 2329,
+    "google": 3207
   },
-  "durationMs": 23765,
-  "requests": 493
+  "durationMs": 34109,
+  "requests": 193
 }
