@@ -11167,5 +11167,236 @@
     ],
     "nominated_at": "2026-12-13T14:45:44.758Z",
     "description": "AgentHub | Customer Support Specialist | REMOTE (US only) | Contract, hourly $27-34&#x2F;hr, 20-25 h&#x2F;week AgentHub is a Windows desktop app that puts 160+ AI agents in one place. Small product te"
+  },
+  {
+    "name": "Jason AI GTM Harness",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "A GTM team of nine specialists inside your AI agent\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Filament",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "The free group chat for friends and their agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Doc2Doodle",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Turn any document into an AI explainer video in minutes\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Voyager",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "The AI studio for video, animation, music and 3D\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Brandy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "See what ChatGPT, Gemini and Perplexity say about you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Arcjet",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "One set of rules for every AI agent your company runs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sunzu",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Validate your product experience, from discovery to CI/CD\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Knowmad",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "A wiki written just for you, and a podcast about any topic\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ralio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Guardrails, identity and audit for AI agent payments\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google Antigravity v2.39.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Fork conversations and bring your own Gemini API key\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Enio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "A local AI agent that does things on your computer\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Alrighty",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "A 10x better email experience\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lumier",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Agentic Video Studio to Create and Edit studio-quality video\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Website Conversion Audit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Find where your site loses conversions (5 minutes AI audit).\n Discussion \n |\n Link"
+  },
+  {
+    "name": "CodeRabbit v2 Review Harness",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Pay-per-review AI code checks with deeper codebase tracing\n Discussion \n |\n Link"
+  },
+  {
+    "name": "DFIRST",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "One shared Claude Code agent for marketing teams\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Instinct app",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Message-first personal AI agent, now with its own app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "PixVerse V7",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "A flagship AI video model for fast, precise production\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Satellite",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "The development environment for coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Revieve",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "Revieve | Senior Infrastructure Engineer | REMOTE | Full-time | https:&#x2F;&#x2F;www.revieve.com&#x2F;about&#x2F;careers Revieve builds BeautyCatalyst, the beauty commerce intelligence platform: skin"
+  },
+  {
+    "name": "APPLICATIONS CLOSED Stradem",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-14T16:02:26.290Z",
+    "description": "APPLICATIONS CLOSED Stradem | Full-Stack Engineer (TypeScript, React, Cloudflare Workers) | REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https:&#x2F;&#x2F"
   }
 ]

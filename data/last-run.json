@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-14T04:29:49.490Z",
+  "runAt": "2026-12-14T16:02:23.781Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
@@ -14,12 +14,12 @@
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "instahyre",
-      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+      "source": "instahyre",
+      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
     {
       "source": "adzuna",
@@ -27,97 +27,98 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 230,
-    "ashby": 61,
+    "greenhouse": 224,
+    "ashby": 62,
+    "lever": 94,
     "workable": 0,
     "smartrecruiters": 3,
-    "lever": 94,
     "rippling": 17,
-    "workday": 6,
+    "workday": 2,
     "remotive": 0,
-    "himalayas": 4,
     "workingnomads": 0,
-    "weworkremotely": 94,
-    "remoteok": 1,
-    "jobicy": 4,
-    "arbeitnow": 37,
-    "jobspresso": 0,
-    "mindtheproduct": 2,
+    "weworkremotely": 93,
+    "jobspresso": 2,
+    "remoteok": 2,
+    "arbeitnow": 32,
+    "mindtheproduct": 1,
+    "jobicy": 9,
+    "himalayas": 3,
     "welcometothejungle": 0,
-    "ycjobs": 24,
     "aijobs": 0,
+    "lennysjobs": 0,
     "wellfound": 26,
+    "ycjobs": 24,
+    "foundit": 0,
     "builtin": 2,
     "shine": 7,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 17
+    "jsearch": 15
   },
-  "sponsorRows": 142628,
+  "sponsorRows": 142548,
   "atsDetection": {
-    "companies": 92,
+    "companies": 98,
     "detected": 92,
-    "ms": 1
+    "ms": 2627
   },
-  "totalFetched": 629,
-  "corpus": 13585,
-  "sourcesOk": 26,
+  "totalFetched": 618,
+  "corpus": 13452,
+  "sourcesOk": 27,
   "invalid": 0,
-  "matched": 290,
-  "dedupRemoved": 78,
-  "newListings": 7,
-  "aboveThreshold": 0,
+  "matched": 286,
+  "dedupRemoved": 71,
+  "newListings": 15,
+  "aboveThreshold": 8,
   "top": [
     {
-      "id": "50bc54880caf",
-      "title": "Senior Product Manager- Agentic Commerce",
-      "employer": "Progressive Leasing",
-      "total_score": 0.23
+      "id": "94e73a633786",
+      "title": "Principal Product Manager - Personalization",
+      "employer": "Spotify",
+      "total_score": 0.5257
     },
     {
-      "id": "b1ce945ed67f",
-      "title": "Principal Product Manager, AXP Operations & Reliability",
-      "employer": "Humana",
-      "total_score": 0.23
+      "id": "b9e5f43b32e9",
+      "title": "Sr Product Manager &#8211; KYT / Travel Rule",
+      "employer": "Kraken",
+      "total_score": 0.3157
     },
     {
-      "id": "99109dbf4dcb",
-      "title": "Principal Product Manager, AI Agents for Scientific Discovery",
-      "employer": "SandboxAQ",
-      "total_score": 0.23
+      "id": "35dc1d0ee3e4",
+      "title": "Senior Product Manager, Member Coverage &#038; Support",
+      "employer": "Oscar Health",
+      "total_score": 0.3157
     },
     {
-      "id": "537477d4d0bf",
-      "title": "Senior Product Manager, Vehicle Data (Regional Growth) – EMEA",
-      "employer": "Geotab",
-      "total_score": 0.08
+      "id": "5c95ec46a6f4",
+      "title": "Senior Product Manager, Ad Tech",
+      "employer": "Newsweek",
+      "total_score": 0.3157
     },
     {
-      "id": "de6683d4b4a3",
-      "title": "Senior Product Manager, AI/ML Platform",
-      "employer": "Apple",
-      "total_score": 0.08
+      "id": "cb1639d95efa",
+      "title": "Head of Product",
+      "employer": "Reign",
+      "total_score": 0.3157
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 7,
-    "updated": 205
+    "appended": 15,
+    "updated": 200
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 0,
-  "backlog": 191,
+  "pendingApprovals": 10,
+  "backlog": 286,
   "assetsToReview": 0,
-  "pendingActions": 0,
+  "pendingActions": 10,
   "stageMs": {
-    "visa": 2164,
-    "company_discovery": 96,
-    "ats_fetch": 10515,
-    "boards": 15792,
-    "signals": 2329,
-    "google": 3207
+    "visa": 937,
+    "company_discovery": 1664,
+    "ats_fetch": 10730,
+    "boards": 27739,
+    "signals": 751,
+    "google": 4557
   },
-  "durationMs": 34109,
-  "requests": 193
+  "durationMs": 46387,
+  "requests": 515
 }
