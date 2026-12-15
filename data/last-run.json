@@ -1,21 +1,17 @@
 {
-  "runAt": "2026-12-14T16:02:23.781Z",
+  "runAt": "2026-12-15T10:54:24.637Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "instahyre",
@@ -27,98 +23,98 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 224,
-    "ashby": 62,
-    "lever": 94,
+    "greenhouse": 218,
+    "ashby": 61,
     "workable": 0,
+    "lever": 95,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 2,
+    "workday": 6,
     "remotive": 0,
+    "himalayas": 1,
+    "arbeitnow": 20,
+    "weworkremotely": 83,
     "workingnomads": 0,
-    "weworkremotely": 93,
+    "jobicy": 6,
+    "remoteok": 1,
     "jobspresso": 2,
-    "remoteok": 2,
-    "arbeitnow": 32,
-    "mindtheproduct": 1,
-    "jobicy": 9,
-    "himalayas": 3,
-    "welcometothejungle": 0,
-    "aijobs": 0,
-    "lennysjobs": 0,
-    "wellfound": 26,
+    "mindtheproduct": 2,
     "ycjobs": 24,
-    "foundit": 0,
+    "aijobs": 0,
+    "welcometothejungle": 0,
+    "wellfound": 26,
     "builtin": 2,
-    "shine": 7,
+    "shine": 5,
+    "foundit": 0,
     "iimjobs": 0,
+    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 15
+    "jsearch": 19
   },
-  "sponsorRows": 142548,
+  "sponsorRows": 142537,
   "atsDetection": {
-    "companies": 98,
+    "companies": 92,
     "detected": 92,
-    "ms": 2627
+    "ms": 1
   },
-  "totalFetched": 618,
-  "corpus": 13452,
+  "totalFetched": 591,
+  "corpus": 13572,
   "sourcesOk": 27,
   "invalid": 0,
-  "matched": 286,
-  "dedupRemoved": 71,
-  "newListings": 15,
-  "aboveThreshold": 8,
+  "matched": 263,
+  "dedupRemoved": 61,
+  "newListings": 8,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "94e73a633786",
-      "title": "Principal Product Manager - Personalization",
-      "employer": "Spotify",
-      "total_score": 0.5257
+      "id": "3fac3e3ec0fc",
+      "title": "Senior Product Manager (Kestra Cloud)",
+      "employer": "Kestra Technologies",
+      "total_score": 0.2967
     },
     {
-      "id": "b9e5f43b32e9",
-      "title": "Sr Product Manager &#8211; KYT / Travel Rule",
-      "employer": "Kraken",
-      "total_score": 0.3157
+      "id": "1a938f24b36c",
+      "title": "Senior Product Manager",
+      "employer": "Smile Digital Health",
+      "total_score": 0.2967
     },
     {
-      "id": "35dc1d0ee3e4",
-      "title": "Senior Product Manager, Member Coverage &#038; Support",
-      "employer": "Oscar Health",
-      "total_score": 0.3157
+      "id": "80d0c31e7609",
+      "title": "AI Product Manager: Conversational Lead Gen for Home Services",
+      "employer": "Quinstreet",
+      "total_score": 0.2967
     },
     {
-      "id": "5c95ec46a6f4",
-      "title": "Senior Product Manager, Ad Tech",
-      "employer": "Newsweek",
-      "total_score": 0.3157
+      "id": "7c231191b199",
+      "title": "Principal Product Manager - US Public Sector",
+      "employer": "Elastic",
+      "total_score": 0.2173
     },
     {
-      "id": "cb1639d95efa",
-      "title": "Head of Product",
-      "employer": "Reign",
-      "total_score": 0.3157
+      "id": "50c66903b51a",
+      "title": "Senior Product Manager - Paper.io 2",
+      "employer": "Voodoo",
+      "total_score": 0.1467
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 15,
-    "updated": 200
+    "appended": 8,
+    "updated": 194
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 10,
-  "backlog": 286,
+  "backlog": 262,
   "assetsToReview": 0,
   "pendingActions": 10,
   "stageMs": {
-    "visa": 937,
-    "company_discovery": 1664,
-    "ats_fetch": 10730,
-    "boards": 27739,
-    "signals": 751,
-    "google": 4557
+    "visa": 5973,
+    "company_discovery": 77,
+    "ats_fetch": 15067,
+    "boards": 11946,
+    "signals": 3394,
+    "google": 2864
   },
-  "durationMs": 46387,
-  "requests": 515
+  "durationMs": 39328,
+  "requests": 192
 }
