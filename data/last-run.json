@@ -1,21 +1,33 @@
 {
-  "runAt": "2026-12-15T10:54:24.637Z",
+  "runAt": "2026-12-15T20:40:47.130Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+    },
+    {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+    },
+    {
+      "source": "welcometothejungle",
+      "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
+    },
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -23,98 +35,96 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 218,
-    "ashby": 61,
-    "workable": 0,
+    "greenhouse": 220,
+    "ashby": 60,
     "lever": 95,
+    "workable": 0,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 6,
+    "workday": 2,
     "remotive": 0,
-    "himalayas": 1,
-    "arbeitnow": 20,
+    "himalayas": 0,
     "weworkremotely": 83,
+    "jobspresso": 1,
     "workingnomads": 0,
-    "jobicy": 6,
-    "remoteok": 1,
-    "jobspresso": 2,
+    "jobicy": 2,
     "mindtheproduct": 2,
+    "arbeitnow": 25,
     "ycjobs": 24,
-    "aijobs": 0,
-    "welcometothejungle": 0,
-    "wellfound": 26,
+    "remoteok": 1,
+    "wellfound": 27,
     "builtin": 2,
-    "shine": 5,
-    "foundit": 0,
-    "iimjobs": 0,
+    "aijobs": 0,
     "lennysjobs": 0,
+    "shine": 4,
+    "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 19
+    "jsearch": 17
   },
   "sponsorRows": 142537,
   "atsDetection": {
-    "companies": 92,
+    "companies": 100,
     "detected": 92,
-    "ms": 1
+    "ms": 531
   },
-  "totalFetched": 591,
-  "corpus": 13572,
-  "sourcesOk": 27,
+  "totalFetched": 585,
+  "corpus": 13326,
+  "sourcesOk": 25,
   "invalid": 0,
-  "matched": 263,
-  "dedupRemoved": 61,
-  "newListings": 8,
-  "aboveThreshold": 3,
+  "matched": 264,
+  "dedupRemoved": 66,
+  "newListings": 17,
+  "aboveThreshold": 2,
   "top": [
     {
-      "id": "3fac3e3ec0fc",
-      "title": "Senior Product Manager (Kestra Cloud)",
-      "employer": "Kestra Technologies",
-      "total_score": 0.2967
+      "id": "f41908e3aa2d",
+      "title": "Director, Product & Design",
+      "employer": "CrossFit",
+      "total_score": 0.28
     },
     {
-      "id": "1a938f24b36c",
-      "title": "Senior Product Manager",
-      "employer": "Smile Digital Health",
-      "total_score": 0.2967
+      "id": "4336c292f9e3",
+      "title": "Director of Product",
+      "employer": "Taskray",
+      "total_score": 0.28
     },
     {
-      "id": "80d0c31e7609",
-      "title": "AI Product Manager: Conversational Lead Gen for Home Services",
-      "employer": "Quinstreet",
-      "total_score": 0.2967
+      "id": "36e87889d09f",
+      "title": "Senior Product Manager (m/f/d)",
+      "employer": "Alphapet Ventures GmbH",
+      "total_score": 0.23
     },
     {
-      "id": "7c231191b199",
-      "title": "Principal Product Manager - US Public Sector",
-      "employer": "Elastic",
-      "total_score": 0.2173
+      "id": "20ee202ee121",
+      "title": "Senior Product Manager, Cruise Liners & Port Operations",
+      "employer": "Kpler",
+      "total_score": 0.23
     },
     {
-      "id": "50c66903b51a",
-      "title": "Senior Product Manager - Paper.io 2",
-      "employer": "Voodoo",
-      "total_score": 0.1467
+      "id": "91c2507e9c6f",
+      "title": "Senior Product Manager - Containers & Automotive Intelligence",
+      "employer": "Kpler",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 8,
-    "updated": 194
+    "appended": 17,
+    "updated": 181
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 10,
-  "backlog": 262,
+  "pendingApprovals": 12,
+  "backlog": 235,
   "assetsToReview": 0,
-  "pendingActions": 10,
+  "pendingActions": 12,
   "stageMs": {
-    "visa": 5973,
-    "company_discovery": 77,
-    "ats_fetch": 15067,
-    "boards": 11946,
-    "signals": 3394,
-    "google": 2864
+    "visa": 1536,
+    "company_discovery": 1022,
+    "ats_fetch": 6382,
+    "boards": 13849,
+    "signals": 2242,
+    "google": 4528
   },
-  "durationMs": 39328,
-  "requests": 192
+  "durationMs": 29564,
+  "requests": 568
 }
