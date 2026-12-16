@@ -1,25 +1,17 @@
 {
-  "runAt": "2026-12-15T20:40:47.130Z",
+  "runAt": "2026-12-16T06:41:12.653Z",
   "failures": [
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "instahyre",
-      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "welcometothejungle",
@@ -32,99 +24,91 @@
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
+    },
+    {
+      "source": "instahyre",
+      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 220,
-    "ashby": 60,
+    "greenhouse": 219,
+    "ashby": 59,
     "lever": 95,
     "workable": 0,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 2,
+    "workday": 19,
     "remotive": 0,
     "himalayas": 0,
-    "weworkremotely": 83,
-    "jobspresso": 1,
-    "workingnomads": 0,
-    "jobicy": 2,
-    "mindtheproduct": 2,
     "arbeitnow": 25,
+    "jobspresso": 2,
+    "jobicy": 4,
+    "workingnomads": 0,
+    "mindtheproduct": 4,
     "ycjobs": 24,
     "remoteok": 1,
-    "wellfound": 27,
-    "builtin": 2,
+    "weworkremotely": 83,
     "aijobs": 0,
+    "wellfound": 27,
     "lennysjobs": 0,
     "shine": 4,
+    "builtin": 2,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 17
+    "jsearch": 16
   },
   "sponsorRows": 142537,
   "atsDetection": {
-    "companies": 100,
+    "companies": 92,
     "detected": 92,
-    "ms": 531
+    "ms": 0
   },
-  "totalFetched": 585,
-  "corpus": 13326,
+  "totalFetched": 604,
+  "corpus": 13473,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 264,
+  "matched": 269,
   "dedupRemoved": 66,
-  "newListings": 17,
-  "aboveThreshold": 2,
+  "newListings": 3,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "f41908e3aa2d",
-      "title": "Director, Product & Design",
-      "employer": "CrossFit",
+      "id": "ac72a08020df",
+      "title": "Senior Product Manager, Operations & Commercialization",
+      "employer": "Serve Robotics",
       "total_score": 0.28
     },
     {
-      "id": "4336c292f9e3",
-      "title": "Director of Product",
-      "employer": "Taskray",
-      "total_score": 0.28
+      "id": "a4e89305d2d4",
+      "title": "Sr. Manager/Director, Product Management, Agent Fabric Adoption (MuleSoft)",
+      "employer": "Salesforce",
+      "total_score": 0.24
     },
     {
-      "id": "36e87889d09f",
-      "title": "Senior Product Manager (m/f/d)",
-      "employer": "Alphapet Ventures GmbH",
-      "total_score": 0.23
-    },
-    {
-      "id": "20ee202ee121",
-      "title": "Senior Product Manager, Cruise Liners & Port Operations",
-      "employer": "Kpler",
-      "total_score": 0.23
-    },
-    {
-      "id": "91c2507e9c6f",
-      "title": "Senior Product Manager - Containers & Automotive Intelligence",
-      "employer": "Kpler",
-      "total_score": 0.23
+      "id": "c0b274e796a6",
+      "title": "Senior Product Manager (f/m/d)",
+      "employer": "Spread Group",
+      "total_score": 0.13
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 17,
-    "updated": 181
+    "appended": 3,
+    "updated": 200
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 12,
-  "backlog": 235,
+  "pendingApprovals": 6,
+  "backlog": 236,
   "assetsToReview": 0,
-  "pendingActions": 12,
+  "pendingActions": 6,
   "stageMs": {
-    "visa": 1536,
-    "company_discovery": 1022,
-    "ats_fetch": 6382,
-    "boards": 13849,
-    "signals": 2242,
-    "google": 4528
+    "visa": 3218,
+    "company_discovery": 116,
+    "ats_fetch": 16266,
+    "boards": 12449,
+    "signals": 1165,
+    "google": 4437
   },
-  "durationMs": 29564,
-  "requests": 568
+  "durationMs": 37659,
+  "requests": 218
 }
