@@ -1,0 +1,1700 @@
+{
+ "generated_at": "2026-12-16T08:07:07Z",
+ "scores": [
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Infrastructure/fintech/developer-tools PM role; general product leadership fits but domain must-haves lack evidence."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Infrastructure/fintech/developer-tools PM role; general product leadership fits but domain must-haves lack evidence."
+  },
+  {
+   "id": "3497127170dd",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "Security/infrastructure PM role; only general AI product ownership overlaps, with no security or networking evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences SaaS with AI features matches Iman's LLM products and pharma domain; CRM-specific depth is unevidenced."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Strong pharma commercial-content and regulated MarTech match; PromoMats/campaign domain mirrors Iman's suite; some Veeva-platform specifics unevidenced."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Strong pharma commercial-content and regulated MarTech match; PromoMats/campaign domain mirrors Iman's suite; some Veeva-platform specifics unevidenced."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences SaaS with AI features matches Iman's LLM products and pharma domain; CRM-specific depth is unevidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Strong pharma commercial-content and regulated MarTech match; PromoMats/campaign domain mirrors Iman's suite; some Veeva-platform specifics unevidenced."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences SaaS with AI features matches Iman's LLM products and pharma domain; CRM-specific depth is unevidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences SaaS with AI features matches Iman's LLM products and pharma domain; CRM-specific depth is unevidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Life-sciences SaaS with AI features matches Iman's LLM products and pharma domain; CRM-specific depth is unevidenced."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Infrastructure/fintech/developer-tools PM role; general product leadership fits but domain must-haves lack evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Infrastructure/fintech/developer-tools PM role; general product leadership fits but domain must-haves lack evidence."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "AI platform/B2B SaaS product role; Iman's LLM product work partly fits but platform and developer depth is unevidenced."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Infrastructure/fintech/developer-tools PM role; general product leadership fits but domain must-haves lack evidence."
+  },
+  {
+   "id": "2251461e7ec0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "Agent-cloud role overlaps Iman's agentic LLM work; infrastructure and principal-level depth are unevidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Enterprise SaaS PM role; Iman's suite ownership and revenue fit, but specific domain requirements lack evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "AI foundations role fits Iman's LLM, RAG and evaluation work; fintech scale and Group PM level are partial matches."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Senior PM leadership fits generally, but crypto/fintech domain and specific must-haves lack direct evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "AI platform/B2B SaaS product role; Iman's LLM product work partly fits but platform and developer depth is unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Enterprise SaaS PM role; Iman's suite ownership and revenue fit, but specific domain requirements lack evidence."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS PM role; Iman's pharma product leadership fits, but niche module expertise is unevidenced."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "AI platform/B2B SaaS product role; Iman's LLM product work partly fits but platform and developer depth is unevidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 473,
+     "quote": "the number of countries with savings grew from 15 to 22",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Enterprise SaaS PM role; Iman's suite ownership and revenue fit, but specific domain requirements lack evidence."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "737262eb91c5",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "c43d443ffbb2",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "9af3a281077a",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "8939d0d7f813",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "a2e91dca5c5e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "cumulative cost savings to a UK biopharmaceutical company",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Limited excerpt; general senior PM leadership applies but HR/finance platform domain has no direct evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "evaluation framework to measure how well the GenAI engine selects",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 505,
+     "quote": "AI transparency and explainability across both products",
+     "ach": "ACH-003"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "production GenAI pipeline that creates derivative marketing assets",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "Strong GenAI evaluation and LLM product ownership; legal-domain and embedded-experience specifics have no direct evidence."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "Security/infrastructure PM role; only general AI product ownership overlaps, with no security or networking evidence."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 676,
+     "quote": "retrieval-augmented generation workflow behind AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "Security/infrastructure PM role; only general AI product ownership overlaps, with no security or networking evidence."
+  }
+ ]
+}
