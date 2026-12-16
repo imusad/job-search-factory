@@ -142,10 +142,12 @@
   {
     "name": "Tempo",
     "sources": [
-      "yc"
+      "yc",
+      "producthunt"
     ],
     "tiers": [
-      "vc_portfolio"
+      "vc_portfolio",
+      "product_directory"
     ],
     "nominated_at": "2026-11-25T07:23:23.843Z",
     "website": "https://tempo.fit/",
@@ -5114,10 +5116,12 @@
   {
     "name": "Sunflower",
     "sources": [
-      "yc"
+      "yc",
+      "producthunt"
     ],
     "tiers": [
-      "vc_portfolio"
+      "vc_portfolio",
+      "product_directory"
     ],
     "nominated_at": "2026-11-25T07:23:23.844Z",
     "website": "https://sunflowerclinic.com/",
@@ -11695,5 +11699,223 @@
     ],
     "nominated_at": "2026-12-15T20:40:49.619Z",
     "description": "half radiation llc | offensive security &#x2F; red team engineer (full-time or fractional) | REMOTE (global) we build automated b2b financial data terminals and high-throughput webhook infrastructure."
+  },
+  {
+    "name": "Swif.ai UEM",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "website": "https://www.swif.ai",
+    "description": "Manage every device. Govern every AI agent.",
+    "funding_stage": "series_a",
+    "ats_slug": "swifai-uem"
+  },
+  {
+    "name": "Flowmingo",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "website": "https://flowmingo.ai/",
+    "description": "Free yet powerful AI interviewer & ATS that comes with free candidates",
+    "funding_stage": "series_a",
+    "ats_slug": "flowmingo"
+  },
+  {
+    "name": "Amboras",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "website": "https://amboras.com",
+    "description": "AI Native Shopify",
+    "funding_stage": "series_a",
+    "ats_slug": "amboras"
+  },
+  {
+    "name": "Willow Notetaker",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Take meeting notes without inviting a bot\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cap Table by Lovie",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Your cap table, MCP first. Built from the SAFEs you signed.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Zots",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "The agent-to-agent layer for your coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Opendive",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Open-source Skydive alternative for Windows and macOS\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Blip AI for Linux",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Speech-to-text that works in every Linux app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gleap 2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "AI agents that turn user support tickets into merged code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Paradev Cloud",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Run your coding agents in cloud workspaces\n Discussion \n |\n Link"
+  },
+  {
+    "name": "viewtower.ai",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Manage and Sync AI Agent Skills across your team and agents.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AIDesigner Desktop",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "A design canvas your AI agents can work on\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Freesolo Gym",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Turn your AI product into a model you own\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Loosn",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "13-minute AI physical therapy, backed by licensed PTs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Solid Labs",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "AI creative engine for video ads from real footage\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google Lyria 4",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Make, edit and remix songs with stems and a song plan\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Kea by Heard Labs",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Your AI teammate who gets stuff done\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Geekflare Crawl API",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "Crawl a whole website into Markdown with one API call\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SalesJack",
+    "sources": [
+      "hn"
+    ],
+    "tiers": [
+      "hn_hiring"
+    ],
+    "nominated_at": "2026-12-16T21:51:00.471Z",
+    "description": "SalesJack | Software Engineer, Senior Software Engineer, Staff Software Engineer | Toronto, ON | HYBRID (3 days&#x2F;week in office) | CA$130K-CA$240K + equity SalesJack builds AI sales software for b"
   }
 ]

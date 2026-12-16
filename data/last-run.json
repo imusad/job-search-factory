@@ -1,21 +1,29 @@
 {
-  "runAt": "2026-12-16T12:42:38.819Z",
+  "runAt": "2026-12-16T21:50:58.146Z",
   "failures": [
-    {
-      "source": "ashby:Rollstack",
-      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
-    },
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+      "source": "ashby:Rollstack",
+      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+    },
+    {
+      "source": "workable:Hugging Face",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    {
+      "source": "workable:Jasper",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
     },
     {
       "source": "instahyre",
@@ -26,102 +34,104 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
+    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 221,
+    "greenhouse": 219,
     "ashby": 59,
-    "workable": 0,
-    "lever": 95,
+    "lever": 92,
     "smartrecruiters": 3,
     "rippling": 17,
     "workday": 3,
     "remotive": 0,
-    "workingnomads": 0,
-    "himalayas": 3,
+    "himalayas": 1,
     "weworkremotely": 81,
-    "jobspresso": 2,
-    "jobicy": 5,
+    "arbeitnow": 32,
+    "jobicy": 8,
     "remoteok": 0,
-    "arbeitnow": 30,
-    "mindtheproduct": 5,
+    "jobspresso": 1,
+    "workingnomads": 0,
+    "mindtheproduct": 2,
     "ycjobs": 24,
+    "wellfound": 24,
     "aijobs": 0,
-    "wellfound": 27,
-    "shine": 4,
-    "foundit": 0,
     "builtin": 2,
     "lennysjobs": 0,
+    "shine": 7,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 17
+    "jsearch": 19
   },
   "sponsorRows": 142537,
   "atsDetection": {
-    "companies": 92,
+    "companies": 98,
     "detected": 92,
-    "ms": 0
+    "ms": 15198
   },
-  "totalFetched": 598,
-  "corpus": 13359,
-  "sourcesOk": 26,
+  "totalFetched": 594,
+  "corpus": 13316,
+  "sourcesOk": 24,
   "invalid": 0,
-  "matched": 264,
-  "dedupRemoved": 66,
-  "newListings": 7,
-  "aboveThreshold": 2,
+  "matched": 265,
+  "dedupRemoved": 64,
+  "newListings": 14,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "c38c5a8c92eb",
-      "title": "Senior Product Manager, Browser Run",
-      "employer": "Cloudflare",
-      "total_score": 0.35
+      "id": "bb241e332f66",
+      "title": "Senior / Staff / Principal Product Manager",
+      "employer": "Headway.co",
+      "total_score": 0.33
     },
     {
-      "id": "c663c227d184",
-      "title": "Senior Product Manager, Data Primitives",
-      "employer": "Cloudflare",
-      "total_score": 0.35
+      "id": "4ba399f4fe1c",
+      "title": "Senior Product Manager &#8211; Mav",
+      "employer": "Halter",
+      "total_score": 0.33
     },
     {
-      "id": "eeb5da5e7dac",
-      "title": "Senior Product Manager",
-      "employer": "Starlims Corporation",
-      "total_score": 0.23
+      "id": "7927c795296d",
+      "title": "Senior Director, Product Security",
+      "employer": "1Password",
+      "total_score": 0.28
     },
     {
-      "id": "a6bf51efc034",
-      "title": "Principal Product Manager (AI)",
-      "employer": "Alteryx",
-      "total_score": 0.23
+      "id": "167395c03e0c",
+      "title": "Lead Product Manager",
+      "employer": "Xdesign",
+      "total_score": 0.18
     },
     {
-      "id": "d506134ed217",
-      "title": "Head of Product Management (m/w/d)",
-      "employer": "4ALLPORTAL GmbH",
-      "total_score": 0.08
+      "id": "3d50287cd225",
+      "title": "Senior Product Manager, Core Product",
+      "employer": "Photoroom",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 7,
-    "updated": 191
+    "appended": 14,
+    "updated": 187
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 5,
-  "backlog": 218,
+  "pendingApprovals": 13,
+  "backlog": 302,
   "assetsToReview": 0,
-  "pendingActions": 5,
+  "pendingActions": 13,
   "stageMs": {
-    "visa": 2932,
-    "company_discovery": 85,
-    "ats_fetch": 10054,
-    "boards": 11091,
-    "signals": 2336,
-    "google": 3876
+    "visa": 1334,
+    "company_discovery": 1061,
+    "ats_fetch": 77028,
+    "boards": 30386,
+    "signals": 1265,
+    "google": 3370
   },
-  "durationMs": 30386,
-  "requests": 172
+  "durationMs": 114450,
+  "requests": 573
 }
