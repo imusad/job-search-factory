@@ -1,0 +1,2005 @@
+{
+ "generated_at": "2026-12-16T20:07:19.392558Z",
+ "scores": [
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Security product with no recorded security-domain evidence; only general platform and technical PM overlap."
+  },
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Crypto trading in India; no fintech or trading evidence, only roadmap and metrics ownership transfers."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Threat-intel PM for technical audience; AI fluency transfers but no security experience recorded."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 758,
+     "quote": "Red-team assessment of the agentic email flow",
+     "ach": "ACH-072"
+    },
+    {
+     "line": 1625,
+     "quote": "Eight-agent RAG architecture: named stages",
+     "ach": "ACH-089"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI-agent browser infrastructure; agentic architecture overlaps, developer-infrastructure experience not recorded."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Developer platform APIs; technical PM decisions overlap, no developer-platform product ownership recorded."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Data primitives portfolio; roadmap ownership transfers, no storage or queueing product experience recorded."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "New database product; 0-to-1 experience transfers, no database design-tradeoff evidence recorded."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Observability PM; technical depth partially transfers, no observability or OpenTelemetry evidence recorded."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Dashboards and data visualisation craft; AI product experience transfers, no design-led visualisation evidence recorded."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Usage billing and metering; no billing, pricing or Zuora evidence, only general platform PM overlap."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Infrastructure operations console; little overlap beyond general technical PM decisions with engineering."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 671,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 1625,
+     "quote": "Eight-agent RAG architecture: named stages",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Agentic RAG and LLM evaluation for MLR workflows closely mirror recorded pharma GenAI product work."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Campaign management CRM in life sciences; suite roadmap and pharma marketing overlap, CRM-platform depth limited."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Regulated DAM with GenAI features; pharma content and GenAI product experience match, DAM specifics not recorded."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Entity resolution with ML and LLM matching; evaluation and technical experience help, matching-quality work not recorded."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Manufacturing LIMS in sterile environments; regulated-software familiarity only, no lab or manufacturing evidence recorded."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Patient-support CRM in life sciences; pharma roadmap and stakeholder work overlap, patient engagement workflows not recorded."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "PromoMats with AI strategy matches recorded GenAI pharma marketing content products and compliance workflows."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "MedTech CRM roadmap; life-sciences product ownership overlaps, medical-device sales workflows not recorded."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Contact-centre CRM for life sciences; Veeva familiarity helps, service-centre domain experience not recorded."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.1,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Vault CRM AI features; pharma GenAI product ownership and Veeva integration experience align well."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Platform access-control design; technical specification experience helps, no permissions-model evidence recorded."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Quality management software; regulated release discipline overlaps, no QMS domain evidence recorded."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Clinical operations suite; life-sciences roadmap overlap, no clinical trial operations evidence recorded."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Veeva innovation lab PM; pharma and prototyping work overlap, role scope is broad and unspecified."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 450,
+     "quote": "Cumulative client cost savings from the email platform, 2022 to Aug 2026",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Payments authorisation optimisation; no payments, fraud or ML-ranking evidence, only metrics and technical overlap."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Support experience with AI automation; conversational AI product experience transfers, no support-tooling evidence recorded."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Partnerships director role; stakeholder skills transfer, no partnership or alliance experience recorded."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Cloud infrastructure and deployment; little overlap beyond generic technical PM decisions with engineering."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Legal AI drafting tools; GenAI content product and trust experience transfer, legal domain not recorded."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 450,
+     "quote": "Cumulative client cost savings from the email platform, 2022 to Aug 2026",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    },
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Excerpt is empty; scored low pending JD content, only generic analytics PM overlap assumed."
+  },
+  {
+   "id": "093fb20fc96a",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 671,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 1625,
+     "quote": "Eight-agent RAG architecture: named stages",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Agentic search with retrieval, ranking and evals; RAG and evaluation experience align, search relevance specifics limited."
+  },
+  {
+   "id": "50056f296a02",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Web-payments business models; no payments or marketplace evidence recorded, only roadmap ownership transfers."
+  },
+  {
+   "id": "d57d86b4fe2a",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Workers AI inference platform; GenAI product experience helps, developer-platform and model-hosting evidence not recorded."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI platform with evaluation systems and knowledge primitives; RAG and evaluation experience align, no infrastructure ownership."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI-powered compliance automation; regulated GenAI and guardrails transfer, no sanctions or transaction-monitoring evidence."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI-powered customer support automation; conversational AI experience transfers, no support-experience metrics recorded."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 963,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1128,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Money-movement controls; no fund-flow or financial controls evidence, only release-gating discipline transfers."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1715,
+     "quote": "Stakeholder-management discipline across three client tracks",
+     "ach": "ACH-095"
+    },
+    {
+     "line": 1172,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 1220,
+     "quote": "Escalation and scope enforcement across four accounts",
+     "ach": "ACH-053"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Crypto compliance network growth; no Travel Rule, partnership or fintech evidence recorded."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 789,
+     "quote": "Layered per-agent and end-to-end evaluation design",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 485,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 514,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Risk and fraud detection; evaluation-metrics experience partly transfers, no fraud or risk product evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Consumer trading conversion and growth; no consumer growth or trading evidence recorded."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 963,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1128,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 1503,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Workforce management and billing automation; requirements and metrics overlap, no workforce or finance-ops evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 758,
+     "quote": "Red-team assessment of the agentic email flow",
+     "ach": "ACH-072"
+    },
+    {
+     "line": 1625,
+     "quote": "Eight-agent RAG architecture: named stages",
+     "ach": "ACH-089"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI agent developer workflows; agentic architecture overlaps, developer-tools and playground experience not recorded."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Object storage for agent workloads; roadmap experience transfers, no storage or infrastructure evidence recorded."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1594,
+     "quote": "Suite strategy: three workflows merged into one AI-native workflow",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 435,
+     "quote": "Leadership buy-in for the GenAI email, non-GenAI email and banner roadmaps",
+     "ach": "ACH-065"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Web experience and campaigns; roadmap and launch experience overlaps, web-growth specifics not recorded."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 417,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1729,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 468,
+     "quote": "Adoption breadth across ELMAC markets",
+     "ach": "ACH-070"
+    }
+   ],
+   "rationale": "Service software with AI; conversational AI and enterprise SaaS suite experience overlap, ITSM domain not recorded."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Medical grants management; regulated pharma workflows overlap, no grants or compliance-payments evidence recorded."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Medical Inquiry in Veeva; pharma GenAI and Vault experience align, medical-information workflows not specifically recorded."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1088,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1439,
+     "quote": "Product suite implementation for a major German biopharmaceutical client, $1M phased contract",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1656,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "SAP ERP integrations for Vault Quality; integration contract work partly transfers, no SAP or ERP evidence."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 1062,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1074,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 808,
+     "quote": "Production system architecture for the GenAI email platform (Content Studio - Email)",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 388,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 721,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 738,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Decisioning platform with MCP and agent permissions; agentic guardrails help, fintech decisioning and permissions not recorded."
+  }
+ ]
+}
