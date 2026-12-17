@@ -1,6 +1,10 @@
 {
-  "runAt": "2026-12-16T21:50:58.146Z",
+  "runAt": "2026-12-17T07:33:24.168Z",
   "failures": [
+    {
+      "source": "ashby:Rollstack",
+      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+    },
     {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
@@ -14,18 +18,6 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
-      "source": "ashby:Rollstack",
-      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
-    },
-    {
-      "source": "workable:Hugging Face",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    {
-      "source": "workable:Jasper",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
-    },
-    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
@@ -34,104 +26,102 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
     "greenhouse": 219,
-    "ashby": 59,
+    "ashby": 57,
+    "workable": 0,
     "lever": 92,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 3,
+    "workday": 4,
     "remotive": 0,
-    "himalayas": 1,
-    "weworkremotely": 81,
-    "arbeitnow": 32,
-    "jobicy": 8,
-    "remoteok": 0,
-    "jobspresso": 1,
+    "jobicy": 16,
     "workingnomads": 0,
+    "himalayas": 1,
+    "arbeitnow": 27,
+    "jobspresso": 3,
+    "remoteok": 0,
     "mindtheproduct": 2,
     "ycjobs": 24,
-    "wellfound": 24,
     "aijobs": 0,
+    "weworkremotely": 80,
+    "wellfound": 24,
     "builtin": 2,
+    "foundit": 0,
     "lennysjobs": 0,
-    "shine": 7,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 19
+    "shine": 9,
+    "jsearch": 18
   },
   "sponsorRows": 142537,
   "atsDetection": {
-    "companies": 98,
+    "companies": 92,
     "detected": 92,
-    "ms": 15198
+    "ms": 0
   },
-  "totalFetched": 594,
-  "corpus": 13316,
-  "sourcesOk": 24,
+  "totalFetched": 598,
+  "corpus": 13338,
+  "sourcesOk": 26,
   "invalid": 0,
-  "matched": 265,
-  "dedupRemoved": 64,
-  "newListings": 14,
-  "aboveThreshold": 3,
+  "matched": 269,
+  "dedupRemoved": 63,
+  "newListings": 16,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "bb241e332f66",
-      "title": "Senior / Staff / Principal Product Manager",
-      "employer": "Headway.co",
-      "total_score": 0.33
+      "id": "a0690a80872c",
+      "title": "Senior Product Manager, AI-Native Customer Insights & Feedback",
+      "employer": "Salesforce",
+      "total_score": 0.3
     },
     {
-      "id": "4ba399f4fe1c",
-      "title": "Senior Product Manager &#8211; Mav",
-      "employer": "Halter",
-      "total_score": 0.33
+      "id": "a3d9b4df4996",
+      "title": "Senior Product Manager (Credit Cards) - Canada",
+      "employer": "NerdWallet",
+      "total_score": 0.23
     },
     {
-      "id": "7927c795296d",
-      "title": "Senior Director, Product Security",
-      "employer": "1Password",
-      "total_score": 0.28
+      "id": "5f168775103d",
+      "title": "Senior Product Manager (Credit Cards)",
+      "employer": "NerdWallet",
+      "total_score": 0.23
     },
     {
-      "id": "167395c03e0c",
-      "title": "Lead Product Manager",
-      "employer": "Xdesign",
-      "total_score": 0.18
+      "id": "1f24c805b136",
+      "title": "Director, Product Communications and Special Projects",
+      "employer": "Amplify",
+      "total_score": 0.23
     },
     {
-      "id": "3d50287cd225",
-      "title": "Senior Product Manager, Core Product",
-      "employer": "Photoroom",
-      "total_score": 0.18
+      "id": "90cc1f56f83f",
+      "title": "Senior Product Manager, Fraud & Risk",
+      "employer": "Tala",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 14,
-    "updated": 187
+    "appended": 16,
+    "updated": 190
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 13,
-  "backlog": 302,
+  "pendingApprovals": 6,
+  "backlog": 224,
   "assetsToReview": 0,
-  "pendingActions": 13,
+  "pendingActions": 6,
   "stageMs": {
-    "visa": 1334,
-    "company_discovery": 1061,
-    "ats_fetch": 77028,
-    "boards": 30386,
-    "signals": 1265,
-    "google": 3370
+    "visa": 2357,
+    "company_discovery": 87,
+    "ats_fetch": 13915,
+    "boards": 7735,
+    "signals": 1062,
+    "google": 3468
   },
-  "durationMs": 114450,
-  "requests": 573
+  "durationMs": 28631,
+  "requests": 180
 }
