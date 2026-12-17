@@ -1,0 +1,1445 @@
+{
+ "generated_at": "2026-12-17T20:06:57Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech/crypto domain has no recorded Iman experience; product leadership and AI work transfer only partly."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "GenAI product company; Iman owns production LLM products, though legal-domain evidence is absent."
+  },
+  {
+   "id": "2251461e7ec0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Technical or business SaaS product; Iman's leadership transfers, but domain-specific must-haves lack recorded evidence."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "3d35bd905173",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Enterprise SaaS fits Iman's product-suite ownership; agent/cloud specifics have limited recorded evidence."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Enterprise SaaS fits Iman's product-suite ownership; agent/cloud specifics have limited recorded evidence."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Developer/infrastructure AI platform; Iman's GenAI product ownership is relevant, but no recorded infra or security depth."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Enterprise SaaS fits Iman's product-suite ownership; agent/cloud specifics have limited recorded evidence."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Pharma/life-sciences SaaS matches Iman's regulated commercial-content domain; must-haves partially covered by suite ownership."
+  }
+ ]
+}
