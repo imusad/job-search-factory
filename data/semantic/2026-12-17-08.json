@@ -1,0 +1,2025 @@
+{
+ "generated_at": "2026-12-17T08:07:47Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "India market PM for a crypto exchange; roadmap and cross-functional ownership transfer, but no trading, payments or fintech evidence."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Usage billing and metering platform; SaaS product ownership transfers, but no billing, pricing or monetisation systems evidence."
+  },
+  {
+   "id": "09b6028ef41b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "DevSecOps operations console; technical decisions with engineering transfer, no infrastructure or SRE tooling evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Security WAF product; strategy and roadmap ownership transfer, but no security or network product evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.4,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1676,
+     "quote": "Championed the explainability (XAI) practice",
+     "ach": "ACH-092"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI agents for PromoMats MLR review and content automation closely mirror Iman's production GenAI pharma content products and Veeva Vault integration work."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Marketing automation roadmap in Vault CRM maps to Iman's pharma email and banner suite; Veeva CRM hands-on experience is limited."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "PromoMats digital asset management fits approved-content GenAI pipelines and Veeva Vault integration; no DAM-specific evidence."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Entity resolution with ML precision and recall; evaluation experience transfers, but no data-matching or MDM evidence."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Lab information management for Veeva Quality; enterprise PM transfers, no quality or laboratory systems evidence."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.9,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Patient-support CRM with AI agents; pharma CRM roadmap partly transfers, but patient services and sensitive data are unevidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1676,
+     "quote": "Championed the explainability (XAI) practice",
+     "ach": "ACH-092"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "PromoMats MLR and claims content lifecycle aligns with Iman's compliant pharma content generation and Vault integration work."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "MedTech Vault CRM roadmap; platform and AI agent knowledge transfer, but medical device domain is unevidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Service and contact centre CRM; pharma CRM and AI knowledge transfers, but telephony and CCaaS channels are unevidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 3.1,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Vault CRM suite with AI engagement matches Iman's suite leadership and pharma content experience; CRM depth is thinner."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Platform access control framework; technical product decisions and Vault security middleware work relate, but no permissions product evidence."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Vault QMS quality events module; enterprise PM transfers, but no quality management or GxP product evidence."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Clinical operations roadmap; pharma enterprise experience applies, but clinical trial systems are unevidenced."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1444,
+     "quote": "Won and implemented the product suite",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Veeva Labs builds new internal and customer apps from scratch; Iman's zero-to-one and GenAI build experience fits."
+  },
+  {
+   "id": "d99664cab22a",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC",
+     "ach": "ACH-076"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM workflow",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Finance planning product with AI; AI product ownership transfers, but FP&A and finance systems evidence is absent."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Payments authorisation intelligence; evaluation and data-driven work relates loosely, no payments or ML-platform evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Support experience with applied AI; GenAI product ownership and evaluation transfer, but support-tooling domain is unevidenced."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1444,
+     "quote": "Won and implemented the product suite",
+     "ach": "ACH-075"
+    },
+    {
+     "line": 1720,
+     "quote": "Maintained stakeholder-management discipline",
+     "ach": "ACH-095"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "ISV partnerships and marketplace strategy; revenue and stakeholder work relates, but no partner management or data ecosystem evidence."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Cloud hosting infrastructure strategy; technical decisions with engineering transfer, but no hosting or compute platform evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1676,
+     "quote": "Championed the explainability (XAI) practice",
+     "ach": "ACH-092"
+    }
+   ],
+   "rationale": "Embedded enterprise AI product at a legal AI firm; regulated GenAI product ownership transfers, legal domain unevidenced."
+  },
+  {
+   "id": "2251461e7ec0",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1676,
+     "quote": "Championed the explainability (XAI) practice",
+     "ach": "ACH-092"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Posting text is empty; title suggests AI semantics and governance, which loosely matches explainability and semantic retrieval work."
+  },
+  {
+   "id": "138606e16f84",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Posting text is empty, so no must-haves are verifiable; only generic product ownership evidence applies."
+  },
+  {
+   "id": "7aaddf4ff874",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Posting text is empty, so no must-haves are verifiable; only generic product ownership evidence applies."
+  },
+  {
+   "id": "56751c662ad7",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Posting text is empty, so no must-haves are verifiable; only generic product ownership evidence applies."
+  },
+  {
+   "id": "1793aab7df7e",
+   "experience_raw": 1.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Posting text is empty, so no must-haves are verifiable; only generic product ownership evidence applies."
+  },
+  {
+   "id": "a0690a80872c",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "AI customer insight product matches GenAI product ownership and evaluation; CRM analytics domain is adjacent, not recorded."
+  },
+  {
+   "id": "a4e89305d2d4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Agent integration platform adoption; agentic architecture and leadership transfer, but integration platform and director scope are unevidenced."
+  },
+  {
+   "id": "d35b9b804289",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Director-level role with unclear scope; Iman's suite leadership applies, but director seniority and the product area are unevidenced."
+  },
+  {
+   "id": "fb68a1d4c423",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Cloud infrastructure platform; only technical decision experience transfers, no infrastructure or cloud evidence."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Data storage platform for AI agents at principal level; RAG architecture helps slightly, no infrastructure evidence."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Marketing website journeys and experimentation; product ownership and web applications relate, but growth and A/B testing are unevidenced."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1646,
+     "quote": "Defined the model selection framework",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "AI platform vision with evaluation and knowledge primitives matches Iman's RAG, evaluation and model-selection work; fintech is new."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI-driven compliance automation; evaluation, guardrails and team lead experience transfer, but financial crime domain is unevidenced."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI customer support automation with agent handoffs; GenAI and leadership transfer, but support and retention domain is unevidenced."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Money movement controls and reliability; leadership applies, but no payments rails or financial controls evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1444,
+     "quote": "Won and implemented the product suite",
+     "ach": "ACH-075"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Travel Rule and payments network growth; go-to-market experience loosely relates, no payments or blockchain evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Fraud and risk products with ML partners; evaluation work relates, but no fraud or risk product evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Consumer trading conversion and experiments; product ownership transfers, but no consumer trading or experimentation evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Workforce capacity across agentic and human workers; agentic product design relates, but workforce management is unevidenced."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Conversations and agent workflow architecture; agentic email and UX decisions transfer, but principal scope and CPaaS are unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Customer service SaaS with AI; GenAI product ownership transfers, but service desk domain is unevidenced."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Zero-to-one medical grants application; Iman's zero-to-one and discovery work fit, but grants management is unevidenced."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "rationale": "Medical inquiry product with response automation; pharma GenAI content experience applies, but medical inquiry workflows are unevidenced."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva Vault",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "SAP integration strategy for Veeva Quality; integration trade-offs relate, but no ERP or quality evidence."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Analyst)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Agentic decisioning platform foundations; AI architecture and technical decisions transfer, but financial services is unevidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1599,
+     "quote": "pull the suite out of the pre-GenAI world",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 1791,
+     "quote": "Conducted discovery interviews with HCPs",
+     "ach": "ACH-100"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "lifted client satisfaction (PSAT)",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Consumer lending cross-product journeys; discovery and roadmap work transfers, but no consumer finance evidence."
+  }
+ ]
+}
