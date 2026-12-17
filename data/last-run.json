@@ -1,6 +1,10 @@
 {
-  "runAt": "2026-12-17T07:33:24.168Z",
+  "runAt": "2026-12-17T18:31:46.229Z",
   "failures": [
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+    },
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
@@ -10,20 +14,12 @@
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "welcometothejungle",
+      "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
-    },
-    {
-      "source": "welcometothejungle",
-      "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -33,95 +29,95 @@
   "sourceCounts": {
     "greenhouse": 219,
     "ashby": 57,
-    "workable": 0,
     "lever": 92,
+    "workable": 0,
     "smartrecruiters": 3,
     "rippling": 17,
-    "workday": 4,
+    "workday": 19,
     "remotive": 0,
-    "jobicy": 16,
+    "himalayas": 4,
     "workingnomads": 0,
-    "himalayas": 1,
-    "arbeitnow": 27,
-    "jobspresso": 3,
+    "arbeitnow": 21,
+    "weworkremotely": 80,
     "remoteok": 0,
-    "mindtheproduct": 2,
+    "jobicy": 12,
+    "jobspresso": 3,
+    "mindtheproduct": 4,
     "ycjobs": 24,
     "aijobs": 0,
-    "weworkremotely": 80,
-    "wellfound": 24,
+    "wellfound": 27,
     "builtin": 2,
-    "foundit": 0,
+    "shine": 9,
     "lennysjobs": 0,
     "iimjobs": 0,
     "hirist": 0,
-    "shine": 9,
-    "jsearch": 18
+    "foundit": 0,
+    "jsearch": 17
   },
-  "sponsorRows": 142537,
+  "sponsorRows": 142551,
   "atsDetection": {
-    "companies": 92,
+    "companies": 96,
     "detected": 92,
-    "ms": 0
+    "ms": 3599
   },
-  "totalFetched": 598,
-  "corpus": 13338,
+  "totalFetched": 610,
+  "corpus": 13494,
   "sourcesOk": 26,
   "invalid": 0,
-  "matched": 269,
+  "matched": 274,
   "dedupRemoved": 63,
-  "newListings": 16,
-  "aboveThreshold": 1,
+  "newListings": 12,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "a0690a80872c",
-      "title": "Senior Product Manager, AI-Native Customer Insights & Feedback",
-      "employer": "Salesforce",
-      "total_score": 0.3
+      "id": "23fd5d66ad58",
+      "title": "Senior Product Manager, Derivatives",
+      "employer": "Coinbase",
+      "total_score": 0.4
     },
     {
-      "id": "a3d9b4df4996",
-      "title": "Senior Product Manager (Credit Cards) - Canada",
-      "employer": "NerdWallet",
-      "total_score": 0.23
+      "id": "3d35bd905173",
+      "title": "Senior Product Manager, Containers",
+      "employer": "Cloudflare",
+      "total_score": 0.35
     },
     {
-      "id": "5f168775103d",
-      "title": "Senior Product Manager (Credit Cards)",
-      "employer": "NerdWallet",
-      "total_score": 0.23
+      "id": "af30efa1b78f",
+      "title": "Senior Director of Product, Growth & Monetization",
+      "employer": "Mural",
+      "total_score": 0.28
     },
     {
-      "id": "1f24c805b136",
-      "title": "Director, Product Communications and Special Projects",
-      "employer": "Amplify",
-      "total_score": 0.23
+      "id": "acb554444f64",
+      "title": "Principal Product Manager, Flow Studio (GenAI Products)",
+      "employer": "Autodesk",
+      "total_score": 0.28
     },
     {
-      "id": "90cc1f56f83f",
-      "title": "Senior Product Manager, Fraud & Risk",
-      "employer": "Tala",
-      "total_score": 0.23
+      "id": "8d224f5ccf48",
+      "title": "Principal Product Manager &#8211; Partner Ecosystems",
+      "employer": "Constant Contact",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 16,
-    "updated": 190
+    "appended": 12,
+    "updated": 199
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 6,
-  "backlog": 224,
+  "pendingApprovals": 14,
+  "backlog": 255,
   "assetsToReview": 0,
-  "pendingActions": 6,
+  "pendingActions": 14,
   "stageMs": {
-    "visa": 2357,
-    "company_discovery": 87,
-    "ats_fetch": 13915,
-    "boards": 7735,
-    "signals": 1062,
-    "google": 3468
+    "visa": 50435,
+    "company_discovery": 1315,
+    "ats_fetch": 38179,
+    "boards": 10755,
+    "signals": 2765,
+    "google": 3580
   },
-  "durationMs": 28631,
-  "requests": 180
+  "durationMs": 107035,
+  "requests": 579
 }

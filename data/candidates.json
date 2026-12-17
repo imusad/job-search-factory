@@ -11917,5 +11917,209 @@
     ],
     "nominated_at": "2026-12-16T21:51:00.471Z",
     "description": "SalesJack | Software Engineer, Senior Software Engineer, Staff Software Engineer | Toronto, ON | HYBRID (3 days&#x2F;week in office) | CA$130K-CA$240K + equity SalesJack builds AI sales software for b"
+  },
+  {
+    "name": "Typewise",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "website": "https://typewise.app",
+    "description": "Customer service AI that resolves requests end-to-end.",
+    "funding_stage": "series_a",
+    "ats_slug": "typewise"
+  },
+  {
+    "name": "Cifrato",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "website": "https://cifrato.ai",
+    "description": "AI Accountant for Accounting Firms",
+    "funding_stage": "series_a",
+    "ats_slug": "cifrato"
+  },
+  {
+    "name": "Bug Scouts",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Agents map every user journey and hunt for hidden bugs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Vocci",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Turn conversations into tasks for Claude or Codex\n Discussion \n |\n Link"
+  },
+  {
+    "name": "LayerPx",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "From messy ideas to a plan tree for solo or team work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ateve",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Search built for AI Agents for a fraction of the cost of Exa\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Caramel-2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "A free, open source voice model that sounds very human\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Search Everything by Context.dev",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "One API for web, papers, news, people, and companies\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SideChime",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Find your next customers in social conversations\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Clueso AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Edit any video by chatting\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Metergraph Fine Tuned Models",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Fine-tune open-weight models on your production traces\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini Live 1 & Gemini Live Duplex 1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Real-time AI that sees, listens and speaks simultaneously\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini Decision 2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Faster multimodal decisions, tied #1 on AA Decision Index\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Mailspring 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "An email client you can reshape with a sentence\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hermes Mobile",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "The official Hermes Agent app for iOS and Android\n Discussion \n |\n Link"
+  },
+  {
+    "name": "InferCloud",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "Provisioning and connecting local AI inference\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Madiroom Studio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "AI multitrack MIDI studio for DAWs, Synth V & Suno Cover\n Discussion \n |\n Link"
+  },
+  {
+    "name": "EvalRouter by Kimpton",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-17T18:32:37.895Z",
+    "description": "One platform to run, compare and automate AI evals\n Discussion \n |\n Link"
   }
 ]
