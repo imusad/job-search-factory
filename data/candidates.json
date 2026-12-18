@@ -12121,5 +12121,426 @@
     ],
     "nominated_at": "2026-12-17T18:32:37.895Z",
     "description": "One platform to run, compare and automate AI evals\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Canary Technologies",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "website": "https://www.canarytechnologies.com",
+    "description": "The hospitality AI platform powering 20,000+ hotels worldwide",
+    "funding_stage": "series_a",
+    "ats_slug": "canary-technologies"
+  },
+  {
+    "name": "Radiq",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Radiq spots the work you repeat and builds the automation\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Copostr",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Get a ton of content scheduled, from one AI interview\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Inflow AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Bring AI to every text field for context aware output\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Dex Orchestration",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Ship analytics to production, at the speed of agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "FindMeProfit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Your second set of eyes at every garage sale.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Revolte 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Your always-on software factory. You approve what ships.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "OpenQodex",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Open source AI code review with your own AI subscription\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ulpaso",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Make a song with AI and edit it track by track\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Agentcall",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Your AI agents join meetings and speak 90+ languages\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Neural Canvas",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "AI draws as it talks. You change what happens next.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sprocket",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "AI agent for building hardware products\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Habit Spatial",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "RL environments that train AI on 3D CAD and real physics\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Aura",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Pendant that remembers your deliverables and gets them done\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Murshid Browser",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "An open-source Arc alternative with WebBrain AI in ⌘T\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hebbian RUA",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "The fastest, simplest way to control robots with AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Snap by Brila",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Build a website from a single video of your business\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Infinomni",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Easily create and edit realistic 3D simulation environments\n Discussion \n |\n Link"
+  },
+  {
+    "name": "FeatureTape",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Automate your products videos with prompts E2E!\n Discussion \n |\n Link"
+  },
+  {
+    "name": "B8Grid",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Source control for parallel AI coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cubicles",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "A world for builders to showcase, explore, and connect\n Discussion \n |\n Link"
+  },
+  {
+    "name": "KADS",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Turn your AI into a top 1% performance marketer\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Heedeo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Stop free trial abuse without asking users for a card\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Wandeo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Your end-to-end AI director for product videos\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Nabbra",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Clearer speech for people with hearing loss, on your phone\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MAO",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "MAO is a desktop app for multi-agent coding\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Yakatale",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Build-A-Bear for your kid's Yoto card icons\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Bombastra",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Build shared worlds with ChatGPT and Astra 6.3\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gesit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Hands, eyes and ears for any AI app, and for accessibility\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Proto-Mind",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Turn a screen recording into a prototype you can try in chat\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Termexo Server",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Phone terminal for agents on servers that can't reach npm\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Spitball",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Turn team brainstorms into working prototypes\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Suzu Transcribe",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Turn a song into sheet music for every instrument\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ichi Go",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "From a prompt to a 3D house and permit plans\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gamabl",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Play and make 3D games by chatting\n Discussion \n |\n Link"
+  },
+  {
+    "name": "TinySearch",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Web search API built for agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "NanoCorp",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "AI agents that build, launch and run your online business\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hintora",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-18T18:13:49.827Z",
+    "description": "Talk on facetime with an AI that can see your screen\n Discussion \n |\n Link"
   }
 ]

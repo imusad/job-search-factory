@@ -1,9 +1,17 @@
 {
-  "runAt": "2026-12-18T06:56:43.269Z",
+  "runAt": "2026-12-18T18:13:41.326Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
+    },
+    {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "source": "workday:IQVIA",
@@ -12,22 +20,6 @@
     {
       "source": "ashby:Rollstack",
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
-    },
-    {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "source": "workable:Hugging Face",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    {
-      "source": "workable:Jasper",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
     },
     {
       "source": "instahyre",
@@ -48,93 +40,94 @@
   ],
   "sourceCounts": {
     "greenhouse": 220,
-    "ashby": 55,
-    "lever": 92,
+    "ashby": 56,
+    "lever": 97,
+    "workable": 0,
     "smartrecruiters": 3,
-    "workday": 4,
+    "workday": 6,
     "remotive": 0,
-    "himalayas": 3,
-    "weworkremotely": 80,
-    "arbeitnow": 19,
-    "jobicy": 7,
-    "remoteok": 0,
-    "jobspresso": 1,
+    "himalayas": 4,
+    "jobicy": 6,
     "workingnomads": 0,
-    "mindtheproduct": 5,
+    "remoteok": 1,
+    "arbeitnow": 17,
+    "weworkremotely": 81,
+    "jobspresso": 2,
+    "mindtheproduct": 4,
     "ycjobs": 24,
-    "wellfound": 27,
-    "builtin": 2,
-    "aijobs": 0,
     "shine": 9,
+    "wellfound": 24,
     "lennysjobs": 0,
+    "aijobs": 0,
+    "builtin": 2,
     "iimjobs": 0,
     "hirist": 0,
     "jsearch": 18
   },
-  "sponsorRows": 142551,
+  "sponsorRows": 142566,
   "atsDetection": {
-    "companies": 92,
-    "detected": 92,
-    "ms": 1
+    "companies": 100,
+    "detected": 93,
+    "ms": 755
   },
-  "totalFetched": 569,
-  "corpus": 12759,
-  "sourcesOk": 23,
+  "totalFetched": 574,
+  "corpus": 12770,
+  "sourcesOk": 24,
   "invalid": 0,
   "matched": 248,
-  "dedupRemoved": 62,
-  "newListings": 11,
-  "aboveThreshold": 3,
+  "dedupRemoved": 61,
+  "newListings": 15,
+  "aboveThreshold": 8,
   "top": [
     {
-      "id": "827fe715ddb1",
-      "title": "Senior Product Manager, Authentication",
-      "employer": "GitLab",
-      "total_score": 0.3733
+      "id": "b5798bfabf4f",
+      "title": "Director of Product Management, Salesforce Core CRM Platform",
+      "employer": "Salesforce",
+      "total_score": 0.275
     },
     {
-      "id": "415797fba978",
-      "title": "Director of Product",
-      "employer": "Veracity Insurance",
-      "total_score": 0.2633
+      "id": "d8a4a20db41d",
+      "title": "Senior Product Manager",
+      "employer": "Wolters Kluwer",
+      "total_score": 0.255
     },
     {
-      "id": "9d4d7c3128dc",
-      "title": "Director, Product",
-      "employer": "Teamworks",
-      "total_score": 0.2633
+      "id": "2c8be44998ed",
+      "title": "Lead Product Manager, Fan Experience",
+      "employer": "SeatGeek",
+      "total_score": 0.255
     },
     {
-      "id": "c0c7fa59072b",
-      "title": "Senior Product Manager, Software",
-      "employer": "Riverlane",
-      "total_score": 0.2133
+      "id": "bf78c8455af4",
+      "title": "Senior Product Manager",
+      "employer": "Vanilla Technologies",
+      "total_score": 0.255
     },
     {
-      "id": "5bf186131998",
-      "title": "Industry Specialist- Senior Product Manager",
-      "employer": "UiPath",
-      "total_score": 0.2133
+      "id": "78f75fe4112f",
+      "title": "Senior Product Manager - AI Services",
+      "employer": "CDW",
+      "total_score": 0.255
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 175
+    "appended": 15,
+    "updated": 172
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 12,
-  "backlog": 258,
+  "pendingApprovals": 20,
+  "backlog": 268,
   "assetsToReview": 0,
-  "pendingActions": 12,
+  "pendingActions": 20,
   "stageMs": {
-    "visa": 1390,
-    "company_discovery": 75,
-    "ats_fetch": 61234,
-    "boards": 12039,
-    "signals": 1097,
-    "google": 3214
+    "visa": 6979,
+    "company_discovery": 1639,
+    "ats_fetch": 9107,
+    "boards": 18225,
+    "signals": 3574,
+    "google": 3772
   },
-  "durationMs": 79054,
-  "requests": 173
+  "durationMs": 43306,
+  "requests": 557
 }
