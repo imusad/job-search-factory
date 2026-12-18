@@ -1,0 +1,1865 @@
+{
+ "generated_at": "2026-12-18T08:07:15Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Crypto exchange international market PM; limited fintech/regulatory evidence, only transferable product ownership and compliance-minded AI governance."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Agent platform principal role matches agentic architecture and evaluation experience; infrastructure and developer-platform ownership not evidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Web experience PM at enterprise SaaS; suite ownership and authoring web apps transfer, no growth or web-experimentation evidence."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Authentication for developer platform; some AI-agent product work transfers, but identity and security domain is not evidenced."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Billing and monetization platform; licence-revenue ownership partially relevant, no billing-engine or platform evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Security product role; technical product decisions transfer, but threat-protection domain experience is absent."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Veeva senior PM with AI emphasis in life sciences; strong GenAI product and pharma MarTech overlap."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Campaign management in life sciences; approved-email authoring suite and pharma marketing experience match closely."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Digital asset management for pharma marketing; content pipeline, approved-content and MLR workflows match strongly."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Entity resolution on OpenData; life-sciences data domain adjacent, little data-matching evidence beyond technical product work."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Lab information systems; Veeva and regulated-pharma context helps, but laboratory domain experience is not recorded."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Patient CRM with LLM features in life sciences; pharma CRM and GenAI experience match, patient-engagement domain is adjacent."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.2,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "PromoMats promotional-content review with AI; pharma content, MLR workflows and GenAI evidence closely match."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Vault CRM for Med Tech; Veeva CRM tooling and pharma marketing transfer, medical-device domain not evidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Vault CRM service center with AI and email; pharma CRM and email platform experience partially match."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Vault CRM Suite with AI; product-suite leadership, Veeva CRM familiarity and pharma GenAI align well."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Vault platform access control; Vault integration experience helps, security and permissions product work not evidenced."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Quality management system for life sciences; regulated-process awareness transfers, QMS domain experience is absent."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Clinical operations software; pharma context helps but clinical-trial domain evidence is missing."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Veeva Labs innovation role; pharma and AI experience partly relevant, but scope and requirements are thinly evidenced."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Communications API platform; email platform and compliance experience adjacent, no developer API product ownership recorded."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Payments authorization optimization; no payments or experimentation-at-scale evidence beyond general product ownership."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Support experience with AI features; GenAI product and evaluation transfer, customer-support domain not evidenced."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Technology partnerships director role; suite go-to-market partly relevant, partner and ecosystem management not evidenced."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Cloud infrastructure for web platform; AI product experience transfers, infrastructure ownership is not evidenced."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Embedded AI experiences at legal AI company; GenAI product, guardrails and enterprise delivery align, legal domain absent."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Group PM for AI foundations; strong GenAI platform and evaluation evidence, fintech domain and group-level scale partly evidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Compliance automation with AI agents; regulated-content AI governance transfers, financial compliance domain is not evidenced."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI-driven customer engagement; GenAI and email product evidence match, fintech domain is absent."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Money movement group PM; no payments or crypto rails evidence, only general product and team leadership."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Derivatives trading product; no trading or exchange domain evidence, limited transferable product skills."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Payments network platform; platform and integration decisions transfer, payments domain is not evidenced."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 318,
+     "quote": "Release-risk gatekeeping before customer communication",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Risk product at crypto exchange; AI safety and governance partly transfer, financial risk domain absent."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Consumer trading product; no consumer fintech or trading evidence beyond general product ownership."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Workforce management with generative AI; AI product experience transfers, workforce-management domain not evidenced."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Medical grants management; pharma medical-affairs context adjacent, no grants or compliance-workflow evidence."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into com",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Medical inquiry workflow; pharma content workflows and GenAI answer-generation experience partly transfer."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "SAP ERP integrations for pharma; integration trade-off experience helps, ERP domain not evidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 356,
+     "quote": "Suite strategy: three workflows merged into one AI-native wo",
+     "ach": "ACH-087"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    }
+   ],
+   "rationale": "Generic SaaS senior PM with AI; suite ownership and GenAI transfer, little product-specific evidence."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI decisioning platform; agent architecture and evaluation experience transfer, risk-decisioning domain not evidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Consumer lending core experience with AI; GenAI product evidence transfers, lending domain is absent."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Threat intelligence product; no security-domain evidence, only general technical product work."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Browser automation for AI agents; agentic architecture partly relevant, browser infrastructure ownership absent."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Serverless developer platform; AI product experience adjacent, developer-platform ownership not evidenced."
+  },
+  {
+   "id": "3d35bd905173",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Containers infrastructure product; no infrastructure evidence, only general technical product decisions."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Data primitives for platform; RAG and vector-database scoping help, storage-product ownership not evidenced."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "New database product; vector-database strategy work partly transfers, database product ownership not evidenced."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Observability product; LLM observability exposure is minor, no observability product evidence."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 373,
+     "quote": "Middleware to Veeva Vault for the security architecture",
+     "ach": "ACH-104"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Dashboards for security configuration; limited UX and platform evidence, security domain absent."
+  },
+  {
+   "id": "bcbd5b6a418a",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Payments company PM role with AI; GenAI evidence transfers, payments domain experience absent."
+  }
+ ]
+}
