@@ -1,6 +1,10 @@
 {
-  "runAt": "2026-12-17T18:31:46.229Z",
+  "runAt": "2026-12-18T06:56:43.269Z",
   "failures": [
+    {
+      "source": "rippling:Rippling",
+      "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
+    },
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
@@ -10,16 +14,32 @@
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workable:Hugging Face",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
+    },
+    {
+      "source": "workable:Jasper",
+      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
+    },
+    {
+      "source": "instahyre",
+      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
     {
       "source": "welcometothejungle",
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "instahyre",
-      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -27,97 +47,94 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 219,
-    "ashby": 57,
+    "greenhouse": 220,
+    "ashby": 55,
     "lever": 92,
-    "workable": 0,
     "smartrecruiters": 3,
-    "rippling": 17,
-    "workday": 19,
+    "workday": 4,
     "remotive": 0,
-    "himalayas": 4,
-    "workingnomads": 0,
-    "arbeitnow": 21,
+    "himalayas": 3,
     "weworkremotely": 80,
+    "arbeitnow": 19,
+    "jobicy": 7,
     "remoteok": 0,
-    "jobicy": 12,
-    "jobspresso": 3,
-    "mindtheproduct": 4,
+    "jobspresso": 1,
+    "workingnomads": 0,
+    "mindtheproduct": 5,
     "ycjobs": 24,
-    "aijobs": 0,
     "wellfound": 27,
     "builtin": 2,
+    "aijobs": 0,
     "shine": 9,
     "lennysjobs": 0,
     "iimjobs": 0,
     "hirist": 0,
-    "foundit": 0,
-    "jsearch": 17
+    "jsearch": 18
   },
   "sponsorRows": 142551,
   "atsDetection": {
-    "companies": 96,
+    "companies": 92,
     "detected": 92,
-    "ms": 3599
+    "ms": 1
   },
-  "totalFetched": 610,
-  "corpus": 13494,
-  "sourcesOk": 26,
+  "totalFetched": 569,
+  "corpus": 12759,
+  "sourcesOk": 23,
   "invalid": 0,
-  "matched": 274,
-  "dedupRemoved": 63,
-  "newListings": 12,
-  "aboveThreshold": 4,
+  "matched": 248,
+  "dedupRemoved": 62,
+  "newListings": 11,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "23fd5d66ad58",
-      "title": "Senior Product Manager, Derivatives",
-      "employer": "Coinbase",
-      "total_score": 0.4
+      "id": "827fe715ddb1",
+      "title": "Senior Product Manager, Authentication",
+      "employer": "GitLab",
+      "total_score": 0.3733
     },
     {
-      "id": "3d35bd905173",
-      "title": "Senior Product Manager, Containers",
-      "employer": "Cloudflare",
-      "total_score": 0.35
+      "id": "415797fba978",
+      "title": "Director of Product",
+      "employer": "Veracity Insurance",
+      "total_score": 0.2633
     },
     {
-      "id": "af30efa1b78f",
-      "title": "Senior Director of Product, Growth & Monetization",
-      "employer": "Mural",
-      "total_score": 0.28
+      "id": "9d4d7c3128dc",
+      "title": "Director, Product",
+      "employer": "Teamworks",
+      "total_score": 0.2633
     },
     {
-      "id": "acb554444f64",
-      "title": "Principal Product Manager, Flow Studio (GenAI Products)",
-      "employer": "Autodesk",
-      "total_score": 0.28
+      "id": "c0c7fa59072b",
+      "title": "Senior Product Manager, Software",
+      "employer": "Riverlane",
+      "total_score": 0.2133
     },
     {
-      "id": "8d224f5ccf48",
-      "title": "Principal Product Manager &#8211; Partner Ecosystems",
-      "employer": "Constant Contact",
-      "total_score": 0.18
+      "id": "5bf186131998",
+      "title": "Industry Specialist- Senior Product Manager",
+      "employer": "UiPath",
+      "total_score": 0.2133
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 12,
-    "updated": 199
+    "appended": 11,
+    "updated": 175
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 14,
-  "backlog": 255,
+  "pendingApprovals": 12,
+  "backlog": 258,
   "assetsToReview": 0,
-  "pendingActions": 14,
+  "pendingActions": 12,
   "stageMs": {
-    "visa": 50435,
-    "company_discovery": 1315,
-    "ats_fetch": 38179,
-    "boards": 10755,
-    "signals": 2765,
-    "google": 3580
+    "visa": 1390,
+    "company_discovery": 75,
+    "ats_fetch": 61234,
+    "boards": 12039,
+    "signals": 1097,
+    "google": 3214
   },
-  "durationMs": 107035,
-  "requests": 579
+  "durationMs": 79054,
+  "requests": 173
 }
