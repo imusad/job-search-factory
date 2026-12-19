@@ -1,25 +1,21 @@
 {
-  "runAt": "2026-12-18T18:13:41.326Z",
+  "runAt": "2026-12-19T06:42:28.388Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "ashby:Rollstack",
+      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
-      "source": "ashby:Rollstack",
-      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "instahyre",
@@ -30,104 +26,101 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 220,
+    "greenhouse": 222,
     "ashby": 56,
-    "lever": 97,
     "workable": 0,
     "smartrecruiters": 3,
-    "workday": 6,
+    "lever": 97,
+    "workday": 12,
     "remotive": 0,
-    "himalayas": 4,
-    "jobicy": 6,
+    "himalayas": 2,
     "workingnomads": 0,
-    "remoteok": 1,
-    "arbeitnow": 17,
     "weworkremotely": 81,
+    "remoteok": 1,
+    "jobicy": 6,
     "jobspresso": 2,
-    "mindtheproduct": 4,
+    "arbeitnow": 28,
     "ycjobs": 24,
+    "mindtheproduct": 2,
+    "aijobs": 0,
     "shine": 9,
     "wellfound": 24,
-    "lennysjobs": 0,
-    "aijobs": 0,
     "builtin": 2,
+    "foundit": 0,
     "iimjobs": 0,
+    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 18
+    "jsearch": 16
   },
   "sponsorRows": 142566,
   "atsDetection": {
-    "companies": 100,
+    "companies": 93,
     "detected": 93,
-    "ms": 755
+    "ms": 1
   },
-  "totalFetched": 574,
-  "corpus": 12770,
-  "sourcesOk": 24,
+  "totalFetched": 587,
+  "corpus": 12967,
+  "sourcesOk": 25,
   "invalid": 0,
-  "matched": 248,
-  "dedupRemoved": 61,
+  "matched": 265,
+  "dedupRemoved": 68,
   "newListings": 15,
-  "aboveThreshold": 8,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "b5798bfabf4f",
-      "title": "Director of Product Management, Salesforce Core CRM Platform",
+      "id": "780de513d3e0",
+      "title": "Senior Product Manager",
       "employer": "Salesforce",
-      "total_score": 0.275
+      "total_score": 0.4
     },
     {
-      "id": "d8a4a20db41d",
-      "title": "Senior Product Manager",
-      "employer": "Wolters Kluwer",
-      "total_score": 0.255
+      "id": "90ee9753a885",
+      "title": "Senior Product Manager, Salesforce Platform",
+      "employer": "Salesforce",
+      "total_score": 0.3
     },
     {
-      "id": "2c8be44998ed",
-      "title": "Lead Product Manager, Fan Experience",
-      "employer": "SeatGeek",
-      "total_score": 0.255
+      "id": "2aace37babc9",
+      "title": "Head of Product Engagement, User Ops",
+      "employer": "OpenAI",
+      "total_score": 0.2723
     },
     {
-      "id": "bf78c8455af4",
-      "title": "Senior Product Manager",
-      "employer": "Vanilla Technologies",
-      "total_score": 0.255
+      "id": "4981554e002e",
+      "title": "Senior Product Manager, Cross Sell",
+      "employer": "Ethos",
+      "total_score": 0.23
     },
     {
-      "id": "78f75fe4112f",
-      "title": "Senior Product Manager - AI Services",
-      "employer": "CDW",
-      "total_score": 0.255
+      "id": "1a2b67b16c62",
+      "title": "Senior Product Manager - Remote",
+      "employer": "Uken Games",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 15,
-    "updated": 172
+    "updated": 182
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 20,
-  "backlog": 268,
+  "pendingApprovals": 10,
+  "backlog": 245,
   "assetsToReview": 0,
-  "pendingActions": 20,
+  "pendingActions": 10,
   "stageMs": {
-    "visa": 6979,
-    "company_discovery": 1639,
-    "ats_fetch": 9107,
-    "boards": 18225,
-    "signals": 3574,
-    "google": 3772
+    "visa": 2369,
+    "company_discovery": 106,
+    "ats_fetch": 11684,
+    "boards": 8239,
+    "signals": 2671,
+    "google": 3488
   },
-  "durationMs": 43306,
-  "requests": 557
+  "durationMs": 28565,
+  "requests": 186
 }
