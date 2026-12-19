@@ -11,15 +11,15 @@
     },
     "twilio|principal product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|group product manager ai foundations": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|group product manager compliance automation": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|group product manager core infrastructure reliability": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -27,11 +27,11 @@
     },
     "coinbase|group product manager customer engagement experience": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|group product manager money movement": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -43,15 +43,15 @@
     },
     "coinbase|senior product manager payments trust network": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|senior product manager risk": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|senior product manager simple trading": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|senior product manager workspace and multi user": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -75,11 +75,11 @@
     },
     "stripe|product lead payments": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "stripe|product lead support experience": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "datadog|director product design": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -87,11 +87,11 @@
     },
     "datadog|group product manager code security": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "datadog|senior director product management platforms": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "datadog|senior product manager agent observability": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -99,11 +99,11 @@
     },
     "datadog|senior product manager application performance monitoring": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "datadog|senior product manager chat video and collaboration integrations": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "datadog|senior product manager feature flagging": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -119,11 +119,11 @@
     },
     "cloudflare|senior product manager agentic search": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager cloudflare workers": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager email security": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -131,11 +131,11 @@
     },
     "cloudflare|senior product manager new database product": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager observability": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager signals data products": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -147,11 +147,11 @@
     },
     "cloudflare|senior product manager zero day protection": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager dashboards configuration": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "notion|ai product manager growth marketing": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -171,11 +171,11 @@
     },
     "elastic|principal product manager security pricing and packaging security solutions": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "elastic|senior director of product management endpoint security xdr": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "elastic|senior director of product marketing observability": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -187,7 +187,7 @@
     },
     "elastic|senior product manager self service cloud": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "elastic|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -195,43 +195,43 @@
     },
     "databricks|senior product manager compute platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager databricks ai": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager databricks free edition": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager databricks repos": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager data engineering": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager data governance": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager employee experience": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager lakebase lakehouse": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior product manager lakeflow": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "databricks|senior technology partner director product partnerships": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "rippling|director product marketing": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -287,7 +287,7 @@
     },
     "freshworks|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "spotify|principal product manager audio and media playback": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -327,35 +327,35 @@
     },
     "mongodb|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mongodb|senior product manager developer and agentic experience": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mongodb|senior product manager marketing ai": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mongodb|senior product manager order to cash": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mongodb|senior product manager technical services engineering": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "webflow|senior product manager cloud infrastructure": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "asana|lead product manager apis and mcp": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "asana|lead product manager enterprise services management": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "asana|senior product manager ai studio": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -363,15 +363,15 @@
     },
     "intercom|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "intercom|staff ai product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|director product communications": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|director product manager okta identity threat detection and response products": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -387,15 +387,15 @@
     },
     "okta|senior product manager ai products": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|senior product manager auth0": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|senior product manager auth0 ai and identity products": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|senior product manager cloud infrastructure": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -411,7 +411,7 @@
     },
     "okta|senior product manager okta identity governance": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okta|senior product manager policies": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -419,19 +419,19 @@
     },
     "veeva|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager ai agent": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager campaign manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager digital asset management": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager falcon writer": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -439,59 +439,59 @@
     },
     "veeva|senior product manager lims": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager medical inquiry": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager patient crm": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager promomats": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager sap erp integrations": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager vault crm med tech": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager vault crm service center": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager vault crm suite": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager vault platform access control": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager vault qms": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager veeva clinical operations": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager veeva labs": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "harvey|senior product manager embedded experiences": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "harvey|api product lead": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -539,19 +539,19 @@
     },
     "pylon|lead product manager customer experience": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "pylon|lead product manager capital markets pricing": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "pylon|lead product manager api platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "pylon|lead product manager agent platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "reducto|head of product engineering": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -563,7 +563,7 @@
     },
     "legora|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "probably genetic|product lead": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -571,15 +571,15 @@
     },
     "luminai|senior product manager platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "luminai|senior product manager applied ai": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "taktile|senior product manager platform": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "permitflow|head of product operations": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -587,7 +587,7 @@
     },
     "thinkific|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-11-27T09:55:02.567Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "revenuecat|senior product manager user acquisition": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -607,7 +607,7 @@
     },
     "6sense|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "oportun|senior director of product management": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -619,11 +619,11 @@
     },
     "vahan (s19)|director of product": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "instrumentl (s16)|head of product": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "saturn (s24)|lead product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -631,23 +631,23 @@
     },
     "gosats (w22)|senior product manager cards payments": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "solo (w21)|head of product": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "roe (w24)|head of product management": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "gogograndparent (s16)|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adentris (p25)|director of product rcm services healthcare": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "vouch (s19)|senior product manager ai pod": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -655,11 +655,11 @@
     },
     "middesk (w19)|group product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "karat financial (w20)|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "asha health (f24)|head of product ai": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -715,15 +715,15 @@
     },
     "full-time|ai product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|group product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|senior product manager": {
       "first_seen": "2026-11-25T07:18:39.814Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|lead product manager card products": {
       "first_seen": "2026-11-25T07:18:39.814Z",
@@ -763,35 +763,35 @@
     },
     "juicebox|growth product lead": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "latent|senior product manager": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "prosper|senior product manager core experience": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mercury|head of product personal banking": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mercury|head of product business banking": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "oportun|senior product manager": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "metamask|senior product manager universal kyc": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "wrike|senior product manager ai platform ecosystem": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "upstart|director of product machine learning decisioning platforms": {
       "first_seen": "2026-11-25T07:37:25.419Z",
@@ -803,15 +803,15 @@
     },
     "clover health|director of product clover r d": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "zoominfo technologies|principal product manager person data": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "smartsheet|senior product manager field systems": {
       "first_seen": "2026-11-25T07:37:25.419Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "tebra|senior product manager": {
       "first_seen": "2026-11-25T07:37:25.419Z",
@@ -867,7 +867,7 @@
     },
     "alternative payments|senior product manager": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "swayable|ai product manager": {
       "first_seen": "2026-11-25T10:07:45.470Z",
@@ -879,15 +879,15 @@
     },
     "adobe|director product manager": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|principal product manager": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|principal product manager firefly builder": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|principal product manager firefly ui": {
       "first_seen": "2026-11-25T10:07:45.470Z",
@@ -899,19 +899,19 @@
     },
     "adobe|principal product manager ai brand visibility": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|senior product manager ai brand visibility": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|pro design principal product manager growth": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|principal product manager agentic governance marketing advertising": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|senior product manager customer journey engagement platform": {
       "first_seen": "2026-11-25T10:07:45.470Z",
@@ -919,7 +919,7 @@
     },
     "adobe|senior product manager chief accounting office": {
       "first_seen": "2026-11-25T10:07:45.470Z",
-      "last_seen": "2026-12-17T18:31:46.229Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "adobe|director of product communications": {
       "first_seen": "2026-11-25T10:07:45.470Z",
@@ -1167,7 +1167,7 @@
     },
     "coinbase|senior product manager workforce management": {
       "first_seen": "2026-11-25T22:38:13.164Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "nvidia|senior product manager digital twin automation and robotics": {
       "first_seen": "2026-11-25T22:38:13.164Z",
@@ -1243,7 +1243,7 @@
     },
     "roku|senior product manager generative ai for tv ads": {
       "first_seen": "2026-11-26T05:55:31.713Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "winwire|senior product manager": {
       "first_seen": "2026-11-26T05:55:31.713Z",
@@ -1383,7 +1383,7 @@
     },
     "jeeves|head of product platform growth spend management": {
       "first_seen": "2026-11-26T22:28:12.000Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|group product manager investor experience": {
       "first_seen": "2026-11-26T22:28:12.000Z",
@@ -1491,7 +1491,7 @@
     },
     "trm labs|lead product manager": {
       "first_seen": "2026-11-27T22:09:54.003Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "jeeves|senior product manager credit": {
       "first_seen": "2026-11-27T22:09:54.003Z",
@@ -1571,15 +1571,15 @@
     },
     "okx|principal product manager simple trading growth retention": {
       "first_seen": "2026-11-28T21:06:58.626Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "okx|principal product manager professional trading tools experience": {
       "first_seen": "2026-11-28T21:06:58.626Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "docker|principal product manager sandboxes": {
       "first_seen": "2026-11-28T21:06:58.626Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "relativity|group product manager": {
       "first_seen": "2026-11-28T21:06:58.626Z",
@@ -1619,7 +1619,7 @@
     },
     "beyondtrust|senior product manager": {
       "first_seen": "2026-11-29T09:03:58.707Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "primordial soup|senior product manager generative ai tools for creators": {
       "first_seen": "2026-11-29T09:03:58.707Z",
@@ -1631,11 +1631,11 @@
     },
     "ewor|space tech co founder head of product": {
       "first_seen": "2026-11-29T21:24:00.540Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "ewor|medtech co founder head of product": {
       "first_seen": "2026-11-29T21:24:00.540Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "ewor|mobility co founder head of product": {
       "first_seen": "2026-11-29T21:24:00.540Z",
@@ -1643,11 +1643,11 @@
     },
     "ewor|healthtech co founder head of product": {
       "first_seen": "2026-11-29T21:24:00.540Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "ewor|logistics co founder head of product": {
       "first_seen": "2026-11-29T21:24:00.540Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "rapidai|senior product manager": {
       "first_seen": "2026-11-29T21:24:00.540Z",
@@ -1655,7 +1655,7 @@
     },
     "maven clinic|senior product manager growth": {
       "first_seen": "2026-11-29T21:24:00.540Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|senior product manager rights royalties modernization": {
       "first_seen": "2026-11-29T21:24:00.540Z",
@@ -1687,11 +1687,11 @@
     },
     "affirm|director product management": {
       "first_seen": "2026-11-30T10:14:04.222Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "concord|senior product manager product manager product executive": {
       "first_seen": "2026-11-30T10:14:04.222Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "meril|senior product manager medical devices": {
       "first_seen": "2026-11-30T10:14:04.222Z",
@@ -1715,7 +1715,7 @@
     },
     "cloudflare|senior product manager workers ai": {
       "first_seen": "2026-12-01T04:00:14.298Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "spotify|senior product manager core experience playback": {
       "first_seen": "2026-12-01T04:00:14.298Z",
@@ -1723,7 +1723,7 @@
     },
     "veeva|senior product manager entity resolution": {
       "first_seen": "2026-12-01T04:00:14.298Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "salesforce|senior product manager agentexchange buyer experience": {
       "first_seen": "2026-12-01T04:00:14.298Z",
@@ -1859,11 +1859,11 @@
     },
     "tavily|senior product manager vertical search": {
       "first_seen": "2026-12-02T11:54:33.358Z",
-      "last_seen": "2026-12-02T23:02:57.255Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "tavily|senior product manager search infrastructure": {
       "first_seen": "2026-12-02T11:54:33.358Z",
-      "last_seen": "2026-12-02T23:02:57.255Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "tripadvisor|senior product manager": {
       "first_seen": "2026-12-02T11:54:33.358Z",
@@ -1935,15 +1935,15 @@
     },
     "dropbox|senior product manager web experience": {
       "first_seen": "2026-12-02T23:02:57.255Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|principal senior product manager threat intel": {
       "first_seen": "2026-12-02T23:02:57.255Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veeva|senior product manager medical grants management": {
       "first_seen": "2026-12-02T23:02:57.255Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "yipitdata|group product manager investor experience": {
       "first_seen": "2026-12-02T23:02:57.255Z",
@@ -2059,7 +2059,7 @@
     },
     "pinterest|senior product manager ads quality delivery": {
       "first_seen": "2026-12-03T15:58:49.116Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "instacart|principal product manager ads quality": {
       "first_seen": "2026-12-03T15:58:49.116Z",
@@ -2079,15 +2079,15 @@
     },
     "relativity|group product manager ai for legal": {
       "first_seen": "2026-12-03T15:58:49.116Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "welyk|ai product manager": {
       "first_seen": "2026-12-03T15:58:49.116Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mednet|head of product": {
       "first_seen": "2026-12-04T02:18:56.459Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "taxfix|ai product manager people intelligence apps": {
       "first_seen": "2026-12-04T02:18:56.459Z",
@@ -2115,11 +2115,11 @@
     },
     "broccoli ai (w22)|senior product manager": {
       "first_seen": "2026-12-04T02:18:56.459Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "stripe|product lead authorization boost": {
       "first_seen": "2026-12-04T21:31:57.195Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "asurint|head of product management employment": {
       "first_seen": "2026-12-04T21:31:57.195Z",
@@ -2175,7 +2175,7 @@
     },
     "salesforce|director product management hunter": {
       "first_seen": "2026-12-05T09:30:14.806Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "lifelancer|director product offering development": {
       "first_seen": "2026-12-05T09:30:14.806Z",
@@ -2203,7 +2203,7 @@
     },
     "mercury|senior product manager business lending": {
       "first_seen": "2026-12-05T09:30:14.806Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "deutsche telekom digital labs|group product manager": {
       "first_seen": "2026-12-05T09:30:14.806Z",
@@ -2247,11 +2247,11 @@
     },
     "mercury|senior product manager fraud": {
       "first_seen": "2026-12-05T21:22:03.991Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "reveleer|senior product manager clinical intelligence": {
       "first_seen": "2026-12-05T21:22:03.991Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "trm labs|director of product onchain compliance": {
       "first_seen": "2026-12-05T21:22:03.991Z",
@@ -2259,7 +2259,7 @@
     },
     "nvidia|senior product manager ai inference dynamo": {
       "first_seen": "2026-12-06T09:11:24.268Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "nvidia|senior product manager accelerated physics libraries": {
       "first_seen": "2026-12-06T09:11:24.268Z",
@@ -2291,7 +2291,7 @@
     },
     "maven clinic|senior product manager": {
       "first_seen": "2026-12-06T09:11:24.268Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "coinbase|senior product manager ai enabled workforce operations": {
       "first_seen": "2026-12-06T09:11:24.268Z",
@@ -2299,7 +2299,7 @@
     },
     "arize ai|senior ai product manager evals annotations": {
       "first_seen": "2026-12-06T09:11:24.268Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "trading 212|senior product manager": {
       "first_seen": "2026-12-06T21:24:12.030Z",
@@ -2319,7 +2319,7 @@
     },
     "sonymusicentertainment|senior product manager data platform pdego": {
       "first_seen": "2026-12-06T21:24:12.030Z",
-      "last_seen": "2026-12-07T10:13:43.635Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "orbem|head of product compliance": {
       "first_seen": "2026-12-06T21:24:12.030Z",
@@ -2335,7 +2335,7 @@
     },
     "insight global (united states)|ai product manager strategy llm tools growth": {
       "first_seen": "2026-12-06T21:24:12.030Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "vontier|senior product manager north america": {
       "first_seen": "2026-12-07T10:13:43.635Z",
@@ -2367,7 +2367,7 @@
     },
     "upstart|senior product manager": {
       "first_seen": "2026-12-07T10:13:43.635Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "tradl ai|product lead": {
       "first_seen": "2026-12-07T10:13:43.635Z",
@@ -2415,7 +2415,7 @@
     },
     "latent (w23)|senior product manager": {
       "first_seen": "2026-12-08T03:04:17.240Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "nutanix|senior product manager nutanix hybrid cloud 7 12 years": {
       "first_seen": "2026-12-08T03:04:17.240Z",
@@ -2427,7 +2427,7 @@
     },
     "coinbase|senior product manager international": {
       "first_seen": "2026-12-08T12:05:57.287Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "walmart - internal|": {
       "first_seen": "2026-12-08T12:05:57.287Z",
@@ -2495,7 +2495,7 @@
     },
     "cloudflare|senior product manager wallets": {
       "first_seen": "2026-12-09T00:12:33.862Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "rippling|product lead benefits marketplace": {
       "first_seen": "2026-12-09T00:12:33.862Z",
@@ -2503,7 +2503,7 @@
     },
     "trm labs|senior product manager data product integrations": {
       "first_seen": "2026-12-09T00:12:33.862Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "pliant|head of product growth eu uk remote": {
       "first_seen": "2026-12-09T00:12:33.862Z",
@@ -2607,7 +2607,7 @@
     },
     "figma|director product management design systems": {
       "first_seen": "2026-12-10T04:21:22.508Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "oura health|senior product manager movement physical health": {
       "first_seen": "2026-12-10T04:21:22.508Z",
@@ -2639,7 +2639,7 @@
     },
     "gitlab|senior product manager billing engine platforms monetization": {
       "first_seen": "2026-12-10T15:42:46.368Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "nvidia|senior product manager local ai evaluation": {
       "first_seen": "2026-12-10T15:42:46.368Z",
@@ -2675,7 +2675,7 @@
     },
     "bitwarden|senior product manager admin msp": {
       "first_seen": "2026-12-11T06:42:13.830Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "tremendous|senior product manager": {
       "first_seen": "2026-12-11T06:42:13.830Z",
@@ -2735,7 +2735,7 @@
     },
     "dropbox|principal product manager tigris agent cloud": {
       "first_seen": "2026-12-11T16:51:47.348Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "iqvia|senior product manager measurement optimization": {
       "first_seen": "2026-12-11T16:51:47.348Z",
@@ -2743,7 +2743,7 @@
     },
     "mongodb|senior product manager analytics engine": {
       "first_seen": "2026-12-12T06:39:12.787Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "salesforce|senior product manager hyperforce platform": {
       "first_seen": "2026-12-12T06:39:12.787Z",
@@ -2763,7 +2763,7 @@
     },
     "reddit|senior product manager finance technology": {
       "first_seen": "2026-12-12T06:39:12.787Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "prolific|product lead": {
       "first_seen": "2026-12-12T06:39:12.787Z",
@@ -2827,15 +2827,15 @@
     },
     "ewor|ai infrastructure co founder head of product": {
       "first_seen": "2026-12-13T05:18:15.311Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "lattice|staff ai product manager": {
       "first_seen": "2026-12-13T05:18:15.311Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|principal product manager": {
       "first_seen": "2026-12-13T05:18:15.311Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "full-time|principal product manager ai solutions": {
       "first_seen": "2026-12-13T05:18:15.311Z",
@@ -2879,11 +2879,11 @@
     },
     "intercom|principal product manager": {
       "first_seen": "2026-12-14T16:02:23.781Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "legora|senior product manager in house product": {
       "first_seen": "2026-12-14T16:02:23.781Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "kraken|senior product manager 8211 kyt travel rule": {
       "first_seen": "2026-12-14T16:02:23.781Z",
@@ -2939,7 +2939,7 @@
     },
     "elastic|principal product manager": {
       "first_seen": "2026-12-15T10:54:24.637Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "kestra technologies|senior product manager": {
       "first_seen": "2026-12-15T10:54:24.637Z",
@@ -2971,7 +2971,7 @@
     },
     "crossfit|director product design": {
       "first_seen": "2026-12-15T20:40:47.130Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "alphapet ventures|senior product manager": {
       "first_seen": "2026-12-15T20:40:47.130Z",
@@ -3039,7 +3039,7 @@
     },
     "salesforce|senior manager director product management agent fabric adoption": {
       "first_seen": "2026-12-16T06:41:12.653Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "spread group|senior product manager": {
       "first_seen": "2026-12-16T06:41:12.653Z",
@@ -3051,11 +3051,11 @@
     },
     "cloudflare|senior product manager browser run": {
       "first_seen": "2026-12-16T12:42:38.819Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager data primitives": {
       "first_seen": "2026-12-16T12:42:38.819Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "starlims|senior product manager": {
       "first_seen": "2026-12-16T12:42:38.819Z",
@@ -3115,7 +3115,7 @@
     },
     "finastra|senior product manager": {
       "first_seen": "2026-12-16T21:50:58.146Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "the hartford|senior product manager": {
       "first_seen": "2026-12-16T21:50:58.146Z",
@@ -3135,7 +3135,7 @@
     },
     "salesforce|senior product manager ai native customer insights feedback": {
       "first_seen": "2026-12-17T07:33:24.168Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "nerdwallet|senior product manager canada": {
       "first_seen": "2026-12-17T07:33:24.168Z",
@@ -3179,11 +3179,11 @@
     },
     "alphacom systems and solutions pvt|senior product manager digital transformation enterprise platforms": {
       "first_seen": "2026-12-17T07:33:24.168Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "avaya|senior product manager": {
       "first_seen": "2026-12-17T07:33:24.168Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "stryker|senior product manager": {
       "first_seen": "2026-12-17T07:33:24.168Z",
@@ -3199,11 +3199,11 @@
     },
     "coinbase|senior product manager derivatives": {
       "first_seen": "2026-12-17T18:31:46.229Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "cloudflare|senior product manager containers": {
       "first_seen": "2026-12-17T18:31:46.229Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "zeal network|senior product manager": {
       "first_seen": "2026-12-17T18:31:46.229Z",
@@ -3247,7 +3247,7 @@
     },
     "gitlab|senior product manager authentication": {
       "first_seen": "2026-12-18T06:56:43.269Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "veracity insurance|director of product": {
       "first_seen": "2026-12-18T06:56:43.269Z",
@@ -3255,7 +3255,7 @@
     },
     "alohi|senior product manager": {
       "first_seen": "2026-12-18T06:56:43.269Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "clearbank|senior product manager accounts foundation": {
       "first_seen": "2026-12-18T06:56:43.269Z",
@@ -3279,7 +3279,7 @@
     },
     "rajveer enterprises|senior product manager product development": {
       "first_seen": "2026-12-18T06:56:43.269Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "jll|senior product manager": {
       "first_seen": "2026-12-18T06:56:43.269Z",
@@ -3287,23 +3287,23 @@
     },
     "gac solutions|senior product manager ai for sourcing": {
       "first_seen": "2026-12-18T06:56:43.269Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "mongodb|director product management": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "canary technologies|director of product connectivity": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "canary technologies|director of product digital guest journey": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "salesforce|director of product management salesforce core crm platform": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "wolters kluwer|senior product manager": {
       "first_seen": "2026-12-18T18:13:41.326Z",
@@ -3319,11 +3319,11 @@
     },
     "cdw|senior product manager ai services": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "brandenburger liner gmbh & co. kg|senior product manager in schlauchliner": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "hellofresh|director of product development strategy": {
       "first_seen": "2026-12-18T18:13:41.326Z",
@@ -3339,11 +3339,11 @@
     },
     "finom|senior product manager": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "the nielsen company|senior product manager gracenote sports": {
       "first_seen": "2026-12-18T18:13:41.326Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "marqeta|lead product manager 8211 stablecoins": {
       "first_seen": "2026-12-18T18:13:41.326Z",
@@ -3351,19 +3351,19 @@
     },
     "stripe|product lead terminal hardware": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "openai|head of product engagement user ops": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "salesforce|senior product manager salesforce platform": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "salesforce|senior product manager": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "ethos|senior product manager cross sell": {
       "first_seen": "2026-12-19T06:42:28.388Z",
@@ -3375,39 +3375,55 @@
     },
     "hi rasmus|senior product manager integrations": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "consensys|senior product manager universal kyc": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "proof|principal product manager fraud and risk": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "recorded future|senior product manager digital risk protection takedowns": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "ewor|b2b co founder head of product": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "hubvisory|lead senior product manager h f": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "moresons|senior product manager": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "pinnacleu|senior product manager": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
     },
     "gac solutions|senior product manager with ai need locals of wa location": {
       "first_seen": "2026-12-19T06:42:28.388Z",
-      "last_seen": "2026-12-19T06:42:28.388Z"
+      "last_seen": "2026-12-19T17:43:58.034Z"
+    },
+    "zeal network|senior product manager back office": {
+      "first_seen": "2026-12-19T17:43:58.034Z",
+      "last_seen": "2026-12-19T17:43:58.034Z"
+    },
+    "life360|senior director product ads": {
+      "first_seen": "2026-12-19T17:43:58.034Z",
+      "last_seen": "2026-12-19T17:43:58.034Z"
+    },
+    "teamworks|senior product manager": {
+      "first_seen": "2026-12-19T17:43:58.034Z",
+      "last_seen": "2026-12-19T17:43:58.034Z"
+    },
+    "replicant|remote senior product manager conversational ai llms": {
+      "first_seen": "2026-12-19T17:43:58.034Z",
+      "last_seen": "2026-12-19T17:43:58.034Z"
     }
   },
   "pm_counts": {
@@ -3623,6 +3639,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 6
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 6
       }
     ],
     "Figma": [
@@ -3836,6 +3856,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 4
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 4
       }
     ],
@@ -4051,6 +4075,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 5
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 5
       }
     ],
     "Coinbase": [
@@ -4264,6 +4292,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 19
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 19
       }
     ],
@@ -4479,6 +4511,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 6
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 6
       }
     ],
     "Anthropic": [
@@ -4692,6 +4728,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 9
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 9
       }
     ],
@@ -4907,6 +4947,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 43
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 43
       }
     ],
     "Datadog": [
@@ -5120,6 +5164,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 10
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 10
       }
     ],
@@ -5335,6 +5383,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Cloudflare": [
@@ -5548,6 +5600,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 16
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 16
       }
     ],
@@ -5763,6 +5819,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 2
       }
     ],
     "Notion": [
@@ -5976,6 +6036,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -6191,6 +6255,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 5
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 5
       }
     ],
     "OpenAI": [
@@ -6404,6 +6472,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 12
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 12
       }
     ],
@@ -6619,6 +6691,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 2
       }
     ],
     "Elastic": [
@@ -6832,6 +6908,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 15
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 15
       }
     ],
@@ -7047,6 +7127,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 28
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 28
       }
     ],
     "Palantir": [
@@ -7260,6 +7344,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -7677,6 +7765,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 3
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 3
       }
     ],
     "Zapier": [
@@ -7890,6 +7982,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -8105,6 +8201,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Spotify": [
@@ -8318,6 +8418,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -8533,6 +8637,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Remote": [
@@ -8746,6 +8854,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -8961,6 +9073,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 18
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 18
       }
     ],
     "Miro": [
@@ -9174,6 +9290,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -9389,6 +9509,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 2
       }
     ],
     "Asana": [
@@ -9602,6 +9726,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 7
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 7
       }
     ],
@@ -9817,6 +9945,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 12
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 12
       }
     ],
     "Perplexity": [
@@ -10030,6 +10162,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 6
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 6
       }
     ],
@@ -10245,6 +10381,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 8
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 8
       }
     ],
     "Veeva": [
@@ -10458,6 +10598,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 93
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 93
       }
     ],
@@ -10673,6 +10817,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 5
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 5
       }
     ],
     "Scale AI": [
@@ -10886,6 +11034,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 6
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 6
       }
     ],
@@ -11101,6 +11253,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "ServiceNow": [
@@ -11314,6 +11470,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -11529,6 +11689,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Topline Pro": [
@@ -11742,6 +11906,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -11957,6 +12125,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Pylon": [
@@ -12170,6 +12342,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 5
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 5
       }
     ],
@@ -12385,6 +12561,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Reducto": [
@@ -12598,6 +12778,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -12813,6 +12997,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 1
       }
     ],
     "Juro": [
@@ -13026,6 +13214,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -13241,6 +13433,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Legora": [
@@ -13454,6 +13650,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 5
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 5
       }
     ],
@@ -13669,6 +13869,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Verse Medical": [
@@ -13882,6 +14086,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -14097,6 +14305,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Luminai": [
@@ -14310,6 +14522,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 2
       }
     ],
@@ -14525,6 +14741,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 1
       }
     ],
     "Camber": [
@@ -14738,6 +14958,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -14953,6 +15177,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "PermitFlow": [
@@ -15166,6 +15394,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -15381,6 +15613,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "PostEra": [
@@ -15595,6 +15831,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Spade": [
@@ -15804,6 +16044,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -16015,6 +16259,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 2
       }
     ],
     "Infisical": [
@@ -16224,6 +16472,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -16435,6 +16687,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Latent": [
@@ -16644,6 +16900,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 2
       }
     ],
@@ -16855,6 +17115,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Tennr": [
@@ -17064,6 +17328,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -17275,6 +17543,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Arini": [
@@ -17484,6 +17756,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -17695,6 +17971,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Tamarind Bio": [
@@ -17904,6 +18184,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -18115,6 +18399,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Codes Health": [
@@ -18324,6 +18612,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -18535,6 +18827,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "AfterQuery": [
@@ -18744,6 +19040,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 1
       }
     ],
@@ -18955,6 +19255,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Prosper": [
@@ -19165,6 +19469,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 2
       }
     ],
     "Salesforce": [
@@ -19350,6 +19658,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 7
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 7
       }
     ],
@@ -19557,6 +19869,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Mastra": [
@@ -19762,6 +20078,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -19969,6 +20289,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 1
       }
     ],
     "Polymath": [
@@ -20174,6 +20498,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -20527,6 +20855,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Swayable": [
@@ -20732,6 +21064,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 0
       }
     ],
@@ -20939,6 +21275,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Hatch": [
@@ -21145,6 +21485,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Adobe": [
@@ -21234,6 +21578,10 @@
       },
       {
         "at": "2026-12-17T18:31:46.229Z",
+        "count": 15
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 15
       }
     ],
@@ -21597,6 +21945,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Jasper": [
@@ -21779,6 +22131,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Mednet": [
@@ -21913,6 +22269,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 1
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 1
       }
     ],
     "Orbit": [
@@ -22039,6 +22399,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Parallel": [
@@ -22117,6 +22481,10 @@
       {
         "at": "2026-12-19T06:42:28.388Z",
         "count": 0
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
+        "count": 0
       }
     ],
     "Canary Technologies": [
@@ -22126,6 +22494,10 @@
       },
       {
         "at": "2026-12-19T06:42:28.388Z",
+        "count": 2
+      },
+      {
+        "at": "2026-12-19T17:43:58.034Z",
         "count": 2
       }
     ]
@@ -23844,6 +24216,11 @@
       "platform": null,
       "config": null,
       "checked_at": "2026-12-18T18:13:41.326Z"
+    },
+    "ABBYY FineParser": {
+      "platform": null,
+      "config": null,
+      "checked_at": "2026-12-19T17:43:58.034Z"
     }
   },
   "company_flags": {},
@@ -24218,7 +24595,14 @@
       "matched": 265,
       "new": 15,
       "ms": 28561
+    },
+    {
+      "at": "2026-12-19T17:43:58.034Z",
+      "fetched": 593,
+      "matched": 265,
+      "new": 4,
+      "ms": 30687
     }
   ],
-  "last_discovery": "2026-12-18T18:13:41.326Z"
+  "last_discovery": "2026-12-19T17:43:58.034Z"
 }

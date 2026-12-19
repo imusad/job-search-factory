@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-19T06:42:28.388Z",
+  "runAt": "2026-12-19T17:43:58.034Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -10,12 +10,12 @@
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -33,94 +33,88 @@
   "sourceCounts": {
     "greenhouse": 222,
     "ashby": 56,
+    "lever": 97,
     "workable": 0,
     "smartrecruiters": 3,
-    "lever": 97,
-    "workday": 12,
+    "workday": 24,
     "remotive": 0,
-    "himalayas": 2,
-    "workingnomads": 0,
-    "weworkremotely": 81,
-    "remoteok": 1,
+    "himalayas": 0,
+    "weworkremotely": 80,
+    "arbeitnow": 24,
     "jobicy": 6,
     "jobspresso": 2,
-    "arbeitnow": 28,
+    "workingnomads": 0,
     "ycjobs": 24,
+    "remoteok": 1,
     "mindtheproduct": 2,
-    "aijobs": 0,
-    "shine": 9,
+    "lennysjobs": 0,
     "wellfound": 24,
+    "aijobs": 0,
     "builtin": 2,
     "foundit": 0,
+    "shine": 10,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
     "jsearch": 16
   },
   "sponsorRows": 142566,
   "atsDetection": {
-    "companies": 93,
+    "companies": 94,
     "detected": 93,
-    "ms": 1
+    "ms": 508
   },
-  "totalFetched": 587,
-  "corpus": 12967,
+  "totalFetched": 593,
+  "corpus": 12943,
   "sourcesOk": 25,
   "invalid": 0,
   "matched": 265,
-  "dedupRemoved": 68,
-  "newListings": 15,
-  "aboveThreshold": 3,
+  "dedupRemoved": 63,
+  "newListings": 4,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "780de513d3e0",
-      "title": "Senior Product Manager",
-      "employer": "Salesforce",
-      "total_score": 0.4
-    },
-    {
-      "id": "90ee9753a885",
-      "title": "Senior Product Manager, Salesforce Platform",
-      "employer": "Salesforce",
-      "total_score": 0.3
-    },
-    {
-      "id": "2aace37babc9",
-      "title": "Head of Product Engagement, User Ops",
-      "employer": "OpenAI",
-      "total_score": 0.2723
-    },
-    {
-      "id": "4981554e002e",
-      "title": "Senior Product Manager, Cross Sell",
-      "employer": "Ethos",
+      "id": "8a315c356940",
+      "title": "Senior Director, Product, Ads",
+      "employer": "Life360",
       "total_score": 0.23
     },
     {
-      "id": "1a2b67b16c62",
-      "title": "Senior Product Manager - Remote",
-      "employer": "Uken Games",
+      "id": "523eb7a8e3e2",
+      "title": "Senior Product Manager (Performance)",
+      "employer": "Teamworks",
       "total_score": 0.23
+    },
+    {
+      "id": "61e6b2ad3c29",
+      "title": "Senior Product Manager – Back Office (f/m/d)",
+      "employer": "Zeal Network",
+      "total_score": 0.08
+    },
+    {
+      "id": "cdaa339d7577",
+      "title": "Remote Senior Product Manager - Conversational AI & LLMs",
+      "employer": "Replicant",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 15,
-    "updated": 182
+    "appended": 4,
+    "updated": 198
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 10,
-  "backlog": 245,
+  "backlog": 243,
   "assetsToReview": 0,
   "pendingActions": 10,
   "stageMs": {
-    "visa": 2369,
-    "company_discovery": 106,
-    "ats_fetch": 11684,
-    "boards": 8239,
-    "signals": 2671,
-    "google": 3488
+    "visa": 1355,
+    "company_discovery": 1188,
+    "ats_fetch": 13960,
+    "boards": 9146,
+    "signals": 1506,
+    "google": 3528
   },
-  "durationMs": 28565,
-  "requests": 186
+  "durationMs": 30690,
+  "requests": 530
 }
