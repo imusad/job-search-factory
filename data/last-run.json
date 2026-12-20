@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-19T17:43:58.034Z",
+  "runAt": "2026-12-20T06:51:12.707Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -18,12 +18,20 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
     {
       "source": "welcometothejungle",
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
+    },
+    {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
@@ -33,88 +41,93 @@
   "sourceCounts": {
     "greenhouse": 222,
     "ashby": 56,
-    "lever": 97,
     "workable": 0,
     "smartrecruiters": 3,
-    "workday": 24,
+    "lever": 97,
+    "workday": 9,
     "remotive": 0,
-    "himalayas": 0,
-    "weworkremotely": 80,
-    "arbeitnow": 24,
-    "jobicy": 6,
-    "jobspresso": 2,
     "workingnomads": 0,
-    "ycjobs": 24,
+    "himalayas": 1,
+    "weworkremotely": 79,
+    "jobicy": 6,
+    "jobspresso": 1,
+    "arbeitnow": 34,
     "remoteok": 1,
     "mindtheproduct": 2,
-    "lennysjobs": 0,
-    "wellfound": 24,
+    "ycjobs": 24,
+    "wellfound": 25,
     "aijobs": 0,
     "builtin": 2,
-    "foundit": 0,
-    "shine": 10,
+    "shine": 12,
+    "lennysjobs": 0,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 16
+    "jsearch": 15
   },
   "sponsorRows": 142566,
   "atsDetection": {
-    "companies": 94,
+    "companies": 93,
     "detected": 93,
-    "ms": 508
+    "ms": 0
   },
-  "totalFetched": 593,
-  "corpus": 12943,
-  "sourcesOk": 25,
+  "totalFetched": 589,
+  "corpus": 12747,
+  "sourcesOk": 24,
   "invalid": 0,
   "matched": 265,
-  "dedupRemoved": 63,
-  "newListings": 4,
+  "dedupRemoved": 66,
+  "newListings": 13,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "8a315c356940",
-      "title": "Senior Director, Product, Ads",
-      "employer": "Life360",
+      "id": "443197251606",
+      "title": "Sr Product Manager - Connected Devices",
+      "employer": "Motive",
       "total_score": 0.23
     },
     {
-      "id": "523eb7a8e3e2",
-      "title": "Senior Product Manager (Performance)",
-      "employer": "Teamworks",
-      "total_score": 0.23
+      "id": "20f5aaa09a7b",
+      "title": "Senior Product Manager, Software Delivery",
+      "employer": "Comind",
+      "total_score": 0.18
     },
     {
-      "id": "61e6b2ad3c29",
-      "title": "Senior Product Manager – Back Office (f/m/d)",
-      "employer": "Zeal Network",
+      "id": "2ed7a8f23b0f",
+      "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
+      "employer": "planetlabs",
       "total_score": 0.08
     },
     {
-      "id": "cdaa339d7577",
-      "title": "Remote Senior Product Manager - Conversational AI & LLMs",
-      "employer": "Replicant",
+      "id": "9176e9b304d8",
+      "title": "Senior product manager",
+      "employer": "Seccl",
+      "total_score": 0.08
+    },
+    {
+      "id": "0489a919d715",
+      "title": "Senior Product Manager - Product Roadmap, Product Vision, Product Strategy",
+      "employer": "Shine.com",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 4,
-    "updated": 198
+    "appended": 13,
+    "updated": 186
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 10,
-  "backlog": 243,
+  "pendingApprovals": 3,
+  "backlog": 242,
   "assetsToReview": 0,
-  "pendingActions": 10,
+  "pendingActions": 3,
   "stageMs": {
-    "visa": 1355,
-    "company_discovery": 1188,
-    "ats_fetch": 13960,
-    "boards": 9146,
-    "signals": 1506,
-    "google": 3528
+    "visa": 1343,
+    "company_discovery": 120,
+    "ats_fetch": 6615,
+    "boards": 6871,
+    "signals": 2395,
+    "google": 2555
   },
-  "durationMs": 30690,
-  "requests": 530
+  "durationMs": 19910,
+  "requests": 162
 }
