@@ -12663,5 +12663,104 @@
     ],
     "nominated_at": "2026-12-19T17:44:00.519Z",
     "description": "Each GTM task as an AI tool\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Helmo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Your coding agents, in the MacBook notch\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hue",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Test your AI agent in simulated Gmail, Slack and more\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Perch",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Your AI coding agents, in the Mac notch\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tarry",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "A personal assistant that runs the AI on your own PC\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Fish Audio Realtime1-Mini",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Open-weight full-duplex voice agent with 77 ms latency\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Codetik",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Small apps for big ideas\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Aureum",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Talk to satellites. Track what’s really happening on Earth.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Morgen MCP",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Plan your day by asking Claude or ChatGPT\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ZizkaDB",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-20T17:51:59.955Z",
+    "description": "Open-source compliance database for AI agents\n Discussion \n |\n Link"
   }
 ]
