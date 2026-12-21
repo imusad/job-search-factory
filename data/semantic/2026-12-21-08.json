@@ -1,0 +1,120 @@
+{
+ "generated_at": "2026-12-21T08:07:01Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "My product suite earned Indegene USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech and India trading product ownership absent; only generic product ownership, revenue and cross-functional leadership transfer."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 598,
+     "quote": "Shared an agentic-guardrails specification",
+     "ach": "ACH-017"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 598,
+     "quote": "Shared an agentic-guardrails specification",
+     "ach": "ACH-017"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "No authentication or identity standards experience; agentic guardrails and product ownership transfer, domain is developer platform security."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 423,
+     "quote": "My product suite earned Indegene USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 456,
+     "quote": "Email platform delivered about USD 598K in client cost savings",
+     "ach": "ACH-069"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 423,
+     "quote": "My product suite earned Indegene USD 4M+ in SaaS licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 456,
+     "quote": "Email platform delivered about USD 598K in client cost savings",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "No usage-based billing or metering experience; licence revenue and cost-savings metrics show only adjacent commercial ownership."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 598,
+     "quote": "Shared an agentic-guardrails specification",
+     "ach": "ACH-017"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 598,
+     "quote": "Shared an agentic-guardrails specification",
+     "ach": "ACH-017"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "No security or zero-day protection product background; AI product ownership and guardrails partially transfer."
+  }
+ ]
+}
