@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-20T17:51:57.796Z",
+  "runAt": "2026-12-21T07:37:49.341Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -10,16 +10,16 @@
       "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -37,88 +37,94 @@
   "sourceCounts": {
     "greenhouse": 221,
     "ashby": 56,
-    "lever": 97,
     "workable": 0,
+    "lever": 97,
     "smartrecruiters": 3,
     "workday": 9,
     "remotive": 0,
-    "workingnomads": 0,
-    "weworkremotely": 79,
-    "jobicy": 8,
-    "remoteok": 2,
-    "himalayas": 2,
+    "himalayas": 4,
+    "arbeitnow": 36,
+    "jobicy": 9,
     "jobspresso": 1,
-    "arbeitnow": 37,
-    "mindtheproduct": 2,
+    "workingnomads": 0,
     "ycjobs": 24,
-    "aijobs": 0,
-    "shine": 12,
+    "remoteok": 2,
+    "mindtheproduct": 2,
+    "weworkremotely": 77,
+    "shine": 11,
     "wellfound": 27,
+    "aijobs": 0,
     "builtin": 2,
+    "lennysjobs": 0,
     "foundit": 0,
     "iimjobs": 0,
-    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 13
+    "jsearch": 14
   },
   "sponsorRows": 142566,
   "atsDetection": {
-    "companies": 96,
+    "companies": 93,
     "detected": 93,
-    "ms": 474
+    "ms": 0
   },
   "totalFetched": 595,
-  "corpus": 12777,
+  "corpus": 12771,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 263,
-  "dedupRemoved": 67,
-  "newListings": 4,
-  "aboveThreshold": 2,
+  "matched": 261,
+  "dedupRemoved": 65,
+  "newListings": 14,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "357f9e5ead0a",
-      "title": "Director of Product, Financial Platform",
-      "employer": "Dave",
-      "total_score": 0.33
+      "id": "d72af546828d",
+      "title": "Senior Product Manager, Growth Experimentation",
+      "employer": "Zicasso",
+      "total_score": 0.23
     },
     {
-      "id": "2f94df4e65a4",
-      "title": "Senior Product Manager",
-      "employer": "Cosuno",
-      "total_score": 0.33
+      "id": "668785d6e296",
+      "title": "Sr. Director of Product, Procurement",
+      "employer": "Fortive",
+      "total_score": 0.23
     },
     {
-      "id": "cb982c904699",
-      "title": "Director, Product Management",
-      "employer": "Shipstationglobal",
-      "total_score": 0.18
+      "id": "f9988924759d",
+      "title": "Senior Product Manager – Micro-Segmentation - Israel Remote",
+      "employer": "Akamai Technologies",
+      "total_score": 0.23
     },
     {
-      "id": "4d1339177a12",
-      "title": "Sr Product Manager - SRM Module (H/F)",
-      "employer": "Ivalua",
-      "total_score": 0.18
+      "id": "b2263d159c09",
+      "title": "Senior Product Manager – Cloud Segmentation - Israel Remote",
+      "employer": "Akamai Technologies",
+      "total_score": 0.23
+    },
+    {
+      "id": "61ac620fe090",
+      "title": "Senior Product Manager - CDI Paris - Theodo",
+      "employer": "Theodo",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 4,
-    "updated": 192
+    "appended": 14,
+    "updated": 182
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 9,
-  "backlog": 318,
+  "pendingApprovals": 1,
+  "backlog": 246,
   "assetsToReview": 0,
-  "pendingActions": 9,
+  "pendingActions": 1,
   "stageMs": {
-    "visa": 832,
-    "company_discovery": 1405,
-    "ats_fetch": 15270,
-    "boards": 18356,
-    "signals": 3081,
-    "google": 2426
+    "visa": 1751,
+    "company_discovery": 101,
+    "ats_fetch": 9688,
+    "boards": 50675,
+    "signals": 1282,
+    "google": 4061
   },
-  "durationMs": 41378,
-  "requests": 522
+  "durationMs": 67567,
+  "requests": 163
 }
