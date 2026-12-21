@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-21T07:37:49.341Z",
+  "runAt": "2026-12-21T21:45:16.034Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -30,101 +30,104 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
+    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 221,
+    "greenhouse": 224,
     "ashby": 56,
     "workable": 0,
-    "lever": 97,
     "smartrecruiters": 3,
-    "workday": 9,
+    "lever": 97,
+    "workday": 7,
     "remotive": 0,
-    "himalayas": 4,
-    "arbeitnow": 36,
-    "jobicy": 9,
-    "jobspresso": 1,
     "workingnomads": 0,
-    "ycjobs": 24,
-    "remoteok": 2,
-    "mindtheproduct": 2,
+    "himalayas": 3,
+    "jobspresso": 0,
     "weworkremotely": 77,
-    "shine": 11,
-    "wellfound": 27,
+    "jobicy": 10,
+    "arbeitnow": 31,
+    "mindtheproduct": 3,
+    "remoteok": 4,
     "aijobs": 0,
-    "builtin": 2,
+    "ycjobs": 24,
     "lennysjobs": 0,
-    "foundit": 0,
+    "wellfound": 25,
+    "builtin": 2,
     "iimjobs": 0,
+    "shine": 12,
     "hirist": 0,
-    "jsearch": 14
+    "jsearch": 12
   },
-  "sponsorRows": 142566,
+  "sponsorRows": 142482,
   "atsDetection": {
-    "companies": 93,
+    "companies": 100,
     "detected": 93,
-    "ms": 0
+    "ms": 1484
   },
-  "totalFetched": 595,
-  "corpus": 12771,
-  "sourcesOk": 25,
+  "totalFetched": 590,
+  "corpus": 12699,
+  "sourcesOk": 24,
   "invalid": 0,
-  "matched": 261,
-  "dedupRemoved": 65,
-  "newListings": 14,
-  "aboveThreshold": 0,
+  "matched": 263,
+  "dedupRemoved": 64,
+  "newListings": 11,
+  "aboveThreshold": 7,
   "top": [
     {
-      "id": "d72af546828d",
-      "title": "Senior Product Manager, Growth Experimentation",
-      "employer": "Zicasso",
-      "total_score": 0.23
+      "id": "b52bf86ab879",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "employer": "Elastic",
+      "total_score": 0.3
     },
     {
-      "id": "668785d6e296",
-      "title": "Sr. Director of Product, Procurement",
-      "employer": "Fortive",
-      "total_score": 0.23
+      "id": "e8bbeeb4e8ff",
+      "title": "Sr Product Manager - Internal Tools",
+      "employer": "BukuWarung",
+      "total_score": 0.28
     },
     {
-      "id": "f9988924759d",
-      "title": "Senior Product Manager – Micro-Segmentation - Israel Remote",
-      "employer": "Akamai Technologies",
-      "total_score": 0.23
+      "id": "076fff5a105f",
+      "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
+      "employer": "Syneos Health",
+      "total_score": 0.28
     },
     {
-      "id": "b2263d159c09",
-      "title": "Senior Product Manager – Cloud Segmentation - Israel Remote",
-      "employer": "Akamai Technologies",
-      "total_score": 0.23
+      "id": "45564591510c",
+      "title": "Director of Product, Marketplace",
+      "employer": "CookUnity",
+      "total_score": 0.28
     },
     {
-      "id": "61ac620fe090",
-      "title": "Senior Product Manager - CDI Paris - Theodo",
-      "employer": "Theodo",
-      "total_score": 0.08
+      "id": "c54c08fd91b5",
+      "title": "InstacartSenior/Principal Product Manager - ConsumerUnited States - RemoteRemoteFull-timeAdded todayVerified",
+      "employer": "Instacart",
+      "total_score": 0.28
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 14,
-    "updated": 182
+    "appended": 11,
+    "updated": 188
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 1,
-  "backlog": 246,
+  "pendingApprovals": 9,
+  "backlog": 287,
   "assetsToReview": 0,
-  "pendingActions": 1,
+  "pendingActions": 9,
   "stageMs": {
-    "visa": 1751,
-    "company_discovery": 101,
-    "ats_fetch": 9688,
-    "boards": 50675,
-    "signals": 1282,
-    "google": 4061
+    "visa": 1479,
+    "company_discovery": 1483,
+    "ats_fetch": 8604,
+    "boards": 8673,
+    "signals": 2686,
+    "google": 4570
   },
-  "durationMs": 67567,
-  "requests": 163
+  "durationMs": 27504,
+  "requests": 565
 }

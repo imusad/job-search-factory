@@ -12762,5 +12762,137 @@
     ],
     "nominated_at": "2026-12-20T17:51:59.955Z",
     "description": "Open-source compliance database for AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Pitch MCP",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Pull context from your tools and generate on-brand decks\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Year of Travel",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Your year of travel, drawn on a globe\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Raycast Agents",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Run Claude Code and Codex in one Mac app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AgentWeb",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "The action layer for agents across the signed-in web\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Foremerge",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Like Git before your agents write code - prevent conflicts\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SEO MCP by Screpy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Boski",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Text a shopper that buys, tracks and handles your returns\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gemini Helium",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Faster AI for everyday tasks and parallel agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Koji",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Talk to 100 customers this week without booking one call\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lake Browser",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Private iPhone browser where your data + AI stays on device\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Descript Expand Frame & Erase",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.872Z",
+    "description": "Reframe videos and remove objects without a reshoot\n Discussion \n |\n Link"
+  },
+  {
+    "name": "EmbeddingGemma for Biomedicine",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-21T21:45:18.873Z",
+    "description": "Google's open biomedical embeddings, from 270M parameters\n Discussion \n |\n Link"
   }
 ]
