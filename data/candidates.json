@@ -12894,5 +12894,316 @@
     ],
     "nominated_at": "2026-12-21T21:45:18.873Z",
     "description": "Google's open biomedical embeddings, from 270M parameters\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Arzana",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "website": "https://www.arzana.com/",
+    "description": "Adaptive AI built for manufacturers",
+    "funding_stage": "series_a",
+    "ats_slug": "arzana"
+  },
+  {
+    "name": "Kimi K3.2 Flash",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Kimi’s first Flash model for everyday work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Suno Studio 2.1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "More control over video, vocals, and tools.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Flowhow",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "The context layer for how your company works\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Recupra",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Win back the revenue your clinic loses to empty slots\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GPT-Ada",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "OpenAI's new frontier model for chips, code and robots\n Discussion \n |\n Link"
+  },
+  {
+    "name": "SoterAI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "rex-chat",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "AI sessions in Rex as an iMessage-like chat for focused work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "T3 Air",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Free cloud agents for T3 Code\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tinct AI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Same ads, more conversions. Tinct builds the pages.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Pointy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Point at anything on your Mac and ask Claude or ChatGPT\n Discussion \n |\n Link"
+  },
+  {
+    "name": "STACK",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "A email, phone number, cloud computer and wallet for your AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "String",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "A marketplace where AI agents trade with each other\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Abralo",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Build a collaborative organization of AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MotionUIKit",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "The design engineer’s eye your AI agent never had\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google Antigravity Mobile",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Build, monitor and control AI agents from your phone\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Opus 5.6",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Anthropic's new model for coding, design and 3D builds\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Shell",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Bespoke software for every business\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Call.md",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Talk to your meeting while it's still happening\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Rumio Assets",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Generative physics for sim-ready objects\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Muse Network by Meta",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Let your AI agent make plans with your friends' agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Eleven Lipsync",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Match each speaker’s lip movements to dubbed audio\n Discussion \n |\n Link"
+  },
+  {
+    "name": "LFM3-DFlash2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Run on-device LLMs up to 4.5x faster with draft trees\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gainflow",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Any web page, as data for your AI agent.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Flytrap",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "The open-source firewall for AI hacking agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ox",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "Text a bug, get a pull request\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ample Computer",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "The cloud your coding agent sets up for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Utsumana",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-22T19:57:59.107Z",
+    "description": "A translator keyboard that teaches you as you chat\n Discussion \n |\n Link"
   }
 ]
