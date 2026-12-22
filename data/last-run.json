@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-21T21:45:16.034Z",
+  "runAt": "2026-12-22T07:45:25.416Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -18,10 +18,6 @@
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
@@ -30,104 +26,101 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 224,
+    "greenhouse": 233,
     "ashby": 56,
     "workable": 0,
     "smartrecruiters": 3,
     "lever": 97,
-    "workday": 7,
+    "workday": 10,
     "remotive": 0,
     "workingnomads": 0,
-    "himalayas": 3,
+    "himalayas": 4,
+    "weworkremotely": 75,
+    "jobicy": 13,
     "jobspresso": 0,
-    "weworkremotely": 77,
-    "jobicy": 10,
-    "arbeitnow": 31,
-    "mindtheproduct": 3,
     "remoteok": 4,
-    "aijobs": 0,
+    "arbeitnow": 31,
+    "mindtheproduct": 8,
     "ycjobs": 24,
     "lennysjobs": 0,
+    "aijobs": 0,
     "wellfound": 25,
     "builtin": 2,
+    "foundit": 0,
     "iimjobs": 0,
-    "shine": 12,
     "hirist": 0,
-    "jsearch": 12
+    "shine": 11,
+    "jsearch": 14
   },
   "sponsorRows": 142482,
   "atsDetection": {
-    "companies": 100,
+    "companies": 93,
     "detected": 93,
-    "ms": 1484
+    "ms": 0
   },
-  "totalFetched": 590,
-  "corpus": 12699,
-  "sourcesOk": 24,
+  "totalFetched": 610,
+  "corpus": 12898,
+  "sourcesOk": 25,
   "invalid": 0,
-  "matched": 263,
-  "dedupRemoved": 64,
-  "newListings": 11,
-  "aboveThreshold": 7,
+  "matched": 275,
+  "dedupRemoved": 77,
+  "newListings": 8,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "b52bf86ab879",
+      "id": "d2563b9c95c7",
+      "title": "Principal Product Manager, AI Software Factory",
+      "employer": "GitLab",
+      "total_score": 0.37
+    },
+    {
+      "id": "287dd81b3e36",
+      "title": "Head of Product Success (North America, GTM)",
+      "employer": "Teamworks",
+      "total_score": 0.24
+    },
+    {
+      "id": "75288cf335dd",
       "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "employer": "Elastic",
-      "total_score": 0.3
+      "employer": "Referralsuseonly",
+      "total_score": 0.09
     },
     {
-      "id": "e8bbeeb4e8ff",
-      "title": "Sr Product Manager - Internal Tools",
-      "employer": "BukuWarung",
-      "total_score": 0.28
+      "id": "203d899ac1e3",
+      "title": "Senior Product Manager",
+      "employer": "Guidewire",
+      "total_score": 0.09
     },
     {
-      "id": "076fff5a105f",
-      "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
-      "employer": "Syneos Health",
-      "total_score": 0.28
-    },
-    {
-      "id": "45564591510c",
-      "title": "Director of Product, Marketplace",
-      "employer": "CookUnity",
-      "total_score": 0.28
-    },
-    {
-      "id": "c54c08fd91b5",
-      "title": "InstacartSenior/Principal Product Manager - ConsumerUnited States - RemoteRemoteFull-timeAdded todayVerified",
-      "employer": "Instacart",
-      "total_score": 0.28
+      "id": "4c6359d6d1ee",
+      "title": "Senior AI Product Manager – Agentic AI",
+      "employer": "JSG (Johnson Service Group, Inc.)",
+      "total_score": 0.09
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 188
+    "appended": 8,
+    "updated": 190
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 9,
-  "backlog": 287,
+  "pendingApprovals": 4,
+  "backlog": 257,
   "assetsToReview": 0,
-  "pendingActions": 9,
+  "pendingActions": 4,
   "stageMs": {
-    "visa": 1479,
-    "company_discovery": 1483,
-    "ats_fetch": 8604,
-    "boards": 8673,
-    "signals": 2686,
-    "google": 4570
+    "visa": 812,
+    "company_discovery": 96,
+    "ats_fetch": 13891,
+    "boards": 7460,
+    "signals": 2845,
+    "google": 2651
   },
-  "durationMs": 27504,
-  "requests": 565
+  "durationMs": 27766,
+  "requests": 172
 }
