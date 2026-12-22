@@ -1,0 +1,1880 @@
+{
+ "generated_at": "2026-12-22T08:07:19.243355+00:00",
+ "scores": [
+  {
+   "id": "8f96594754d0",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General senior PM skills transfer; payments, consumer or security domain experience is not recorded."
+  },
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership transfers; international fintech expansion experience is not recorded."
+  },
+  {
+   "id": "d2563b9c95c7",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Product leadership and some AI overlap; developer-tools, auth and billing depth unevidenced."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Product leadership and some AI overlap; developer-tools, auth and billing depth unevidenced."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Some AI product overlap, but core technical/security requirements have no recorded evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Pharma MarTech and GenAI product experience map directly; role-specific Vault/CRM depth is partly unevidenced."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General senior PM skills transfer; payments, consumer or security domain experience is not recorded."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General senior PM skills transfer; payments, consumer or security domain experience is not recorded."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Partnerships director role differs from Iman's product ownership; AI platform adjacency only."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    }
+   ],
+   "rationale": "Enterprise SaaS product leadership transfers; this specific product area and domain lack direct evidence."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    }
+   ],
+   "rationale": "Enterprise SaaS product leadership transfers; this specific product area and domain lack direct evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 623,
+     "quote": "Defined the deterministic-testing and AI-safety scope",
+     "ach": "ACH-044"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General product leadership and regulated-AI experience transfer; fintech and trading domain expertise unevidenced."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "4ef3c74f0786",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Generic senior product leadership transfers; security, data infrastructure and pricing specifics are unevidenced."
+  },
+  {
+   "id": "7c231191b199",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Generic senior product leadership transfers; security, data infrastructure and pricing specifics are unevidenced."
+  },
+  {
+   "id": "540376fdff2f",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Some AI product overlap, but core technical/security requirements have no recorded evidence."
+  },
+  {
+   "id": "b52bf86ab879",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Generic senior product leadership transfers; security, data infrastructure and pricing specifics are unevidenced."
+  },
+  {
+   "id": "cc91b235d21f",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Generic senior product leadership transfers; security, data infrastructure and pricing specifics are unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    }
+   ],
+   "rationale": "Enterprise SaaS product leadership transfers; this specific product area and domain lack direct evidence."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.7,
+   "domain_evidence": [
+    {
+     "line": 1962,
+     "quote": "Pharma MarTech; approved-email and MLR",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS is close to Iman's pharma domain, but this product area has limited direct evidence."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 440,
+     "quote": "Secured senior-leadership buy-in, budget and team",
+     "ach": "ACH-065"
+    }
+   ],
+   "rationale": "Enterprise SaaS product leadership transfers; this specific product area and domain lack direct evidence."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1955,
+     "quote": "Product strategy and roadmap; product-suite strategy",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "General senior PM skills transfer; payments, consumer or security domain experience is not recorded."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow",
+     "ach": "ACH-057"
+    }
+   ],
+   "rationale": "GenAI/agent product ownership and evaluation fit; domain and technical depth for this product area only partly evidenced."
+  }
+ ]
+}
