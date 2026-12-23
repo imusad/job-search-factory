@@ -1,25 +1,21 @@
 {
-  "runAt": "2026-12-22T19:57:56.743Z",
+  "runAt": "2026-12-23T07:36:31.707Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "ashby:Rollstack",
-      "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/rollstack"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -30,104 +26,101 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 229,
+    "greenhouse": 227,
     "ashby": 56,
-    "lever": 100,
     "workable": 0,
+    "lever": 100,
     "smartrecruiters": 3,
-    "workday": 6,
+    "workday": 7,
     "remotive": 0,
-    "himalayas": 3,
-    "weworkremotely": 75,
-    "jobicy": 8,
-    "remoteok": 5,
-    "jobspresso": 2,
-    "arbeitnow": 29,
+    "himalayas": 0,
     "workingnomads": 0,
+    "arbeitnow": 36,
+    "weworkremotely": 73,
+    "jobicy": 9,
+    "jobspresso": 2,
+    "remoteok": 8,
     "mindtheproduct": 7,
     "ycjobs": 24,
-    "wellfound": 26,
     "aijobs": 0,
+    "wellfound": 26,
     "builtin": 2,
+    "foundit": 0,
+    "shine": 10,
     "iimjobs": 0,
     "lennysjobs": 0,
     "hirist": 0,
-    "shine": 11,
     "jsearch": 14
   },
   "sponsorRows": 142486,
   "atsDetection": {
-    "companies": 101,
+    "companies": 93,
     "detected": 93,
-    "ms": 553
+    "ms": 0
   },
-  "totalFetched": 600,
-  "corpus": 12651,
-  "sourcesOk": 24,
+  "totalFetched": 604,
+  "corpus": 12684,
+  "sourcesOk": 25,
   "invalid": 0,
-  "matched": 267,
-  "dedupRemoved": 77,
-  "newListings": 11,
-  "aboveThreshold": 2,
+  "matched": 273,
+  "dedupRemoved": 75,
+  "newListings": 17,
+  "aboveThreshold": 10,
   "top": [
     {
-      "id": "c0147f64448a",
-      "title": "Senior Product Manager, Services",
-      "employer": "GN Group",
-      "total_score": 0.255
+      "id": "d7cf6b6d61d1",
+      "title": "Senior Product Manager (m/f/d)",
+      "employer": "Hilobyaktiia",
+      "total_score": 0.2967
     },
     {
-      "id": "f3b762ca1e8a",
-      "title": "Senior Product Manager, Integrations",
-      "employer": "AppGate Cybersecurity, Inc.",
-      "total_score": 0.255
+      "id": "696c9abbe057",
+      "title": "Senior Product Manager, Ads Platform",
+      "employer": "Life360",
+      "total_score": 0.2967
     },
     {
-      "id": "6750cf5238d6",
-      "title": "Senior Product Manager, Workforce Management & Staff Competency",
-      "employer": "Hi Rasmus",
-      "total_score": 0.205
+      "id": "6bfe238e9778",
+      "title": "Senior Product Manager - Order Quality",
+      "employer": "Instacart",
+      "total_score": 0.2967
     },
     {
-      "id": "e34495cd2791",
-      "title": "Head of Product and Menu (m/w/d)",
-      "employer": "Domino's Pizza Deutschland",
-      "total_score": 0.105
+      "id": "0cde0c532265",
+      "title": "Senior Product Manager - Agentic Commerce",
+      "employer": "Instacart",
+      "total_score": 0.2967
     },
     {
-      "id": "a4829b54d330",
-      "title": "Senior Product Manager",
-      "employer": "Globalwebindex",
-      "total_score": 0.105
+      "id": "792653559ccd",
+      "title": "Senior/Principal Product Manager - Consumer",
+      "employer": "Instacart",
+      "total_score": 0.2967
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 11,
-    "updated": 179
+    "appended": 17,
+    "updated": 181
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 10,
-  "backlog": 282,
+  "pendingApprovals": 14,
+  "backlog": 305,
   "assetsToReview": 0,
-  "pendingActions": 10,
+  "pendingActions": 14,
   "stageMs": {
-    "visa": 1136,
-    "company_discovery": 1305,
-    "ats_fetch": 11307,
-    "boards": 9576,
-    "signals": 2231,
-    "google": 3642
+    "visa": 2420,
+    "company_discovery": 72,
+    "ats_fetch": 9269,
+    "boards": 19086,
+    "signals": 2648,
+    "google": 3125
   },
-  "durationMs": 29203,
-  "requests": 571
+  "durationMs": 36627,
+  "requests": 163
 }
