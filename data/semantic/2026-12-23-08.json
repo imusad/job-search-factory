@@ -1,0 +1,1960 @@
+{
+ "generated_at": "2026-12-23T08:07:17.307783Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Strong roadmap and cross-functional ownership, but crypto trading and Indian payments rails are outside recorded domain experience."
+  },
+  {
+   "id": "d2563b9c95c7",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC (product development lifecycle)",
+     "ach": "ACH-076"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM",
+     "ach": "ACH-006"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC (product development lifecycle)",
+     "ach": "ACH-076"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 1429,
+     "quote": "Automated a dashboard with Claude that pulls delivery",
+     "ach": "ACH-068"
+    }
+   ],
+   "rationale": "Agentic architecture and Claude-based PDLC workflow fit; developer-tools platform domain is adjacent, not recorded experience."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1107,
+     "quote": "Specified email rendering and accessibility requirements:",
+     "ach": "ACH-049"
+    }
+   ],
+   "rationale": "Technical PM depth helps, but identity and authentication product experience is not recorded."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K in",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Licence revenue exposure is relevant, but billing-engine and monetization platform work is not evidenced."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Technical product skills transfer; network security product experience is not recorded."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.1,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Veeva Vault integration and GenAI product ownership match closely; senior role scope and AI-agent requirements largely covered."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Built pharma email authoring products; campaign tooling in Veeva CRM context aligns well."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Pharma content creation and approved-content library handling match strongly; DAM-specific depth is not recorded."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1145,
+     "quote": "Defined how the email platform consumes content clusters",
+     "ach": "ACH-078"
+    },
+    {
+     "line": 1035,
+     "quote": "Specified what the upstream content-retrieval service must",
+     "ach": "ACH-081"
+    },
+    {
+     "line": 1161,
+     "quote": "Analysed upstream cluster payloads at node level and found",
+     "ach": "ACH-082"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1035,
+     "quote": "Specified what the upstream content-retrieval service must",
+     "ach": "ACH-081"
+    }
+   ],
+   "rationale": "Knowledge-graph and LLM data work partially relevant; entity-resolution and data-quality product experience is limited."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    }
+   ],
+   "rationale": "Life sciences vendor context helps, but laboratory information systems experience is not recorded."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1415,
+     "quote": "Built an interactive HTML prototype of a futuristic email",
+     "ach": "ACH-054"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Veeva CRM and GenAI experience fit; patient-facing CRM product specifics are not evidenced."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Approved-content, MLR workflow and GenAI content pipeline experience match PromoMats closely."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Veeva CRM exposure and GenAI work fit; Med Tech field-sales specifics are not recorded."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Veeva CRM exposure and AI product skills fit; service-center operations experience is not recorded."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 2.9,
+   "domain_evidence": [
+    {
+     "line": 1865,
+     "quote": "Worked hands-on with Veeva CRM, including in release",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Suite leadership and Veeva CRM and Vault integration align well; CRM core product depth is partial."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 1850,
+     "quote": "Specified a middleware layer between the product and Veeva",
+     "ach": "ACH-104"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Security middleware to Vault is relevant; access-control platform product work is not otherwise evidenced."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    }
+   ],
+   "rationale": "Release-governance discipline transfers; quality management system product experience is not recorded."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Regulated-release rigor helps, but clinical operations product experience is not recorded."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1415,
+     "quote": "Built an interactive HTML prototype of a futuristic email",
+     "ach": "ACH-054"
+    },
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC (product development lifecycle)",
+     "ach": "ACH-076"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1415,
+     "quote": "Built an interactive HTML prototype of a futuristic email",
+     "ach": "ACH-054"
+    }
+   ],
+   "rationale": "Innovation-lab fit via GenAI prototyping and Claude workflows; needs broader exploratory product scope."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1539,
+     "quote": "Built a demand-optimisation tool from historical and",
+     "ach": "ACH-040"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1539,
+     "quote": "Built a demand-optimisation tool from historical and",
+     "ach": "ACH-040"
+    },
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    }
+   ],
+   "rationale": "Optimisation modelling experience gives partial overlap; payments authorization product experience is not recorded."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 573,
+     "quote": "Escalated free-text generation accuracy reported as not",
+     "ach": "ACH-015"
+    },
+    {
+     "line": 794,
+     "quote": "Designed a layered evaluation for the five-agent pipeline:",
+     "ach": "ACH-074"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "AI product and evaluation experience partially applies to support experience; fintech support domain is not recorded."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Partnership director role is outside recorded product management scope, though GenAI platform exposure is relevant."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 1107,
+     "quote": "Specified email rendering and accessibility requirements:",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Technical depth transfers; cloud infrastructure, edge compute and hosting product experience is not recorded."
+  },
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 1646,
+     "quote": "Defined the model selection framework, runtime model",
+     "ach": "ACH-090"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Production GenAI product ownership matches; legal-domain embedded workflows are not recorded."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture with engineering,",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow behind",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow behind",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 640,
+     "quote": "Defined the vector-database strategy for the GenAI email",
+     "ach": "ACH-055"
+    }
+   ],
+   "rationale": "RAG and agent architecture help, but developer storage infrastructure ownership is not evidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 1107,
+     "quote": "Specified email rendering and accessibility requirements:",
+     "ach": "ACH-049"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1107,
+     "quote": "Specified email rendering and accessibility requirements:",
+     "ach": "ACH-049"
+    }
+   ],
+   "rationale": "Marketing-content and email web application experience partially fits; website experience product ownership is not recorded."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.3,
+   "domain_evidence": [
+    {
+     "line": 1734,
+     "quote": "Built Indegene's first email and banner authoring B2B web",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 1107,
+     "quote": "Specified email rendering and accessibility requirements:",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Email platform product ownership and API integration experience fit; communications API platform scope is partly unevidenced."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 794,
+     "quote": "Designed a layered evaluation for the five-agent pipeline:",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "GenAI evaluation, guardrails and agent architecture align strongly; fintech domain and group-level leadership scope are weaker."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Regulated validation and auditability experience applies; fintech compliance product and group-level scale are not recorded."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "Conversational AI and client satisfaction metrics fit; consumer fintech engagement scope is not recorded."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Leadership transfers, but money-movement payments product experience is not recorded."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    }
+   ],
+   "rationale": "Regulated release rigor helps; derivatives trading product experience is not recorded."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Integration trade-off experience partially applies; payments network product experience is not recorded."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1539,
+     "quote": "Built a demand-optimisation tool from historical and",
+     "ach": "ACH-040"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    }
+   ],
+   "rationale": "Analytics and risk-framing experience partially applies; fintech risk product ownership is not recorded."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 1508,
+     "quote": "Owned roadmap and release execution across three global",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.1,
+   "domain_evidence": [
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    },
+    {
+     "line": 1577,
+     "quote": "Worked as a Guidewire configuration developer on a",
+     "ach": "ACH-043"
+    }
+   ],
+   "rationale": "Consumer trading product is outside recorded experience; general PM execution transfers."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM",
+     "ach": "ACH-006"
+    },
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC (product development lifecycle)",
+     "ach": "ACH-076"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1460,
+     "quote": "Designed an end-to-end PDLC (product development lifecycle)",
+     "ach": "ACH-076"
+    },
+    {
+     "line": 1391,
+     "quote": "Integrated Claude and Microsoft Copilot into the PM",
+     "ach": "ACH-006"
+    }
+   ],
+   "rationale": "AI-in-workflow experience and team leadership fit; workforce-management domain is not recorded."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 968,
+     "quote": "Managed release blockers and gating decisions across",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Regulated workflow discipline transfers; medical grants management product experience is not recorded."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow behind",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creates",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Pharma content and GenAI retrieval experience partly fits medical inquiry; specific medical-affairs product depth is limited."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1093,
+     "quote": "Personally analysed two raw JSON payloads from an upstream",
+     "ach": "ACH-048"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 1661,
+     "quote": "Collaborated with Veeva on defining integration points with",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Integration architecture trade-off experience applies; SAP ERP integration product experience is not recorded."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top-10",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K in",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Enterprise SaaS ownership and metrics fit; product area is not specified and domain evidence is general."
+  },
+  {
+   "id": "15b01197d25e",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 794,
+     "quote": "Designed a layered evaluation for the five-agent pipeline:",
+     "ach": "ACH-074"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 505,
+     "quote": "Drove AI transparency and explainability across both",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "Agentic decisioning platform fits agent architecture, evaluation and auditability experience; financial-risk domain is not recorded."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1646,
+     "quote": "Defined the model selection framework, runtime model",
+     "ach": "ACH-090"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 407,
+     "quote": "Delivered monthly client cost savings of USD 10,368 (Jun",
+     "ach": "ACH-007"
+    }
+   ],
+   "rationale": "AI and personalization-style product experience partly fits; consumer lending core experience is not recorded."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1539,
+     "quote": "Built a demand-optimisation tool from historical and",
+     "ach": "ACH-040"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "Threat intelligence product experience is not recorded; only general technical PM skills transfer."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 1630,
+     "quote": "Directed an eight-agent RAG architecture with engineering,",
+     "ach": "ACH-089"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.9,
+   "domain_evidence": [
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    }
+   ],
+   "rationale": "Agent architecture knowledge applies; browser infrastructure platform ownership is not evidenced."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Technical PM skills transfer; serverless platform product experience is not recorded."
+  },
+  {
+   "id": "3d35bd905173",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1079,
+     "quote": "Structured a cross-system integration trade-off between two",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 813,
+     "quote": "Set the architectural requirements and directed engineering",
+     "ach": "ACH-077"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Technical PM skills transfer; container infrastructure product experience is not recorded."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 640,
+     "quote": "Defined the vector-database strategy for the GenAI email",
+     "ach": "ACH-055"
+    },
+    {
+     "line": 676,
+     "quote": "Defined the retrieval-augmented generation workflow behind",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 640,
+     "quote": "Defined the vector-database strategy for the GenAI email",
+     "ach": "ACH-055"
+    },
+    {
+     "line": 658,
+     "quote": "Scoped vector-database setup as the first epic of the GenAI",
+     "ach": "ACH-056"
+    }
+   ],
+   "rationale": "Vector-database product strategy gives partial overlap; data-primitives infrastructure ownership is not recorded."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 640,
+     "quote": "Defined the vector-database strategy for the GenAI email",
+     "ach": "ACH-055"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 640,
+     "quote": "Defined the vector-database strategy for the GenAI email",
+     "ach": "ACH-055"
+    },
+    {
+     "line": 658,
+     "quote": "Scoped vector-database setup as the first epic of the GenAI",
+     "ach": "ACH-056"
+    }
+   ],
+   "rationale": "Vector-database strategy work partly relevant; building a new database product is not evidenced."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 1093,
+     "quote": "Personally analysed two raw JSON payloads from an upstream",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Technical analysis skills transfer; observability platform product experience is not recorded."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1067,
+     "quote": "Drove technical product decisions with engineering leads:",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-powered",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 906,
+     "quote": "Set evidence standards for banner requirements: defined",
+     "ach": "ACH-021"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 1133,
+     "quote": "Flagged that older templates might break after a rich-text",
+     "ach": "ACH-052"
+    },
+    {
+     "line": 519,
+     "quote": "Defined an agent-level validation plan covering",
+     "ach": "ACH-011"
+    }
+   ],
+   "rationale": "General PM skills transfer; trust and configuration dashboards for security are not recorded."
+  }
+ ]
+}
