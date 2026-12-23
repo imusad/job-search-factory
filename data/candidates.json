@@ -13205,5 +13205,209 @@
     ],
     "nominated_at": "2026-12-22T19:57:59.107Z",
     "description": "A translator keyboard that teaches you as you chat\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Kinter",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.736Z",
+    "website": "https://kinter.ai",
+    "description": "A new kind of power for finance teams",
+    "funding_stage": "late",
+    "ats_slug": "kinter"
+  },
+  {
+    "name": "Casco",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "website": "https://casco.com",
+    "description": "Autonomous security testing for web apps, APIs, cloud, and AI systems",
+    "funding_stage": "series_a",
+    "ats_slug": "casco"
+  },
+  {
+    "name": "Mistral 5",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Open-weight frontier models for agentic and coding workloads\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Muse Glimmer 1.5",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Open-weight 30B AI for local coding and agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Devin for iPhone and iPad",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Start, steer and merge coding agent work from your phone\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Browser use Permission Layer for agents",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "De-risk browser use for your agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude 3D Builds",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Describe an object and get a 3D model you can print\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Perplexity Search API",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Fast web search for AI agents, rebuilt on 100B+ documents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Bob",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Open-source 3D engine your AI agent can drive\n Discussion \n |\n Link"
+  },
+  {
+    "name": "YoLearn Live Tutor",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Live AI tutors who talk, sketch & teach from your textbooks\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ideogram 4.6 Layerize",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Turn any flat image into editable layers, text included\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Things MCP",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Let your AI assistant organize your to-dos in Things\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lelu",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Guardrails for Claude Code, Codex and AI Agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Playyy",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Create editable designs, decks & sites on one AI canvas\n Discussion \n |\n Link"
+  },
+  {
+    "name": "TraceX",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Record a bug, get the root cause and the fix\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Artefakte",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Claude artifacts as Home Screen apps on iPhone and Android\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Osaurus for iPhone and iPad",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Call your agents running locally and have them call you back\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Cherrypick",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-23T19:39:10.737Z",
+    "description": "Turn visual references into AI-ready design instructions\n Discussion \n |\n Link"
   }
 ]

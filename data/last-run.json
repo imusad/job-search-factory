@@ -1,13 +1,9 @@
 {
-  "runAt": "2026-12-23T07:36:31.707Z",
+  "runAt": "2026-12-23T19:39:07.989Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
-    },
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "workday:Adobe",
@@ -16,6 +12,10 @@
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+    },
+    {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "instahyre",
@@ -31,96 +31,96 @@
     }
   ],
   "sourceCounts": {
-    "greenhouse": 227,
-    "ashby": 56,
+    "greenhouse": 225,
+    "ashby": 55,
     "workable": 0,
-    "lever": 100,
+    "lever": 103,
     "smartrecruiters": 3,
-    "workday": 7,
+    "workday": 6,
     "remotive": 0,
-    "himalayas": 0,
     "workingnomads": 0,
-    "arbeitnow": 36,
-    "weworkremotely": 73,
-    "jobicy": 9,
-    "jobspresso": 2,
-    "remoteok": 8,
+    "weworkremotely": 72,
+    "himalayas": 2,
+    "jobspresso": 0,
+    "jobicy": 10,
+    "arbeitnow": 31,
     "mindtheproduct": 7,
+    "remoteok": 8,
     "ycjobs": 24,
     "aijobs": 0,
     "wellfound": 26,
     "builtin": 2,
-    "foundit": 0,
-    "shine": 10,
     "iimjobs": 0,
+    "shine": 13,
     "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 14
+    "foundit": 0,
+    "jsearch": 15
   },
-  "sponsorRows": 142486,
+  "sponsorRows": 142507,
   "atsDetection": {
-    "companies": 93,
+    "companies": 99,
     "detected": 93,
-    "ms": 0
+    "ms": 893
   },
-  "totalFetched": 604,
-  "corpus": 12684,
+  "totalFetched": 602,
+  "corpus": 12680,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 273,
-  "dedupRemoved": 75,
-  "newListings": 17,
-  "aboveThreshold": 10,
+  "matched": 275,
+  "dedupRemoved": 79,
+  "newListings": 13,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "d7cf6b6d61d1",
-      "title": "Senior Product Manager (m/f/d)",
-      "employer": "Hilobyaktiia",
-      "total_score": 0.2967
+      "id": "a997d6d2a2c6",
+      "title": "Product Lead",
+      "employer": "EMCD",
+      "total_score": 0.27
     },
     {
-      "id": "696c9abbe057",
-      "title": "Senior Product Manager, Ads Platform",
-      "employer": "Life360",
-      "total_score": 0.2967
+      "id": "3160462042cd",
+      "title": "Senior Product Manager - Embedded Banking",
+      "employer": "Clearbank",
+      "total_score": 0.17
     },
     {
-      "id": "6bfe238e9778",
-      "title": "Senior Product Manager - Order Quality",
-      "employer": "Instacart",
-      "total_score": 0.2967
+      "id": "348b045b145a",
+      "title": "Senior Product Manager",
+      "employer": "Legal 500",
+      "total_score": 0.12
     },
     {
-      "id": "0cde0c532265",
-      "title": "Senior Product Manager - Agentic Commerce",
-      "employer": "Instacart",
-      "total_score": 0.2967
+      "id": "cd4340910d67",
+      "title": "Senior Product Manager, Websites & Digital Marketing",
+      "employer": "The Sharing Group",
+      "total_score": 0.12
     },
     {
-      "id": "792653559ccd",
-      "title": "Senior/Principal Product Manager - Consumer",
-      "employer": "Instacart",
-      "total_score": 0.2967
+      "id": "0c7b8f71e446",
+      "title": "Senior Product Manager (all genders) - Core Parking Platform",
+      "employer": "Wemolo",
+      "total_score": 0.12
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 17,
-    "updated": 181
+    "appended": 13,
+    "updated": 183
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 14,
-  "backlog": 305,
+  "pendingApprovals": 15,
+  "backlog": 293,
   "assetsToReview": 0,
-  "pendingActions": 14,
+  "pendingActions": 15,
   "stageMs": {
-    "visa": 2420,
-    "company_discovery": 72,
-    "ats_fetch": 9269,
-    "boards": 19086,
-    "signals": 2648,
-    "google": 3125
+    "visa": 1409,
+    "company_discovery": 1462,
+    "ats_fetch": 12040,
+    "boards": 11177,
+    "signals": 2666,
+    "google": 2814
   },
-  "durationMs": 36627,
-  "requests": 163
+  "durationMs": 31578,
+  "requests": 562
 }
