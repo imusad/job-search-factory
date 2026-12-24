@@ -1,13 +1,9 @@
 {
-  "runAt": "2026-12-24T07:41:10.380Z",
+  "runAt": "2026-12-24T19:36:17.973Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
-    },
-    {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "source": "workday:NVIDIA",
@@ -18,109 +14,113 @@
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "instahyre",
+      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+    },
+    {
       "source": "welcometothejungle",
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
-    },
-    {
-      "source": "instahyre",
-      "error": "HTTP 503 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 224,
+    "greenhouse": 225,
     "ashby": 56,
-    "workable": 0,
     "lever": 103,
+    "workable": 0,
     "smartrecruiters": 3,
     "workday": 6,
     "remotive": 0,
-    "himalayas": 2,
-    "jobicy": 7,
-    "arbeitnow": 33,
+    "himalayas": 1,
     "workingnomads": 0,
-    "weworkremotely": 70,
+    "arbeitnow": 23,
+    "jobicy": 10,
+    "weworkremotely": 69,
     "remoteok": 7,
-    "jobspresso": 0,
-    "mindtheproduct": 0,
+    "jobspresso": 2,
+    "mindtheproduct": 1,
     "ycjobs": 24,
     "aijobs": 0,
-    "shine": 5,
-    "wellfound": 26,
+    "wellfound": 25,
     "foundit": 0,
     "builtin": 2,
-    "lennysjobs": 0,
     "iimjobs": 0,
+    "shine": 13,
+    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 18
+    "jsearch": 17
   },
-  "sponsorRows": 142507,
+  "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 93,
+    "companies": 95,
     "detected": 93,
-    "ms": 1
+    "ms": 4744
   },
-  "totalFetched": 586,
-  "corpus": 12685,
+  "totalFetched": 587,
+  "corpus": 12649,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 261,
-  "dedupRemoved": 75,
-  "newListings": 13,
-  "aboveThreshold": 4,
+  "matched": 267,
+  "dedupRemoved": 71,
+  "newListings": 5,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "b7fc15b2ba55",
-      "title": "Senior Group Product Manager",
-      "employer": "Harvey",
-      "total_score": 0.439
+      "id": "4135347f6d7a",
+      "title": "Senior Product Manager: Agent Tools",
+      "employer": "Constructor",
+      "total_score": 0.2633
     },
     {
-      "id": "c03a284bdcba",
-      "title": "Principal Product Manager, PayIn",
-      "employer": "Payabli",
-      "total_score": 0.28
+      "id": "123aa1aa530c",
+      "title": "Principal Product Manager",
+      "employer": "Pair Team",
+      "total_score": 0.2633
     },
     {
-      "id": "f831047fa1bc",
-      "title": "Senior Director, Product Management - Data",
-      "employer": "6sense",
-      "total_score": 0.28
+      "id": "88b1ea648df9",
+      "title": "Lead Product Manager",
+      "employer": "Built Technologies",
+      "total_score": 0.2633
     },
     {
-      "id": "9f01829862ba",
-      "title": "Sr. Product Manager",
-      "employer": "Model N",
-      "total_score": 0.28
+      "id": "01e3f9c29ca2",
+      "title": "Senior Product Manager",
+      "employer": "Pergolux",
+      "total_score": 0.1133
     },
     {
-      "id": "14e1f4f615e1",
-      "title": "Senior Product Manager, Core Platform",
-      "employer": "Algolia",
-      "total_score": 0.23
+      "id": "89702c6036cd",
+      "title": "AI Product Builder / AI Product Manager",
+      "employer": "SFEIR",
+      "total_score": 0.1133
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 13,
-    "updated": 173
+    "appended": 5,
+    "updated": 191
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 15,
-  "backlog": 297,
+  "pendingApprovals": 18,
+  "backlog": 303,
   "assetsToReview": 0,
-  "pendingActions": 15,
+  "pendingActions": 18,
   "stageMs": {
-    "visa": 2757,
-    "company_discovery": 122,
-    "ats_fetch": 14993,
-    "boards": 12225,
-    "signals": 1508,
-    "google": 3649
+    "visa": 2022,
+    "company_discovery": 1180,
+    "ats_fetch": 12969,
+    "boards": 7606,
+    "signals": 792,
+    "google": 3329
   },
-  "durationMs": 35265,
-  "requests": 178
+  "durationMs": 27921,
+  "requests": 506
 }

@@ -13409,5 +13409,85 @@
     ],
     "nominated_at": "2026-12-23T19:39:10.737Z",
     "description": "Turn visual references into AI-ready design instructions\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Anakin",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.114Z",
+    "website": "https://anakin.io",
+    "description": "One API to get clean data from any website for your AI agents at scale",
+    "funding_stage": "series_a",
+    "ats_slug": "anakin"
+  },
+  {
+    "name": "21st",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "Teach your coding agent your design taste\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Roblox Build",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "Describe a game and Roblox builds it, right on your phone\n Discussion \n |\n Link"
+  },
+  {
+    "name": "n8n Werk",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "Run coding agents and bots in one open-source workspace\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Railway Express",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "Give every coding agent its own copy of your cloud stack\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ChatGPT Dot for Meetings",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "An AI meeting assistant that acts on your next steps\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Fastdive",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-24T19:36:21.115Z",
+    "description": "Talk to your Mac: it sees your screen and does the work\n Discussion \n |\n Link"
   }
 ]
