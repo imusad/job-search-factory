@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-23T19:39:07.989Z",
+  "runAt": "2026-12-24T07:41:10.380Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -10,16 +10,12 @@
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "instahyre",
-      "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "welcometothejungle",
@@ -28,99 +24,103 @@
     {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
+    },
+    {
+      "source": "instahyre",
+      "error": "HTTP 503 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     }
   ],
   "sourceCounts": {
-    "greenhouse": 225,
-    "ashby": 55,
+    "greenhouse": 224,
+    "ashby": 56,
     "workable": 0,
     "lever": 103,
     "smartrecruiters": 3,
     "workday": 6,
     "remotive": 0,
-    "workingnomads": 0,
-    "weworkremotely": 72,
     "himalayas": 2,
+    "jobicy": 7,
+    "arbeitnow": 33,
+    "workingnomads": 0,
+    "weworkremotely": 70,
+    "remoteok": 7,
     "jobspresso": 0,
-    "jobicy": 10,
-    "arbeitnow": 31,
-    "mindtheproduct": 7,
-    "remoteok": 8,
+    "mindtheproduct": 0,
     "ycjobs": 24,
     "aijobs": 0,
+    "shine": 5,
     "wellfound": 26,
-    "builtin": 2,
-    "iimjobs": 0,
-    "shine": 13,
-    "lennysjobs": 0,
-    "hirist": 0,
     "foundit": 0,
-    "jsearch": 15
+    "builtin": 2,
+    "lennysjobs": 0,
+    "iimjobs": 0,
+    "hirist": 0,
+    "jsearch": 18
   },
   "sponsorRows": 142507,
   "atsDetection": {
-    "companies": 99,
+    "companies": 93,
     "detected": 93,
-    "ms": 893
+    "ms": 1
   },
-  "totalFetched": 602,
-  "corpus": 12680,
+  "totalFetched": 586,
+  "corpus": 12685,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 275,
-  "dedupRemoved": 79,
+  "matched": 261,
+  "dedupRemoved": 75,
   "newListings": 13,
-  "aboveThreshold": 1,
+  "aboveThreshold": 4,
   "top": [
     {
-      "id": "a997d6d2a2c6",
-      "title": "Product Lead",
-      "employer": "EMCD",
-      "total_score": 0.27
+      "id": "b7fc15b2ba55",
+      "title": "Senior Group Product Manager",
+      "employer": "Harvey",
+      "total_score": 0.439
     },
     {
-      "id": "3160462042cd",
-      "title": "Senior Product Manager - Embedded Banking",
-      "employer": "Clearbank",
-      "total_score": 0.17
+      "id": "c03a284bdcba",
+      "title": "Principal Product Manager, PayIn",
+      "employer": "Payabli",
+      "total_score": 0.28
     },
     {
-      "id": "348b045b145a",
-      "title": "Senior Product Manager",
-      "employer": "Legal 500",
-      "total_score": 0.12
+      "id": "f831047fa1bc",
+      "title": "Senior Director, Product Management - Data",
+      "employer": "6sense",
+      "total_score": 0.28
     },
     {
-      "id": "cd4340910d67",
-      "title": "Senior Product Manager, Websites & Digital Marketing",
-      "employer": "The Sharing Group",
-      "total_score": 0.12
+      "id": "9f01829862ba",
+      "title": "Sr. Product Manager",
+      "employer": "Model N",
+      "total_score": 0.28
     },
     {
-      "id": "0c7b8f71e446",
-      "title": "Senior Product Manager (all genders) - Core Parking Platform",
-      "employer": "Wemolo",
-      "total_score": 0.12
+      "id": "14e1f4f615e1",
+      "title": "Senior Product Manager, Core Platform",
+      "employer": "Algolia",
+      "total_score": 0.23
     }
   ],
   "shortlist": 50,
   "sheet": {
     "appended": 13,
-    "updated": 183
+    "updated": 173
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 15,
-  "backlog": 293,
+  "backlog": 297,
   "assetsToReview": 0,
   "pendingActions": 15,
   "stageMs": {
-    "visa": 1409,
-    "company_discovery": 1462,
-    "ats_fetch": 12040,
-    "boards": 11177,
-    "signals": 2666,
-    "google": 2814
+    "visa": 2757,
+    "company_discovery": 122,
+    "ats_fetch": 14993,
+    "boards": 12225,
+    "signals": 1508,
+    "google": 3649
   },
-  "durationMs": 31578,
-  "requests": 562
+  "durationMs": 35265,
+  "requests": 178
 }
