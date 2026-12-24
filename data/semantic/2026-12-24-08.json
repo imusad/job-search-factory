@@ -1,0 +1,2005 @@
+{
+ "generated_at": "2026-12-24T08:07:28.628391+00:00",
+ "scores": [
+  {
+   "id": "cf99955ae0a6",
+   "experience_raw": 2.7,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Strong LLM product ownership and evaluation fit; enterprise AI domain close, though legal vertical differs from pharma."
+  },
+  {
+   "id": "b7fc15b2ba55",
+   "experience_raw": 2.8,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    }
+   ],
+   "rationale": "Group PM scope fits AI ownership plus team leadership; enterprise GenAI domain close, legal vertical unproven."
+  },
+  {
+   "id": "d2563b9c95c7",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "AI product and evaluation experience fits; developer-tool domain and software-factory scope have no recorded experience."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Generic platform PM skills only; authentication or billing engine domain has no recorded evidence."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Generic platform PM skills only; authentication or billing engine domain has no recorded evidence."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Transferable technical PM skills; security product depth and domain have no recorded evidence."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.3,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Strong GenAI and pharma-product match; Veeva Vault integration experience supports the AI-agent product scope."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.2,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Email and campaign authoring products plus Veeva CRM exposure fit well; no direct campaign-orchestration ownership recorded."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Pharma content and compliant-asset GenAI work maps directly to this Veeva commercial-content product."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 315,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 290,
+     "quote": "Vector database strategy for the GenAI email platform",
+     "ach": "ACH-055"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Data, retrieval and API depth transfers; entity-resolution and master-data ownership is not recorded."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated-release governance transfers; module is lab, quality or clinical operations with no recorded domain experience."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Veeva CRM working knowledge and pharma platform delivery help, but this CRM module has no direct ownership evidence."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 2.9,
+   "experience_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "domain_raw": 3.4,
+   "domain_evidence": [
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Pharma content and compliant-asset GenAI work maps directly to this Veeva commercial-content product."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Veeva CRM working knowledge and pharma platform delivery help, but this CRM module has no direct ownership evidence."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Veeva CRM working knowledge and pharma platform delivery help, but this CRM module has no direct ownership evidence."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.8,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Veeva CRM working knowledge and pharma platform delivery help, but this CRM module has no direct ownership evidence."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS delivery transfers; specific module domain has no recorded experience."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated-release governance transfers; module is lab, quality or clinical operations with no recorded domain experience."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated-release governance transfers; module is lab, quality or clinical operations with no recorded domain experience."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated-release governance transfers; module is lab, quality or clinical operations with no recorded domain experience."
+  },
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "domain_raw": 1.3,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "rationale": "Generic PM execution only; payments authorization and infrastructure domain have no recorded evidence."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Conversational AI experience suits support experience; payments platform context has no recorded evidence."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.3,
+   "experience_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Partnerships and ecosystem leadership is not recorded; AI platform context only loosely related."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Technical PM skills transfer; cloud infrastructure product ownership has no recorded evidence."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.1,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Agentic architecture and AI product ownership fit; developer cloud infrastructure at principal level is unevidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "rationale": "Authoring-application experience loosely fits web experience; consumer web growth ownership is not recorded."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Email authoring and API integration experience fit; communications platform scale and principal scope are unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 340,
+     "quote": "Built a product from zero",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 275,
+     "quote": "Product-suite leadership and licence revenue",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 365,
+     "quote": "Indegene's first email and banner authoring web applications",
+     "ach": "ACH-096"
+    },
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Enterprise SaaS product ownership and AI features fit; customer-service SaaS domain is not recorded."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS delivery transfers; specific module domain has no recorded experience."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 309,
+     "quote": "Release gating across Product, Engineering, QA and Business",
+     "ach": "ACH-026"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Life-sciences enterprise SaaS delivery transfers; specific module domain has no recorded experience."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 315,
+     "quote": "Upstream API payload analysis",
+     "ach": "ACH-048"
+    },
+    {
+     "line": 290,
+     "quote": "Vector database strategy for the GenAI email platform",
+     "ach": "ACH-055"
+    }
+   ],
+   "domain_raw": 2.5,
+   "domain_evidence": [
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 374,
+     "quote": "Veeva CRM used as a working tool",
+     "ach": "ACH-105"
+    }
+   ],
+   "rationale": "Data, retrieval and API depth transfers; entity-resolution and master-data ownership is not recorded."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "AI product ownership and conversational design fit; consumer lending core-experience domain is unrecorded."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 360,
+     "quote": "Veeva Vault and knowledge-graph integration points",
+     "ach": "ACH-091"
+    }
+   ],
+   "rationale": "Transferable technical PM skills; security product depth and domain have no recorded evidence."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 1.9,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 290,
+     "quote": "Vector database strategy for the GenAI email platform",
+     "ach": "ACH-055"
+    }
+   ],
+   "rationale": "Agentic and RAG product depth fits the AI angle; browser or developer-platform infrastructure is unevidenced."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Technical PM judgement transfers; developer infrastructure ownership is not evidenced, only AI platform adjacency."
+  },
+  {
+   "id": "3d35bd905173",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Technical PM judgement transfers; developer infrastructure ownership is not evidenced, only AI platform adjacency."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Technical PM judgement transfers; developer infrastructure ownership is not evidenced, only AI platform adjacency."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Technical PM judgement transfers; developer infrastructure ownership is not evidenced, only AI platform adjacency."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "domain_raw": 1.7,
+   "domain_evidence": [
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "LLM evaluation and observability exposure helps; infrastructure observability product ownership is not recorded."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.7,
+   "experience_evidence": [
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    },
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 292,
+     "quote": "RAG workflow for AI email creation",
+     "ach": "ACH-057"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    },
+    {
+     "line": 314,
+     "quote": "Cross-system integration architecture trade-off",
+     "ach": "ACH-047"
+    }
+   ],
+   "rationale": "Technical PM judgement transfers; developer infrastructure ownership is not evidenced, only AI platform adjacency."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.5,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 296,
+     "quote": "End-to-end agentic email-authoring architecture",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 290,
+     "quote": "Vector database strategy for the GenAI email platform",
+     "ach": "ACH-055"
+    }
+   ],
+   "rationale": "AI foundations scope matches GenAI platform and evaluation work; fintech and developer-infrastructure context is new."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 2.3,
+   "experience_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 279,
+     "quote": "GenAI evaluation framework",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.1,
+   "domain_evidence": [
+    {
+     "line": 281,
+     "quote": "Determinism, safety and auditability validation plan",
+     "ach": "ACH-011"
+    },
+    {
+     "line": 280,
+     "quote": "AI transparency and explainability",
+     "ach": "ACH-003"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    }
+   ],
+   "rationale": "Regulated AI guardrails and auditability transfer to compliance automation; crypto compliance domain is unrecorded."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 273,
+     "quote": "Two production AI products, end-to-end",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 357,
+     "quote": "Conversational-AI product converting campaign goals into compliant assets",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 295,
+     "quote": "Production GenAI content pipeline for pharma marketing",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 316,
+     "quote": "Email rendering and accessibility specifications",
+     "ach": "ACH-049"
+    }
+   ],
+   "rationale": "Conversational AI and customer-content experience fit; fintech engagement context has no recorded evidence."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 330,
+     "quote": "Lead a team of 3 (2 PMs, 1 BA)",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    }
+   ],
+   "domain_raw": 1.5,
+   "domain_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Team leadership and roadmap work fit the group scope; money-movement or fintech domain is unevidenced."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 319,
+     "quote": "Product decision point across senior stakeholders",
+     "ach": "ACH-004"
+    },
+    {
+     "line": 341,
+     "quote": "Roadmap and release execution across global accounts",
+     "ach": "ACH-038"
+    },
+    {
+     "line": 313,
+     "quote": "Technical product decisions with engineering",
+     "ach": "ACH-005"
+    }
+   ],
+   "rationale": "Senior PM execution transfers; crypto or fintech product domain has no recorded evidence."
+  }
+ ]
+}
