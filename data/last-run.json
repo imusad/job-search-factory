@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-25T07:53:28.407Z",
+  "runAt": "2026-12-25T19:23:24.532Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -38,75 +38,75 @@
     "smartrecruiters": 3,
     "workday": 6,
     "remotive": 0,
-    "workingnomads": 0,
-    "weworkremotely": 68,
     "himalayas": 3,
-    "jobicy": 9,
-    "remoteok": 8,
-    "jobspresso": 0,
-    "arbeitnow": 24,
-    "mindtheproduct": 1,
+    "weworkremotely": 68,
+    "workingnomads": 0,
+    "arbeitnow": 25,
+    "jobicy": 6,
+    "jobspresso": 2,
+    "remoteok": 7,
     "ycjobs": 24,
+    "mindtheproduct": 1,
     "aijobs": 0,
-    "wellfound": 25,
-    "builtin": 2,
+    "wellfound": 23,
     "foundit": 0,
-    "shine": 11,
-    "iimjobs": 0,
-    "hirist": 0,
+    "builtin": 2,
     "lennysjobs": 0,
+    "iimjobs": 0,
+    "shine": 12,
+    "hirist": 0,
     "jsearch": 17
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 93,
+    "companies": 95,
     "detected": 93,
-    "ms": 0
+    "ms": 401
   },
-  "totalFetched": 585,
-  "corpus": 12640,
+  "totalFetched": 583,
+  "corpus": 12626,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 262,
-  "dedupRemoved": 71,
-  "newListings": 5,
-  "aboveThreshold": 1,
+  "matched": 263,
+  "dedupRemoved": 73,
+  "newListings": 12,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "13b58feb2907",
-      "title": "Senior Product Manager",
-      "employer": "intellect",
-      "total_score": 0.33
-    },
-    {
-      "id": "ae799283ea76",
-      "title": "Head of Product",
-      "employer": "Jonas Software",
+      "id": "e9b9b6f57b98",
+      "title": "Warranty Senior Product Manager",
+      "employer": "Porch Group",
       "total_score": 0.23
     },
     {
-      "id": "ca148e114b79",
-      "title": "Head of Product and Technology Finance",
-      "employer": "Zoom",
+      "id": "611fbc1480a9",
+      "title": "Group Product Manager – Corporate Systems",
+      "employer": "Smartsheet",
       "total_score": 0.23
     },
     {
-      "id": "e65b8264ea15",
-      "title": "Principal Product Manager, AI Agents for Scientific Discovery",
-      "employer": "Royper Royco LLC",
-      "total_score": 0.23
+      "id": "0d69d459661c",
+      "title": "Senior Director of Product Management, Models and Data",
+      "employer": "Niantic Spatial",
+      "total_score": 0.18
     },
     {
-      "id": "2fc82366dd6b",
-      "title": "Group Product Manager",
-      "employer": "Flexport",
+      "id": "09e6f043d2d0",
+      "title": "Senior AI Product Manager - Product & Experience",
+      "employer": "capco",
+      "total_score": 0.08
+    },
+    {
+      "id": "d4599851e0cc",
+      "title": "Lead Product Manager",
+      "employer": "Full-time",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 5,
-    "updated": 186
+    "appended": 12,
+    "updated": 178
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 4,
@@ -114,13 +114,13 @@
   "assetsToReview": 0,
   "pendingActions": 4,
   "stageMs": {
-    "visa": 1440,
-    "company_discovery": 131,
-    "ats_fetch": 6657,
-    "boards": 8399,
-    "signals": 617,
-    "google": 4059
+    "visa": 3525,
+    "company_discovery": 1616,
+    "ats_fetch": 13132,
+    "boards": 11817,
+    "signals": 3090,
+    "google": 3309
   },
-  "durationMs": 21314,
-  "requests": 160
+  "durationMs": 36501,
+  "requests": 525
 }

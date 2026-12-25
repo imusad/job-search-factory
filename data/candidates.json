@@ -13489,5 +13489,104 @@
     ],
     "nominated_at": "2026-12-24T19:36:21.115Z",
     "description": "Talk to your Mac: it sees your screen and does the work\n Discussion \n |\n Link"
+  },
+  {
+    "name": "LangChain raven-1",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Evaluate agent trajectories with answers tied to evidence\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Pushary for Partners",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Bring users back when your AI agent needs their OK\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hey Mint",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Open-source voice assistant that lives in your Mac's notch\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Vercel Drives",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Persistent file storage for AI agents without a sandbox\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Sound Generation in ChatGPT and Codex",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Generate realistic sound for games, videos and animations\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Diffkind",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Catch broken API calls and get draft PRs when APIs change\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Apps in ElevenCreative",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Turn the creative work you repeat into a one-click tool\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Neutrino-2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Frontier 26B reasoning in 4.8GB\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Fixa 2.0",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-25T19:23:29.530Z",
+    "description": "Assign it work like a teammate, get back a pull request\n Discussion \n |\n Link"
   }
 ]
