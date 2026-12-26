@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-25T19:23:24.532Z",
+  "runAt": "2026-12-26T07:36:09.304Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -7,15 +7,15 @@
     },
     {
       "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "error": "HTTP INVALID_JSON for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP INVALID_JSON for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -38,89 +38,89 @@
     "smartrecruiters": 3,
     "workday": 6,
     "remotive": 0,
-    "himalayas": 3,
-    "weworkremotely": 68,
     "workingnomads": 0,
-    "arbeitnow": 25,
-    "jobicy": 6,
-    "jobspresso": 2,
-    "remoteok": 7,
-    "ycjobs": 24,
+    "weworkremotely": 68,
+    "jobicy": 7,
+    "jobspresso": 1,
+    "himalayas": 0,
+    "remoteok": 6,
     "mindtheproduct": 1,
-    "aijobs": 0,
+    "arbeitnow": 23,
+    "ycjobs": 24,
+    "lennysjobs": 0,
     "wellfound": 23,
     "foundit": 0,
     "builtin": 2,
-    "lennysjobs": 0,
+    "aijobs": 0,
     "iimjobs": 0,
-    "shine": 12,
+    "shine": 5,
     "hirist": 0,
-    "jsearch": 17
+    "jsearch": 16
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 95,
+    "companies": 93,
     "detected": 93,
-    "ms": 401
+    "ms": 0
   },
-  "totalFetched": 583,
-  "corpus": 12626,
+  "totalFetched": 569,
+  "corpus": 12630,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 263,
-  "dedupRemoved": 73,
-  "newListings": 12,
+  "matched": 253,
+  "dedupRemoved": 71,
+  "newListings": 8,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "e9b9b6f57b98",
-      "title": "Warranty Senior Product Manager",
-      "employer": "Porch Group",
+      "id": "74481d980b08",
+      "title": "Group Product Manager 🇫🇷",
+      "employer": "Pennylane SAS",
       "total_score": 0.23
     },
     {
-      "id": "611fbc1480a9",
-      "title": "Group Product Manager – Corporate Systems",
-      "employer": "Smartsheet",
-      "total_score": 0.23
-    },
-    {
-      "id": "0d69d459661c",
-      "title": "Senior Director of Product Management, Models and Data",
-      "employer": "Niantic Spatial",
-      "total_score": 0.18
-    },
-    {
-      "id": "09e6f043d2d0",
-      "title": "Senior AI Product Manager - Product & Experience",
-      "employer": "capco",
+      "id": "0587bfaab9bf",
+      "title": "Technical Product Lead (f/m/d)",
+      "employer": "adjoe",
       "total_score": 0.08
     },
     {
-      "id": "d4599851e0cc",
-      "title": "Lead Product Manager",
-      "employer": "Full-time",
+      "id": "36b8e55e64aa",
+      "title": "Head of Product – SAP (f/m/d)",
+      "employer": "Qorelo",
+      "total_score": 0.08
+    },
+    {
+      "id": "6eede3cbebc8",
+      "title": "Senior Product Manager / Head of Product Management",
+      "employer": "mirketa inc",
+      "total_score": 0.08
+    },
+    {
+      "id": "0061a8810433",
+      "title": "Senior Product Manager - Data Platform",
+      "employer": "Unitedhealth Group",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 12,
-    "updated": 178
+    "appended": 8,
+    "updated": 174
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 4,
+  "pendingApprovals": 1,
   "backlog": 277,
   "assetsToReview": 0,
-  "pendingActions": 4,
+  "pendingActions": 1,
   "stageMs": {
-    "visa": 3525,
-    "company_discovery": 1616,
-    "ats_fetch": 13132,
-    "boards": 11817,
-    "signals": 3090,
-    "google": 3309
+    "visa": 748,
+    "company_discovery": 96,
+    "ats_fetch": 6575,
+    "boards": 11420,
+    "signals": 810,
+    "google": 2872
   },
-  "durationMs": 36501,
-  "requests": 525
+  "durationMs": 22529,
+  "requests": 158
 }
