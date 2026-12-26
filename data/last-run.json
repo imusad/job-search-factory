@@ -1,17 +1,9 @@
 {
-  "runAt": "2026-12-26T07:36:09.304Z",
+  "runAt": "2026-12-26T18:14:39.769Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
-    },
-    {
-      "source": "workday:NVIDIA",
-      "error": "HTTP INVALID_JSON for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP INVALID_JSON for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "workday:Adobe",
@@ -36,91 +28,91 @@
     "workable": 0,
     "lever": 103,
     "smartrecruiters": 3,
-    "workday": 6,
+    "workday": 50,
     "remotive": 0,
-    "workingnomads": 0,
-    "weworkremotely": 68,
-    "jobicy": 7,
-    "jobspresso": 1,
     "himalayas": 0,
+    "weworkremotely": 67,
+    "workingnomads": 0,
     "remoteok": 6,
+    "jobicy": 6,
+    "jobspresso": 3,
+    "arbeitnow": 29,
     "mindtheproduct": 1,
-    "arbeitnow": 23,
     "ycjobs": 24,
-    "lennysjobs": 0,
-    "wellfound": 23,
-    "foundit": 0,
-    "builtin": 2,
     "aijobs": 0,
-    "iimjobs": 0,
+    "wellfound": 24,
+    "builtin": 2,
     "shine": 5,
+    "iimjobs": 0,
     "hirist": 0,
+    "lennysjobs": 0,
+    "foundit": 0,
     "jsearch": 16
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 93,
+    "companies": 96,
     "detected": 93,
-    "ms": 0
+    "ms": 1192
   },
-  "totalFetched": 569,
-  "corpus": 12630,
+  "totalFetched": 620,
+  "corpus": 12947,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 253,
-  "dedupRemoved": 71,
-  "newListings": 8,
-  "aboveThreshold": 0,
+  "matched": 283,
+  "dedupRemoved": 73,
+  "newListings": 5,
+  "aboveThreshold": 2,
   "top": [
     {
-      "id": "74481d980b08",
-      "title": "Group Product Manager 🇫🇷",
-      "employer": "Pennylane SAS",
+      "id": "fbe5695808b5",
+      "title": "Senior Product Manager, System Partner Enablement Program",
+      "employer": "NVIDIA",
+      "total_score": 0.3
+    },
+    {
+      "id": "ba7281bb7cf5",
+      "title": "Director, Product Development Engineering - Manufacturing",
+      "employer": "NVIDIA",
+      "total_score": 0.3
+    },
+    {
+      "id": "5b718388715e",
+      "title": "Sr. Director of Product, ExtraCash",
+      "employer": "Dave",
       "total_score": 0.23
     },
     {
-      "id": "0587bfaab9bf",
-      "title": "Technical Product Lead (f/m/d)",
-      "employer": "adjoe",
-      "total_score": 0.08
+      "id": "1a59e77b9ae1",
+      "title": "Senior Product Manager, Federal",
+      "employer": "Armada",
+      "total_score": 0
     },
     {
-      "id": "36b8e55e64aa",
-      "title": "Head of Product – SAP (f/m/d)",
-      "employer": "Qorelo",
-      "total_score": 0.08
-    },
-    {
-      "id": "6eede3cbebc8",
-      "title": "Senior Product Manager / Head of Product Management",
-      "employer": "mirketa inc",
-      "total_score": 0.08
-    },
-    {
-      "id": "0061a8810433",
-      "title": "Senior Product Manager - Data Platform",
-      "employer": "Unitedhealth Group",
-      "total_score": 0.08
+      "id": "2a8a8b94bc4b",
+      "title": "Senior Product Manager, Asset Onboarding &#038; DART",
+      "employer": "Figure",
+      "total_score": 0
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 8,
-    "updated": 174
+    "appended": 5,
+    "updated": 205
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 1,
-  "backlog": 277,
+  "pendingApprovals": 3,
+  "backlog": 294,
   "assetsToReview": 0,
-  "pendingActions": 1,
+  "pendingActions": 3,
   "stageMs": {
-    "visa": 748,
-    "company_discovery": 96,
-    "ats_fetch": 6575,
-    "boards": 11420,
-    "signals": 810,
-    "google": 2872
+    "visa": 3498,
+    "company_discovery": 1453,
+    "ats_fetch": 19246,
+    "boards": 9708,
+    "signals": 3268,
+    "google": 3337
   },
-  "durationMs": 22529,
-  "requests": 158
+  "durationMs": 40521,
+  "requests": 581
 }

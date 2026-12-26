@@ -13588,5 +13588,82 @@
     ],
     "nominated_at": "2026-12-25T19:23:29.530Z",
     "description": "Assign it work like a teammate, get back a pull request\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Second Brain for AI 4.2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "One open-source memory for Claude, ChatGPT and Cursor\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Google Flow Agent",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "Make a 60-second video with voice and music in one chat\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GPT-6.2 Cyber",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "OpenAI's security model for exploits, patches and binaries\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Figma for ChatGPT",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "Design, spec and hand off to code without leaving ChatGPT\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Loglane",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "Free Open Source observability for you and your agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ThinkRail",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "the agentic IDE that gets better every time you use it\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Vercel Racing Club",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-26T18:14:44.639Z",
+    "description": "Race against drivers trained by leading AI models\n Discussion \n |\n Link"
   }
 ]
