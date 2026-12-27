@@ -1,13 +1,21 @@
 {
-  "runAt": "2026-12-26T18:14:39.769Z",
+  "runAt": "2026-12-27T07:34:22.482Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+    },
+    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -28,91 +36,91 @@
     "workable": 0,
     "lever": 103,
     "smartrecruiters": 3,
-    "workday": 50,
+    "workday": 6,
     "remotive": 0,
-    "himalayas": 0,
-    "weworkremotely": 67,
     "workingnomads": 0,
-    "remoteok": 6,
-    "jobicy": 6,
-    "jobspresso": 3,
-    "arbeitnow": 29,
+    "himalayas": 0,
+    "weworkremotely": 66,
+    "jobspresso": 2,
+    "jobicy": 11,
+    "remoteok": 5,
     "mindtheproduct": 1,
+    "arbeitnow": 29,
     "ycjobs": 24,
     "aijobs": 0,
     "wellfound": 24,
-    "builtin": 2,
-    "shine": 5,
-    "iimjobs": 0,
-    "hirist": 0,
-    "lennysjobs": 0,
     "foundit": 0,
-    "jsearch": 16
+    "builtin": 2,
+    "shine": 6,
+    "iimjobs": 0,
+    "lennysjobs": 0,
+    "hirist": 0,
+    "jsearch": 15
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 96,
+    "companies": 93,
     "detected": 93,
-    "ms": 1192
+    "ms": 0
   },
-  "totalFetched": 620,
-  "corpus": 12947,
+  "totalFetched": 578,
+  "corpus": 12623,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 283,
-  "dedupRemoved": 73,
-  "newListings": 5,
-  "aboveThreshold": 2,
+  "matched": 254,
+  "dedupRemoved": 71,
+  "newListings": 7,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "fbe5695808b5",
-      "title": "Senior Product Manager, System Partner Enablement Program",
-      "employer": "NVIDIA",
-      "total_score": 0.3
-    },
-    {
-      "id": "ba7281bb7cf5",
-      "title": "Director, Product Development Engineering - Manufacturing",
-      "employer": "NVIDIA",
-      "total_score": 0.3
-    },
-    {
-      "id": "5b718388715e",
-      "title": "Sr. Director of Product, ExtraCash",
-      "employer": "Dave",
+      "id": "e0f290a4d45b",
+      "title": "Senior Product Manager, Advocate",
+      "employer": "Rightway",
       "total_score": 0.23
     },
     {
-      "id": "1a59e77b9ae1",
-      "title": "Senior Product Manager, Federal",
-      "employer": "Armada",
-      "total_score": 0
+      "id": "02df54ad3b51",
+      "title": "Group Product Manager, Lucie Platform",
+      "employer": "Oscar",
+      "total_score": 0.23
     },
     {
-      "id": "2a8a8b94bc4b",
-      "title": "Senior Product Manager, Asset Onboarding &#038; DART",
-      "employer": "Figure",
-      "total_score": 0
+      "id": "ba0ea5114504",
+      "title": "Head of Product Experience",
+      "employer": "Vio",
+      "total_score": 0.23
+    },
+    {
+      "id": "68436221bcd0",
+      "title": "Product Lead - Adtech",
+      "employer": "Almedia",
+      "total_score": 0.08
+    },
+    {
+      "id": "0d8d3240f7b9",
+      "title": "Lead Product Manager",
+      "employer": "Faculty",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 5,
-    "updated": 205
+    "appended": 7,
+    "updated": 176
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
-  "pendingApprovals": 3,
+  "pendingApprovals": 2,
   "backlog": 294,
   "assetsToReview": 0,
-  "pendingActions": 3,
+  "pendingActions": 2,
   "stageMs": {
-    "visa": 3498,
-    "company_discovery": 1453,
-    "ats_fetch": 19246,
-    "boards": 9708,
-    "signals": 3268,
-    "google": 3337
+    "visa": 1102,
+    "company_discovery": 104,
+    "ats_fetch": 13882,
+    "boards": 10810,
+    "signals": 844,
+    "google": 4109
   },
-  "durationMs": 40521,
-  "requests": 581
+  "durationMs": 30859,
+  "requests": 170
 }
