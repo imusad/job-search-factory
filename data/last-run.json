@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-27T07:34:22.482Z",
+  "runAt": "2026-12-27T18:31:38.209Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -12,10 +12,6 @@
     {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
     },
     {
       "source": "instahyre",
@@ -36,77 +32,53 @@
     "workable": 0,
     "lever": 103,
     "smartrecruiters": 3,
-    "workday": 6,
+    "workday": 9,
     "remotive": 0,
-    "workingnomads": 0,
     "himalayas": 0,
-    "weworkremotely": 66,
-    "jobspresso": 2,
-    "jobicy": 11,
+    "workingnomads": 0,
+    "jobicy": 10,
+    "arbeitnow": 34,
+    "jobspresso": 3,
     "remoteok": 5,
-    "mindtheproduct": 1,
-    "arbeitnow": 29,
     "ycjobs": 24,
+    "mindtheproduct": 1,
+    "weworkremotely": 64,
     "aijobs": 0,
     "wellfound": 24,
-    "foundit": 0,
     "builtin": 2,
+    "foundit": 0,
     "shine": 6,
     "iimjobs": 0,
     "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 15
+    "jsearch": 16
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 93,
+    "companies": 94,
     "detected": 93,
-    "ms": 0
+    "ms": 6003
   },
-  "totalFetched": 578,
-  "corpus": 12623,
+  "totalFetched": 585,
+  "corpus": 12777,
   "sourcesOk": 25,
   "invalid": 0,
-  "matched": 254,
-  "dedupRemoved": 71,
-  "newListings": 7,
+  "matched": 260,
+  "dedupRemoved": 74,
+  "newListings": 1,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "e0f290a4d45b",
-      "title": "Senior Product Manager, Advocate",
-      "employer": "Rightway",
-      "total_score": 0.23
-    },
-    {
-      "id": "02df54ad3b51",
-      "title": "Group Product Manager, Lucie Platform",
-      "employer": "Oscar",
-      "total_score": 0.23
-    },
-    {
-      "id": "ba0ea5114504",
-      "title": "Head of Product Experience",
-      "employer": "Vio",
-      "total_score": 0.23
-    },
-    {
-      "id": "68436221bcd0",
-      "title": "Product Lead - Adtech",
-      "employer": "Almedia",
-      "total_score": 0.08
-    },
-    {
-      "id": "0d8d3240f7b9",
-      "title": "Lead Product Manager",
-      "employer": "Faculty",
+      "id": "2a884420f56e",
+      "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
+      "employer": "Deliveroo",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 7,
-    "updated": 176
+    "appended": 1,
+    "updated": 185
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 2,
@@ -114,13 +86,13 @@
   "assetsToReview": 0,
   "pendingActions": 2,
   "stageMs": {
-    "visa": 1102,
-    "company_discovery": 104,
-    "ats_fetch": 13882,
-    "boards": 10810,
-    "signals": 844,
-    "google": 4109
+    "visa": 1234,
+    "company_discovery": 1390,
+    "ats_fetch": 20442,
+    "boards": 8332,
+    "signals": 2381,
+    "google": 3002
   },
-  "durationMs": 30859,
-  "requests": 170
+  "durationMs": 36788,
+  "requests": 517
 }

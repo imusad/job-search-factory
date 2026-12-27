@@ -13665,5 +13665,93 @@
     ],
     "nominated_at": "2026-12-26T18:14:44.639Z",
     "description": "Race against drivers trained by leading AI models\n Discussion \n |\n Link"
+  },
+  {
+    "name": "T3 Code v0.1.18",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Run all your coding agents from one open source app\n Discussion \n |\n Link"
+  },
+  {
+    "name": "KineForge Walker",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Watch a small robot learn to walk, live in your browser\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Learning Loop Lab",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "AI with moving diagrams\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Canva Dream Lab",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Canva's rebuilt AI studio for image, video and audio\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hy4.1-flash",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Tencent's cost-efficient 220B model, 1M context, with vision\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Reverse API Engineer",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Turn websites into typed API clients\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tower of HN",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Walk into Hacker News and hear the comments out loud\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ElevenLabs Voice Design v4",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-27T18:31:40.768Z",
+    "description": "Create realistic AI voices from a simple text description\n Discussion \n |\n Link"
   }
 ]
