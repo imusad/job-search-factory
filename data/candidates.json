@@ -13753,5 +13753,107 @@
     ],
     "nominated_at": "2026-12-27T18:31:40.768Z",
     "description": "Create realistic AI voices from a simple text description\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Gauss",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.319Z",
+    "website": "https://gauss.money",
+    "description": "AI agent that helps consumers lower the cost of debt automatically",
+    "funding_stage": "series_a",
+    "ats_slug": "gauss"
+  },
+  {
+    "name": "World Model for Agentic Commerce",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Stress-test your store checkout with AI agents before launch\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Conjuro",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Client calls to tasks to invoices, nothing goes unbilled\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lanes by Polylane",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Autonomous agents that continually improve your software\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AIWriteBook",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Write, edit, format and distribute books in your voice\n Discussion \n |\n Link"
+  },
+  {
+    "name": "NotClass",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "A whiteboard with an AI teacher that won’t think for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Willow Notetaker for iOS",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Meeting notes you can take with you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Cross-Project Messaging",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "Let your Claude projects talk to each other\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AI Engineering from Scratch",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-28T23:27:07.320Z",
+    "description": "From neural nets to production AI in 542 free lessons\n Discussion \n |\n Link"
   }
 ]
