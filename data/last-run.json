@@ -1,17 +1,17 @@
 {
-  "runAt": "2026-12-27T18:31:38.209Z",
+  "runAt": "2026-12-28T08:34:46.517Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    },
+    {
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "instahyre",
@@ -22,77 +22,104 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
+      "source": "foundit",
+      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+    },
+    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     }
   ],
   "sourceCounts": {
     "greenhouse": 225,
-    "ashby": 56,
-    "workable": 0,
+    "ashby": 55,
     "lever": 103,
+    "workable": 0,
     "smartrecruiters": 3,
     "workday": 9,
     "remotive": 0,
     "himalayas": 0,
-    "workingnomads": 0,
-    "jobicy": 10,
-    "arbeitnow": 34,
-    "jobspresso": 3,
+    "weworkremotely": 63,
+    "arbeitnow": 31,
+    "jobicy": 6,
+    "jobspresso": 0,
     "remoteok": 5,
     "ycjobs": 24,
+    "workingnomads": 0,
     "mindtheproduct": 1,
-    "weworkremotely": 64,
-    "aijobs": 0,
+    "shine": 10,
     "wellfound": 24,
     "builtin": 2,
-    "foundit": 0,
-    "shine": 6,
-    "iimjobs": 0,
+    "aijobs": 0,
     "lennysjobs": 0,
+    "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 16
+    "jsearch": 17
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 94,
+    "companies": 93,
     "detected": 93,
-    "ms": 6003
+    "ms": 0
   },
-  "totalFetched": 585,
-  "corpus": 12777,
-  "sourcesOk": 25,
+  "totalFetched": 578,
+  "corpus": 12721,
+  "sourcesOk": 24,
   "invalid": 0,
-  "matched": 260,
-  "dedupRemoved": 74,
-  "newListings": 1,
-  "aboveThreshold": 0,
+  "matched": 256,
+  "dedupRemoved": 71,
+  "newListings": 9,
+  "aboveThreshold": 1,
   "top": [
     {
-      "id": "2a884420f56e",
-      "title": "Senior Product Manager, Trust & Safety, Integrity and Fraud",
-      "employer": "Deliveroo",
-      "total_score": 0.08
+      "id": "53af771bda5d",
+      "title": "Senior Product Manager, Member Coverage & Support",
+      "employer": "Oscar",
+      "total_score": 0.33
+    },
+    {
+      "id": "06da2b8b0acc",
+      "title": "Lead Product Manager",
+      "employer": "Monzoreferrals",
+      "total_score": 0.18
+    },
+    {
+      "id": "58f838c6f4da",
+      "title": "Sr. Product Manager (ITSM)",
+      "employer": "Ivanti",
+      "total_score": 0.18
+    },
+    {
+      "id": "c6032c89283d",
+      "title": "Sr. Product Manager",
+      "employer": "Target",
+      "total_score": 0.18
+    },
+    {
+      "id": "176db2119778",
+      "title": "Sr. Product Manager",
+      "employer": "Blackhawk Network",
+      "total_score": 0.18
     }
   ],
   "shortlist": 50,
   "sheet": {
-    "appended": 1,
-    "updated": 185
+    "appended": 9,
+    "updated": 176
   },
   "sheetUrl": "https://docs.google.com/spreadsheets/d/1dxIxAi75S5kD8xsK5Y5qHbvpb8MG-_AGWympFldp_v4",
   "pendingApprovals": 2,
-  "backlog": 294,
+  "backlog": 359,
   "assetsToReview": 0,
   "pendingActions": 2,
   "stageMs": {
-    "visa": 1234,
-    "company_discovery": 1390,
-    "ats_fetch": 20442,
-    "boards": 8332,
-    "signals": 2381,
-    "google": 3002
+    "visa": 1462,
+    "company_discovery": 89,
+    "ats_fetch": 9708,
+    "boards": 25861,
+    "signals": 1482,
+    "google": 3479
   },
-  "durationMs": 36788,
-  "requests": 517
+  "durationMs": 42089,
+  "requests": 177
 }
