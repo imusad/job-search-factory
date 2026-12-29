@@ -13855,5 +13855,170 @@
     ],
     "nominated_at": "2026-12-28T23:27:07.320Z",
     "description": "From neural nets to production AI in 542 free lessons\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Step Code",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "StepFun’s coding agent for long-running tasks\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Roque",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "One workspace and shared memory for all your AI agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Neuralis",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Self-hosted AI operating system for your team and agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Nuko",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "AI-friendly browser-based motion design tool\n Discussion \n |\n Link"
+  },
+  {
+    "name": "NVIDIA Open Computer Agent (NOCA)",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Open-source AI agent for secure computer automation\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Perplexity Guardian 1 Decider",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "A fast security model that scores threats in one pass\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Mito Upload Your Existing Labs",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Upload your last labs, get a cheaper retest plan\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Saved Logins",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Let Claude sign in to websites and keep working for you\n Discussion \n |\n Link"
+  },
+  {
+    "name": "TinyASR by Telegram",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Offline speech to text in 75 languages, about 35 MB a model\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Latte",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Queue up Claude Code, close your laptop, go to bed\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ask by AllthingsPM",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Ask a product question, see who said it and where\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Invofox Field Provenance",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "See where every extracted value came from\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Trinkets",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Tiny animated SVG illustrations\n Discussion \n |\n Link"
+  },
+  {
+    "name": "MiniArtisan",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "Design laser cut book nooks & wooden models\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ClipStyles",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-29T20:52:59.806Z",
+    "description": "The video editor for Claude that makes finished reels\n Discussion \n |\n Link"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-29T08:40:06.805Z",
+  "runAt": "2026-12-29T20:52:56.591Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -14,6 +14,10 @@
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
+      "source": "workday:IQVIA",
+      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+    },
+    {
       "source": "instahyre",
       "error": "HTTP 404 for https://www.instahyre.com/api/v1/job_search?company_size=0&isLandingPage=true&job_type=0&limit=30&offset=0&designations=Product%20Manager"
     },
@@ -22,8 +26,8 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "foundit",
-      "error": "HTTP 403 for https://www.foundit.in/srp/results?query=senior%20product%20manager"
+      "source": "shine",
+      "error": "HTTP 403 for https://www.shine.com/job-search/senior-product-manager-jobs"
     },
     {
       "source": "adzuna",
@@ -31,91 +35,91 @@
     },
     {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1020) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
     "greenhouse": 225,
     "ashby": 54,
     "workable": 0,
-    "lever": 103,
     "smartrecruiters": 3,
-    "workday": 10,
+    "lever": 103,
+    "workday": 7,
     "remotive": 0,
-    "himalayas": 3,
-    "weworkremotely": 58,
-    "jobicy": 10,
     "workingnomads": 0,
-    "remoteok": 5,
-    "jobspresso": 0,
-    "arbeitnow": 26,
+    "weworkremotely": 57,
+    "himalayas": 1,
+    "jobicy": 7,
+    "jobspresso": 1,
+    "remoteok": 4,
+    "arbeitnow": 22,
     "mindtheproduct": 3,
     "ycjobs": 24,
-    "wellfound": 24,
     "aijobs": 0,
+    "wellfound": 24,
     "builtin": 2,
+    "foundit": 0,
     "lennysjobs": 0,
-    "shine": 11,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 16
+    "jsearch": 18
   },
-  "sponsorRows": 142521,
+  "sponsorRows": 142498,
   "atsDetection": {
-    "companies": 93,
+    "companies": 96,
     "detected": 93,
-    "ms": 1
+    "ms": 4739
   },
-  "totalFetched": 577,
-  "corpus": 12487,
+  "totalFetched": 555,
+  "corpus": 12152,
   "sourcesOk": 24,
   "invalid": 0,
-  "matched": 251,
-  "dedupRemoved": 68,
-  "newListings": 10,
-  "aboveThreshold": 5,
+  "matched": 242,
+  "dedupRemoved": 71,
+  "newListings": 8,
+  "aboveThreshold": 0,
   "top": [
     {
-      "id": "bc90ffcd2631",
-      "title": "Head of Product Development",
-      "employer": "Hadley Designs",
-      "total_score": 0.33
+      "id": "b17a23418341",
+      "title": "Group Director, Product Management - Delivery Excellence",
+      "employer": "Walmart - Internal",
+      "total_score": 0.23
     },
     {
-      "id": "d636d1c9df02",
-      "title": "Senior Product Manager, Pricing",
-      "employer": "Nivoda",
-      "total_score": 0.33
-    },
-    {
-      "id": "6ee58c98312e",
-      "title": "Senior Product Manager - Growth",
-      "employer": "Nivoda",
-      "total_score": 0.33
-    },
-    {
-      "id": "e626bd9b836f",
-      "title": "Senior Product Manager – Agentic Platform",
+      "id": "c75d0b500993",
+      "title": "Sr. Product Manager -Senior Living",
       "employer": "PointClickCare",
-      "total_score": 0.33
+      "total_score": 0.23
     },
     {
-      "id": "b670384653f1",
-      "title": "Group Product Manager, On-Prem",
-      "employer": "Tailscale",
-      "total_score": 0.33
+      "id": "18aad9c07e18",
+      "title": "Head of Product &#8211; Spend Management, AI &#038; Growth",
+      "employer": "Jeeves",
+      "total_score": 0.23
+    },
+    {
+      "id": "a44044ea1ca8",
+      "title": "Senior Product Manager, Retail",
+      "employer": "Deliveroo",
+      "total_score": 0.08
+    },
+    {
+      "id": "b8d0036c23fc",
+      "title": "Senior Product Manager, New Verticals",
+      "employer": "Deliveroo",
+      "total_score": 0.08
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1020) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 1830,
-    "company_discovery": 111,
-    "ats_fetch": 11004,
-    "boards": 13960,
-    "signals": 1300,
-    "google": 4102
+    "visa": 1686,
+    "company_discovery": 1637,
+    "ats_fetch": 15525,
+    "boards": 9811,
+    "signals": 753,
+    "google": 1846
   },
-  "durationMs": 32321,
-  "requests": 182
+  "durationMs": 31269,
+  "requests": 512
 }
