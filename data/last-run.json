@@ -1,21 +1,17 @@
 {
-  "runAt": "2026-12-28T23:27:03.007Z",
+  "runAt": "2026-12-29T08:40:06.805Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "workday:NVIDIA",
-      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
-    },
-    {
       "source": "workday:Adobe",
       "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "instahyre",
@@ -35,91 +31,91 @@
     },
     {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1016) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
     "greenhouse": 225,
-    "ashby": 55,
-    "lever": 103,
+    "ashby": 54,
     "workable": 0,
+    "lever": 103,
     "smartrecruiters": 3,
-    "workday": 7,
+    "workday": 10,
     "remotive": 0,
-    "himalayas": 1,
-    "arbeitnow": 27,
-    "weworkremotely": 60,
-    "jobicy": 6,
-    "jobspresso": 0,
-    "remoteok": 5,
-    "mindtheproduct": 3,
+    "himalayas": 3,
+    "weworkremotely": 58,
+    "jobicy": 10,
     "workingnomads": 0,
+    "remoteok": 5,
+    "jobspresso": 0,
+    "arbeitnow": 26,
+    "mindtheproduct": 3,
     "ycjobs": 24,
     "wellfound": 24,
     "aijobs": 0,
     "builtin": 2,
     "lennysjobs": 0,
-    "iimjobs": 0,
     "shine": 11,
+    "iimjobs": 0,
     "hirist": 0,
     "jsearch": 16
   },
   "sponsorRows": 142521,
   "atsDetection": {
-    "companies": 95,
+    "companies": 93,
     "detected": 93,
-    "ms": 5922
+    "ms": 1
   },
-  "totalFetched": 572,
-  "corpus": 12517,
+  "totalFetched": 577,
+  "corpus": 12487,
   "sourcesOk": 24,
   "invalid": 0,
-  "matched": 248,
+  "matched": 251,
   "dedupRemoved": 68,
-  "newListings": 11,
-  "aboveThreshold": 0,
+  "newListings": 10,
+  "aboveThreshold": 5,
   "top": [
     {
-      "id": "6df476654f9c",
-      "title": "AI Product Manager, Agents & Orchestration",
-      "employer": "1mind",
-      "total_score": 0.23
+      "id": "bc90ffcd2631",
+      "title": "Head of Product Development",
+      "employer": "Hadley Designs",
+      "total_score": 0.33
     },
     {
-      "id": "53bbecbf6a01",
-      "title": "Lead Product Manager, Salesforce, Sales Cloud and PRM",
-      "employer": "SolarWinds",
-      "total_score": 0.23
+      "id": "d636d1c9df02",
+      "title": "Senior Product Manager, Pricing",
+      "employer": "Nivoda",
+      "total_score": 0.33
     },
     {
-      "id": "7b9113a61c51",
-      "title": "Lead Product Manager, NetSuite Order-to-Cash",
-      "employer": "SolarWinds",
-      "total_score": 0.23
+      "id": "6ee58c98312e",
+      "title": "Senior Product Manager - Growth",
+      "employer": "Nivoda",
+      "total_score": 0.33
     },
     {
-      "id": "e200305d2b34",
-      "title": "Principal Product Manager, Revenue Cycle Management",
+      "id": "e626bd9b836f",
+      "title": "Senior Product Manager – Agentic Platform",
       "employer": "PointClickCare",
-      "total_score": 0.23
+      "total_score": 0.33
     },
     {
-      "id": "8d45cbb55350",
-      "title": "Principal Product Manager, Clinical Data Analytics",
-      "employer": "Tendo",
-      "total_score": 0.23
+      "id": "b670384653f1",
+      "title": "Group Product Manager, On-Prem",
+      "employer": "Tailscale",
+      "total_score": 0.33
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1016) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 3351,
-    "company_discovery": 1042,
-    "ats_fetch": 11769,
-    "boards": 12917,
-    "signals": 1153,
-    "google": 2632
+    "visa": 1830,
+    "company_discovery": 111,
+    "ats_fetch": 11004,
+    "boards": 13960,
+    "signals": 1300,
+    "google": 4102
   },
-  "durationMs": 32872,
-  "requests": 512
+  "durationMs": 32321,
+  "requests": 182
 }
