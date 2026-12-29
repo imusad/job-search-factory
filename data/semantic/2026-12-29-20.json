@@ -1,0 +1,2000 @@
+{
+ "generated_at": "2026-12-29T20:07:32.458617Z",
+ "scores": [
+  {
+   "id": "3497127170dd",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "d2563b9c95c7",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "AI agent product aligns with agentic design work; developer-tools domain not evidenced."
+  },
+  {
+   "id": "827fe715ddb1",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Developer-platform PM role; generic product leadership transfers, domain-specific must-haves unevidenced."
+  },
+  {
+   "id": "791691cb6548",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Developer-platform PM role; generic product leadership transfers, domain-specific must-haves unevidenced."
+  },
+  {
+   "id": "879f1f8b9bad",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "6bb5602d5609",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Strong GenAI and pharma content/MLR overlap; no stated evidence for some platform-specific must-haves."
+  },
+  {
+   "id": "88a85bad579a",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Strong GenAI and pharma content/MLR overlap; no stated evidence for some platform-specific must-haves."
+  },
+  {
+   "id": "afc942476947",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Strong GenAI and pharma content/MLR overlap; no stated evidence for some platform-specific must-haves."
+  },
+  {
+   "id": "d8d1f73012e4",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI and pharma CRM adjacent to recorded GenAI pharma products; CRM-specific depth limited."
+  },
+  {
+   "id": "6a01b4b3bec6",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "d819255fa593",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI and pharma CRM adjacent to recorded GenAI pharma products; CRM-specific depth limited."
+  },
+  {
+   "id": "5408bc90e871",
+   "experience_raw": 3.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.5,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "Strong GenAI and pharma content/MLR overlap; no stated evidence for some platform-specific must-haves."
+  },
+  {
+   "id": "7ff3fd34506d",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI and pharma CRM adjacent to recorded GenAI pharma products; CRM-specific depth limited."
+  },
+  {
+   "id": "0265733b3923",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI and pharma CRM adjacent to recorded GenAI pharma products; CRM-specific depth limited."
+  },
+  {
+   "id": "bb26103cb1e1",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 3.0,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 1599,
+     "quote": "Set the suite strategy: pull the suite out of the pre-G",
+     "ach": "ACH-087"
+    }
+   ],
+   "rationale": "AI and pharma CRM adjacent to recorded GenAI pharma products; CRM-specific depth limited."
+  },
+  {
+   "id": "494732c0506b",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "62c9b6c67789",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "6f9d9f318d5e",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "f30dc5636cfc",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "5b8c07f94954",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Fintech content PM; product leadership transfers, lending domain unevidenced."
+  },
+  {
+   "id": "2227142ee35f",
+   "experience_raw": 1.4,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Payments authorization PM; generic leadership only, payments metrics unevidenced."
+  },
+  {
+   "id": "7f1a24d77072",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "AI support experience loosely matches GenAI work; payments domain unevidenced."
+  },
+  {
+   "id": "d9658b9f690b",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Partnership role with AI platform; partner-management and ecosystem experience not recorded."
+  },
+  {
+   "id": "6e6e9a16ccb2",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Cloud infrastructure PM; limited infrastructure evidence, some marketing-content proximity."
+  },
+  {
+   "id": "b7fc15b2ba55",
+   "experience_raw": 2.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    }
+   ],
+   "rationale": "Enterprise GenAI product with agents matches evaluation and guardrail work; legal domain not evidenced."
+  },
+  {
+   "id": "99e9490fc1c3",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "LLM agent cloud matches GenAI product ownership; infrastructure and storage depth is unevidenced."
+  },
+  {
+   "id": "58c3ef1fcc01",
+   "experience_raw": 2.0,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.2,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Content/marketing web product partly matches; web experience specifics lack evidence."
+  },
+  {
+   "id": "aa05c9f25633",
+   "experience_raw": 2.4,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "rationale": "AI platform leadership matches GenAI evaluation; fintech domain and infrastructure scale unevidenced."
+  },
+  {
+   "id": "8f82617a2396",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Compliance automation resembles guardrail work; crypto compliance domain unevidenced."
+  },
+  {
+   "id": "5ffc367c93fc",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 490,
+     "quote": "Designed and ran an evaluation framework to measure how",
+     "ach": "ACH-002"
+    },
+    {
+     "line": 743,
+     "quote": "Designed the end-to-end agentic email-authoring flow in",
+     "ach": "ACH-071"
+    }
+   ],
+   "domain_raw": 1.8,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "AI-driven customer engagement relates to GenAI email work; fintech domain unevidenced."
+  },
+  {
+   "id": "35e5c899eed8",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "23fd5d66ad58",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "a20483b87812",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "47f669a8be68",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "d92f83bd7e49",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "64e3dd0e2d8f",
+   "experience_raw": 1.5,
+   "experience_evidence": [
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.2,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Fintech PM role; generic product leadership transfers, domain must-haves unevidenced."
+  },
+  {
+   "id": "496e4ccb7541",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.0,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Enterprise communications platform; email experience helps but infrastructure PM depth unevidenced."
+  },
+  {
+   "id": "fd718896e372",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    },
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    }
+   ],
+   "rationale": "Enterprise SaaS PM with AI aligns with suite ownership; customer-service domain unevidenced."
+  },
+  {
+   "id": "b36d554dbae4",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "6ec83f265407",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "3e9eb8a19f1e",
+   "experience_raw": 2.2,
+   "experience_evidence": [
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 2.4,
+   "domain_evidence": [
+    {
+     "line": 726,
+     "quote": "Led the build of a production GenAI pipeline that creat",
+     "ach": "ACH-066"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    }
+   ],
+   "rationale": "Regulated life-sciences SaaS fits domain; role's functional area has little direct evidence."
+  },
+  {
+   "id": "c9b4596b1ca4",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1615,
+     "quote": "Built a conversational-AI driven product that converts",
+     "ach": "ACH-088"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "rationale": "Core experience PM with AI; consumer lending domain not evidenced."
+  },
+  {
+   "id": "ac3cf3869e37",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "c38c5a8c92eb",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "037fb7c550f5",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "3d35bd905173",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "c663c227d184",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "7e9f86cc3ac0",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "ddd3dd716741",
+   "experience_raw": 1.6,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 1493,
+     "quote": "Built a product from scratch through the full lifecycle",
+     "ach": "ACH-037"
+    }
+   ],
+   "domain_raw": 1.4,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Developer/infrastructure platform role; AI product ownership transfers, infrastructure depth is unevidenced."
+  },
+  {
+   "id": "eeaa9bd6b438",
+   "experience_raw": 1.8,
+   "experience_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 1333,
+     "quote": "Lead a team of 3 (2 Product Managers and 1 Business Ana",
+     "ach": "ACH-060"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    }
+   ],
+   "domain_raw": 1.6,
+   "domain_evidence": [
+    {
+     "line": 393,
+     "quote": "Own two production AI products end-to-end, an LLM-power",
+     "ach": "ACH-001"
+    },
+    {
+     "line": 422,
+     "quote": "Lead a three-product commercial-content suite for a top",
+     "ach": "ACH-064"
+    },
+    {
+     "line": 455,
+     "quote": "Owned the email platform that delivered about USD 598K",
+     "ach": "ACH-069"
+    }
+   ],
+   "rationale": "Dashboards and configuration trust product; AI exposure helps, security domain unevidenced."
+  }
+ ]
+}
