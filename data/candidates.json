@@ -14020,5 +14020,115 @@
     ],
     "nominated_at": "2026-12-29T20:52:59.806Z",
     "description": "The video editor for Claude that makes finished reels\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Left on README",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "See how you treat your coding agents, and what they cost\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tencent Hy Hypa",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Coding-agent harnesses, adapted to control robots\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Tesser",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "A cloud machine for every coding agent and worktree\n Discussion \n |\n Link"
+  },
+  {
+    "name": "GitHub Copilot Automations for JetBrains",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Schedule recurring AI coding tasks in JetBrains IDEs\n Discussion \n |\n Link"
+  },
+  {
+    "name": "CPM-o Desktop",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Talk to your AI agent while it works\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Remote for Aware Sessions",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Share a live coding agent session with a link\n Discussion \n |\n Link"
+  },
+  {
+    "name": "workflou",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "AI wrote your app. Now see how it works.\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Ideogram Canvas",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Build reusable AI workflows for image, video and 3D\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Anvil",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Train open models with Claude Code, Codex, or any agent\n Discussion \n |\n Link"
+  },
+  {
+    "name": "AI USB Hub",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-30T20:20:22.704Z",
+    "description": "Let your AI agent reboot one USB device at a time\n Discussion \n |\n Link"
   }
 ]

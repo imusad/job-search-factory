@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-30T08:15:51.720Z",
+  "runAt": "2026-12-30T20:20:19.985Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -22,100 +22,94 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "shine",
-      "error": "HTTP 403 for https://www.shine.com/job-search/senior-product-manager-jobs"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     },
     {
+      "source": "shine",
+      "error": "HTTP 403 for https://www.shine.com/job-search/senior-product-manager-jobs"
+    },
+    {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1021) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1018) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
     "greenhouse": 225,
-    "ashby": 54,
+    "ashby": 55,
     "workable": 0,
-    "smartrecruiters": 3,
     "lever": 103,
+    "smartrecruiters": 3,
     "workday": 10,
     "remotive": 0,
-    "jobicy": 6,
+    "himalayas": 4,
     "workingnomads": 0,
-    "arbeitnow": 19,
-    "himalayas": 0,
+    "arbeitnow": 18,
+    "jobicy": 7,
+    "remoteok": 5,
     "jobspresso": 2,
-    "weworkremotely": 56,
-    "remoteok": 6,
-    "ycjobs": 24,
+    "ycjobs": 23,
+    "weworkremotely": 55,
     "mindtheproduct": 3,
     "aijobs": 0,
-    "wellfound": 24,
-    "builtin": 2,
-    "iimjobs": 0,
-    "foundit": 0,
-    "hirist": 0,
+    "wellfound": 28,
     "lennysjobs": 0,
-    "jsearch": 23
+    "builtin": 2,
+    "foundit": 0,
+    "iimjobs": 0,
+    "hirist": 0,
+    "jsearch": 22
   },
-  "sponsorRows": 142498,
+  "sponsorRows": 142319,
   "atsDetection": {
-    "companies": 93,
+    "companies": 95,
     "detected": 93,
-    "ms": 1
+    "ms": 6009
   },
-  "totalFetched": 560,
-  "corpus": 12143,
+  "totalFetched": 565,
+  "corpus": 12471,
   "sourcesOk": 24,
   "invalid": 0,
-  "matched": 243,
-  "dedupRemoved": 69,
-  "newListings": 7,
+  "matched": 239,
+  "dedupRemoved": 68,
+  "newListings": 4,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "554d03283fb0",
-      "title": "Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)",
-      "employer": "Smartsheet",
+      "id": "7cee5c2a4765",
+      "title": "Senior Product Manager, CRM & GTM Systems",
+      "employer": "Thomson Reuters",
       "total_score": 0.23
     },
     {
-      "id": "ade33ddfd25c",
-      "title": "Senior Product Manager, Content",
-      "employer": "Engine",
+      "id": "7337f23679e7",
+      "title": "Senior Product Manager, AI Defense Platform (Remote)",
+      "employer": "Virtualitics Inc",
       "total_score": 0.23
     },
     {
-      "id": "5348f9b0fd20",
-      "title": "Group Product Lead, AI Platform & Foundations",
-      "employer": "Coinbase, Inc.",
-      "total_score": 0.19
-    },
-    {
-      "id": "83fcf9e0f8cb",
-      "title": "Senior Product Manager, Agentic AI & Orchestration",
-      "employer": "UiPath",
+      "id": "20e1cad3a77c",
+      "title": "Senior Product Manager (Healthcare)",
+      "employer": "Enzianlabs",
       "total_score": 0.08
     },
     {
-      "id": "e06106149efe",
-      "title": "AI Platform Product Lead – ML, LLM",
-      "employer": "Agoda Company Pte. Ltd.",
+      "id": "f12ba3d9a15c",
+      "title": "Principal Product Manager, Payments & Commerce",
+      "employer": "Full-time",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1021) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1018) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 2560,
-    "company_discovery": 70,
-    "ats_fetch": 13585,
-    "boards": 19115,
-    "signals": 1331,
-    "google": 1821
+    "visa": 1538,
+    "company_discovery": 1249,
+    "ats_fetch": 25045,
+    "boards": 41626,
+    "signals": 1002,
+    "google": 1569
   },
-  "durationMs": 38489,
-  "requests": 186
+  "durationMs": 72035,
+  "requests": 528
 }
