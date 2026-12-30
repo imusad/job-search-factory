@@ -1,21 +1,17 @@
 {
-  "runAt": "2026-12-29T20:52:56.591Z",
+  "runAt": "2026-12-30T08:15:51.720Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
-    },
-    {
       "source": "workday:NVIDIA",
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
-      "source": "workday:IQVIA",
-      "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
+      "source": "workday:Adobe",
+      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "source": "instahyre",
@@ -35,7 +31,7 @@
     },
     {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1020) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1021) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
@@ -44,82 +40,82 @@
     "workable": 0,
     "smartrecruiters": 3,
     "lever": 103,
-    "workday": 7,
+    "workday": 10,
     "remotive": 0,
+    "jobicy": 6,
     "workingnomads": 0,
-    "weworkremotely": 57,
-    "himalayas": 1,
-    "jobicy": 7,
-    "jobspresso": 1,
-    "remoteok": 4,
-    "arbeitnow": 22,
-    "mindtheproduct": 3,
+    "arbeitnow": 19,
+    "himalayas": 0,
+    "jobspresso": 2,
+    "weworkremotely": 56,
+    "remoteok": 6,
     "ycjobs": 24,
+    "mindtheproduct": 3,
     "aijobs": 0,
     "wellfound": 24,
     "builtin": 2,
-    "foundit": 0,
-    "lennysjobs": 0,
     "iimjobs": 0,
+    "foundit": 0,
     "hirist": 0,
-    "jsearch": 18
+    "lennysjobs": 0,
+    "jsearch": 23
   },
   "sponsorRows": 142498,
   "atsDetection": {
-    "companies": 96,
+    "companies": 93,
     "detected": 93,
-    "ms": 4739
+    "ms": 1
   },
-  "totalFetched": 555,
-  "corpus": 12152,
+  "totalFetched": 560,
+  "corpus": 12143,
   "sourcesOk": 24,
   "invalid": 0,
-  "matched": 242,
-  "dedupRemoved": 71,
-  "newListings": 8,
+  "matched": 243,
+  "dedupRemoved": 69,
+  "newListings": 7,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "b17a23418341",
-      "title": "Group Director, Product Management - Delivery Excellence",
-      "employer": "Walmart - Internal",
+      "id": "554d03283fb0",
+      "title": "Senior Product Manager I – Finance & Procurement Systems (Remote Eligible)",
+      "employer": "Smartsheet",
       "total_score": 0.23
     },
     {
-      "id": "c75d0b500993",
-      "title": "Sr. Product Manager -Senior Living",
-      "employer": "PointClickCare",
+      "id": "ade33ddfd25c",
+      "title": "Senior Product Manager, Content",
+      "employer": "Engine",
       "total_score": 0.23
     },
     {
-      "id": "18aad9c07e18",
-      "title": "Head of Product &#8211; Spend Management, AI &#038; Growth",
-      "employer": "Jeeves",
-      "total_score": 0.23
+      "id": "5348f9b0fd20",
+      "title": "Group Product Lead, AI Platform & Foundations",
+      "employer": "Coinbase, Inc.",
+      "total_score": 0.19
     },
     {
-      "id": "a44044ea1ca8",
-      "title": "Senior Product Manager, Retail",
-      "employer": "Deliveroo",
+      "id": "83fcf9e0f8cb",
+      "title": "Senior Product Manager, Agentic AI & Orchestration",
+      "employer": "UiPath",
       "total_score": 0.08
     },
     {
-      "id": "b8d0036c23fc",
-      "title": "Senior Product Manager, New Verticals",
-      "employer": "Deliveroo",
+      "id": "e06106149efe",
+      "title": "AI Platform Product Lead – ML, LLM",
+      "employer": "Agoda Company Pte. Ltd.",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1020) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1021) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 1686,
-    "company_discovery": 1637,
-    "ats_fetch": 15525,
-    "boards": 9811,
-    "signals": 753,
-    "google": 1846
+    "visa": 2560,
+    "company_discovery": 70,
+    "ats_fetch": 13585,
+    "boards": 19115,
+    "signals": 1331,
+    "google": 1821
   },
-  "durationMs": 31269,
-  "requests": 512
+  "durationMs": 38489,
+  "requests": 186
 }
