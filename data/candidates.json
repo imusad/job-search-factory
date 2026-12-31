@@ -14130,5 +14130,85 @@
     ],
     "nominated_at": "2026-12-30T20:20:22.704Z",
     "description": "Let your AI agent reboot one USB device at a time\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Perit.AI",
+    "sources": [
+      "yc"
+    ],
+    "tiers": [
+      "vc_portfolio"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "website": "https://www.perit.ai/",
+    "description": "Expert-collected voice and RL training data for frontier AI labs",
+    "funding_stage": "series_a",
+    "ats_slug": "peritai"
+  },
+  {
+    "name": "Firecrawl People Search",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Search 250M+ people directly in ChatGPT and Claude\n Discussion \n |\n Link"
+  },
+  {
+    "name": "0security",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Open source AI agents that find and fix security holes\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Stem Fission by Meta",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Split any song into vocals, drums, bass and the rest\n Discussion \n |\n Link"
+  },
+  {
+    "name": "ActionMeshV2 by Meta",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Turn a video into a moving 3D model\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Notion Custom Blocks",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Build your own tools inside Notion by describing them\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Unsloth Creative Studio",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2026-12-31T20:37:16.236Z",
+    "description": "Create images, video and audio with local AI\n Discussion \n |\n Link"
   }
 ]

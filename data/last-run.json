@@ -1,13 +1,13 @@
 {
-  "runAt": "2026-12-31T08:17:25.287Z",
+  "runAt": "2026-12-31T20:37:13.932Z",
   "failures": [
     {
       "source": "rippling:Rippling",
       "error": "HTTP 403 for https://ats.rippling.com/api/v2/board/rippling/jobs?pageSize=500"
     },
     {
-      "source": "workday:Adobe",
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+      "source": "workday:NVIDIA",
+      "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "source": "workday:IQVIA",
@@ -22,16 +22,16 @@
       "error": "HTTP 403 for https://www.welcometothejungle.com/en/jobs?query=senior%20product%20manager"
     },
     {
-      "source": "shine",
-      "error": "HTTP 403 for https://www.shine.com/job-search/senior-product-manager-jobs"
-    },
-    {
       "source": "adzuna",
       "error": "ADZUNA_APP_ID not configured (OD-5) — skipped"
     },
     {
+      "source": "shine",
+      "error": "HTTP 403 for https://www.shine.com/job-search/senior-product-manager-jobs"
+    },
+    {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1015) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1022) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
@@ -40,82 +40,82 @@
     "workable": 0,
     "smartrecruiters": 3,
     "lever": 103,
-    "workday": 47,
+    "workday": 21,
     "remotive": 0,
     "workingnomads": 0,
-    "himalayas": 2,
-    "weworkremotely": 54,
+    "himalayas": 3,
+    "jobicy": 12,
+    "jobspresso": 2,
     "remoteok": 5,
-    "jobspresso": 1,
-    "jobicy": 7,
-    "arbeitnow": 16,
-    "mindtheproduct": 3,
+    "arbeitnow": 22,
+    "mindtheproduct": 4,
+    "weworkremotely": 53,
     "ycjobs": 23,
-    "aijobs": 0,
-    "wellfound": 28,
-    "foundit": 0,
-    "builtin": 2,
     "lennysjobs": 0,
+    "aijobs": 0,
+    "wellfound": 27,
+    "builtin": 2,
+    "foundit": 0,
     "iimjobs": 0,
     "hirist": 0,
-    "jsearch": 16
+    "jsearch": 24
   },
-  "sponsorRows": 142319,
+  "sponsorRows": 142327,
   "atsDetection": {
-    "companies": 93,
+    "companies": 96,
     "detected": 93,
-    "ms": 0
+    "ms": 4764
   },
-  "totalFetched": 591,
-  "corpus": 12289,
+  "totalFetched": 585,
+  "corpus": 12439,
   "sourcesOk": 24,
   "invalid": 0,
-  "matched": 257,
-  "dedupRemoved": 69,
-  "newListings": 5,
-  "aboveThreshold": 1,
+  "matched": 247,
+  "dedupRemoved": 70,
+  "newListings": 9,
+  "aboveThreshold": 3,
   "top": [
     {
-      "id": "ddbb436afd9c",
-      "title": "Senior Product Manager",
-      "employer": "Wintermeyer Ventures",
+      "id": "43d402fe37f8",
+      "title": "Principal Product Manager, AI & Brand Experience",
+      "employer": "Later",
+      "total_score": 0.33
+    },
+    {
+      "id": "6663b6a9ce4b",
+      "title": "Principal Product Manager, Buyer Products",
+      "employer": "G2",
+      "total_score": 0.33
+    },
+    {
+      "id": "fbeb9fb9d5ac",
+      "title": "Senior Product Manager, Payer Solutions",
+      "employer": "Pomelo Care",
       "total_score": 0.28
     },
     {
-      "id": "03210b0f6af3",
-      "title": "Head of Product Management (f/m/x) - German-speaking",
-      "employer": "Patronus",
-      "total_score": 0.18
+      "id": "91b90c6e9dd1",
+      "title": "Sr. Product Manager, Sophia Learning",
+      "employer": "Strategic Education, Inc.",
+      "total_score": 0.23
     },
     {
-      "id": "3c02ebef2442",
-      "title": "Senior Product Manager (m",
-      "employer": "idealo internet GmbH",
-      "total_score": 0.18
-    },
-    {
-      "id": "87352b2a6282",
-      "title": "Senior Product Manager",
-      "employer": "Aptitude Software",
-      "total_score": 0.18
-    },
-    {
-      "id": "df200446e161",
-      "title": "Principal Product Manager, Person Data",
-      "employer": "zoominfo",
+      "id": "f89419b4b695",
+      "title": "Principal Product Manager, Acute Care CT",
+      "employer": "DeepHealth",
       "total_score": 0.18
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1015) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1022) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 823,
-    "company_discovery": 131,
-    "ats_fetch": 42631,
-    "boards": 19503,
-    "signals": 959,
-    "google": 1880
+    "visa": 915,
+    "company_discovery": 1507,
+    "ats_fetch": 18977,
+    "boards": 7128,
+    "signals": 1001,
+    "google": 1823
   },
-  "durationMs": 65937,
-  "requests": 248
+  "durationMs": 31363,
+  "requests": 556
 }
