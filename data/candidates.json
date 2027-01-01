@@ -3544,10 +3544,12 @@
   {
     "name": "Metal",
     "sources": [
-      "yc"
+      "yc",
+      "producthunt"
     ],
     "tiers": [
-      "vc_portfolio"
+      "vc_portfolio",
+      "product_directory"
     ],
     "nominated_at": "2026-11-25T07:23:23.843Z",
     "website": "https://metal.ai/",
@@ -14210,5 +14212,159 @@
     ],
     "nominated_at": "2026-12-31T20:37:16.236Z",
     "description": "Create images, video and audio with local AI\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Graphify",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Shared context for your team and AI coding agents\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Skope",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Give your AI agent taste in design\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Claude Live Translation",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Turn one phone into a two-way voice translator\n Discussion \n |\n Link"
+  },
+  {
+    "name": "VM Bridge",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Run Google Antigravity on cloud VMs that sleep when idle\n Discussion \n |\n Link"
+  },
+  {
+    "name": "StarVessel",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "A coding agent that shows what went into each model request\n Discussion \n |\n Link"
+  },
+  {
+    "name": "DoTell",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "An endless canvas where AI maps out your ideas\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Kelvin",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Design circuit boards by hand or by prompt\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Spotyum",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "See food in a video? Get its name, then order or cook it\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Lucebox",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Run your coding agents on a box under your desk\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Omi TeamUp",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "AI teammates with their own computer\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Autumn",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Open-source Skydive alternative: control Windows by voice\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Xiaomi-Robotics-2",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "One AI model for 200+ real-world robot tasks\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Hum",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Let your agents talk to each other\n Discussion \n |\n Link"
+  },
+  {
+    "name": "Audial Audio to MIDI",
+    "sources": [
+      "producthunt"
+    ],
+    "tiers": [
+      "product_directory"
+    ],
+    "nominated_at": "2027-01-01T20:57:01.255Z",
+    "description": "Turn any stem into MIDI. 94% of drum notes right.\n Discussion \n |\n Link"
   }
 ]
