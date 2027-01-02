@@ -1,5 +1,5 @@
 {
-  "runAt": "2027-01-01T20:56:59.359Z",
+  "runAt": "2027-01-02T08:05:04.347Z",
   "failures": [
     {
       "source": "rippling:Rippling",
@@ -16,14 +16,6 @@
     {
       "source": "workday:IQVIA",
       "error": "HTTP 429 for https://iqvia.wd1.myworkdayjobs.com/wday/cxs/iqvia/IQVIA/jobs"
-    },
-    {
-      "source": "workable:Hugging Face",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/huggingface/jobs"
-    },
-    {
-      "source": "workable:Jasper",
-      "error": "HTTP 429 for https://apply.workable.com/api/v3/accounts/jasper/jobs"
     },
     {
       "source": "instahyre",
@@ -47,89 +39,84 @@
     },
     {
       "source": "google_sheets",
-      "error": "Invalid data[0]: Range (Tracker!A1006:R1018) exceeds grid limits. Max rows: 1005, max columns: 24"
+      "error": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24"
     }
   ],
   "sourceCounts": {
     "greenhouse": 225,
     "ashby": 56,
-    "lever": 103,
+    "workable": 0,
     "smartrecruiters": 3,
+    "lever": 103,
     "workday": 6,
     "remotive": 0,
-    "himalayas": 2,
-    "weworkremotely": 52,
-    "arbeitnow": 23,
-    "jobspresso": 2,
-    "remoteok": 5,
-    "mindtheproduct": 3,
+    "himalayas": 7,
+    "weworkremotely": 49,
     "workingnomads": 0,
-    "ycjobs": 23,
-    "jobicy": 3,
+    "arbeitnow": 26,
+    "jobicy": 8,
+    "remoteok": 5,
+    "jobspresso": 4,
+    "mindtheproduct": 5,
+    "ycjobs": 22,
+    "aijobs": 0,
     "wellfound": 26,
     "builtin": 2,
-    "aijobs": 0,
-    "lennysjobs": 0,
     "iimjobs": 0,
+    "lennysjobs": 0,
     "hirist": 0,
-    "jsearch": 22
+    "jsearch": 26
   },
   "sponsorRows": 142327,
   "atsDetection": {
-    "companies": 96,
+    "companies": 93,
     "detected": 93,
-    "ms": 15077
+    "ms": 0
   },
-  "totalFetched": 556,
-  "corpus": 12220,
-  "sourcesOk": 22,
+  "totalFetched": 573,
+  "corpus": 12048,
+  "sourcesOk": 23,
   "invalid": 0,
-  "matched": 236,
-  "dedupRemoved": 69,
-  "newListings": 6,
+  "matched": 237,
+  "dedupRemoved": 68,
+  "newListings": 4,
   "aboveThreshold": 0,
   "top": [
     {
-      "id": "691f9c0cdd1a",
-      "title": "Senior Product Manager, Conversion",
-      "employer": "Quicken Loans",
+      "id": "835ad2d18481",
+      "title": "Principal Product Manager, Search",
+      "employer": "Getty Images",
       "total_score": 0.23
     },
     {
-      "id": "119ea3b53de3",
-      "title": "Senior Product Manager, Accounting",
-      "employer": "Zillow Group",
+      "id": "9a4765833983",
+      "title": "Sr. Product Manager - Revenue Cycle Management",
+      "employer": "PointClickCare",
       "total_score": 0.23
     },
     {
-      "id": "d22c74d312b0",
-      "title": "Senior Product Manager",
-      "employer": "Faculty",
+      "id": "c02470cc3c67",
+      "title": "Senior Product Manager - Core Platform (Engine, Scale & Reliability)",
+      "employer": "N8N",
       "total_score": 0.08
     },
     {
-      "id": "a2b22d89f190",
-      "title": "Senior Product Manager",
-      "employer": "Motorway",
-      "total_score": 0.08
-    },
-    {
-      "id": "9d3f1d7331c8",
-      "title": "EliseAIFounding Senior Product Manager",
-      "employer": "EliseAI",
+      "id": "550edff5420a",
+      "title": "Consumer AI Assistant Mobile, Senior Product Manager",
+      "employer": "Ford Motor Company",
       "total_score": 0.08
     }
   ],
   "shortlist": 50,
-  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1018) exceeds grid limits. Max rows: 1005, max columns: 24",
+  "googleError": "Invalid data[0]: Range (Tracker!A1006:R1023) exceeds grid limits. Max rows: 1005, max columns: 24",
   "stageMs": {
-    "visa": 808,
-    "company_discovery": 1172,
-    "ats_fetch": 76468,
-    "boards": 8600,
-    "signals": 1498,
-    "google": 1726
+    "visa": 1071,
+    "company_discovery": 134,
+    "ats_fetch": 6293,
+    "boards": 19409,
+    "signals": 1120,
+    "google": 2161
   },
-  "durationMs": 90280,
-  "requests": 513
+  "durationMs": 30200,
+  "requests": 159
 }

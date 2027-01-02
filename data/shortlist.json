@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T20:56:59.359Z",
-  "corpus": 556,
-  "matched": 167,
+  "generated_at": "2027-01-02T08:05:04.347Z",
+  "corpus": 573,
+  "matched": 169,
   "listings": [
     {
       "id": "3497127170dd",
@@ -320,7 +320,7 @@
       "key": "coinbase|group product manager ai foundations",
       "title": "Group Product Manager, AI Foundations",
       "employer": "Coinbase",
-      "hiring_location": "Remote - USA, Richmond, Virginia, US, Carson City, Nevada, US",
+      "hiring_location": "Remote - USA, Carson City, Nevada, US, Montpelier, Vermont, US",
       "work_model": "Remote-Geo-Restricted",
       "product_domain": "fintech",
       "phase1": 0.29,
